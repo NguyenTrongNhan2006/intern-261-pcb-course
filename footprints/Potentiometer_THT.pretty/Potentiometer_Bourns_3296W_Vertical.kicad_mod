@@ -8,7 +8,7 @@
 	(property "Reference" "RV1"
 		(at -9.785001 0 0)
 		(layer "F.SilkS")
-		(uuid "2a5214a5-2337-412a-aae3-ebca0094c546")
+		(uuid "0f0bf4c5-d30f-4479-a901-b198025118f0")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -20,7 +20,7 @@
 		(at -2.54 3.67 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "807df217-2aee-4793-8bb2-5e990b5579a3")
+		(uuid "abdb260c-3eb8-498a-9ca9-8623186d329c")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f9e85f34-8316-4727-9f52-1a1b185fd164")
+		(uuid "f52137bb-4f8a-40e1-a51b-e1d91e2ebbe0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d19bef21-45d2-4b03-ada7-518cadba553c")
+		(uuid "4c4e696d-1e8b-491a-ac74-7887e34ef3bb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "b4c9900e-e9b3-43df-ae70-8298a969cfd9")
+		(uuid "6bee81d3-9712-4414-80d3-ccb3a5b8dbd7")
 		(effects
 			(font
 				(size 1 1)
@@ -67,7 +67,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "20c130d2-89ff-4e13-9464-118a2355b844")
+		(uuid "57a3c81d-dfc2-4f4d-a8ab-439b8b96ac12")
 		(effects
 			(font
 				(size 1 1)
@@ -80,7 +80,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "72e962e8-6e9d-4521-84ed-cd646e6992d0")
+		(uuid "ce8aae5d-c0d3-4e63-9da3-7672caddd5ce")
 		(effects
 			(font
 				(size 1 1)
@@ -100,27 +100,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "62497f0a-7afa-4d04-8b7e-bcb635d7f87b")
-	)
-	(fp_line
-		(start -7.415 2.53)
-		(end -7.415 -2.52)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "92ca4736-0cc7-41a4-9259-fe7fe9b3099f")
-	)
-	(fp_line
-		(start 2.335 -2.52)
-		(end 2.335 2.53)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "1a7c4529-9109-4a5a-8f88-38e9c917c844")
+		(uuid "255c9f4d-6845-41fd-911a-60e25e256d69")
 	)
 	(fp_line
 		(start 2.335 2.53)
@@ -130,7 +110,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fe2ec642-add7-40e6-8b42-1911a198734e")
+		(uuid "ca638211-38f5-4aad-9aa2-fe54c7af3f90")
 	)
 	(fp_rect
 		(start -7.56 -2.66)
@@ -141,7 +121,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "077473be-1b08-4d68-81d2-795cc51aeec1")
+		(uuid "76e79845-d5a0-4d56-9101-2f49554d5ae5")
 	)
 	(fp_line
 		(start 1.652 0.32)
@@ -151,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "3d565971-6c9a-4dc3-90fa-e97f2ef1b901")
+		(uuid "c3fc36ff-9852-4c56-992d-dcb62adb29e9")
 	)
 	(fp_line
 		(start 1.785 0.453)
@@ -161,7 +141,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "377c75a6-084f-4863-9f98-45f6079d27d8")
+		(uuid "5e220166-751f-4a95-9284-3ca79b5182ca")
 	)
 	(fp_rect
 		(start -7.305 -2.41)
@@ -172,7 +152,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "837d7ccb-2144-48e7-84be-c56e3fdf4dae")
+		(uuid "0bda581a-711d-4ce2-9287-0a79d56efef5")
 	)
 	(fp_circle
 		(center 0.955 1.15)
@@ -183,12 +163,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "0ae172b5-3f8d-4ca4-9098-a932a393be44")
+		(uuid "9047aa42-da43-4009-aa2a-1c1fa516d1fd")
 	)
 	(fp_text user "${REFERENCE}"
 		(at -3.175 0.005 0)
 		(layer "F.Fab")
-		(uuid "fbfd8778-f6d2-42f6-9a2d-151dd7dbfc38")
+		(uuid "9f7f3a34-4e6d-48c5-957e-be62973b70ec")
 		(effects
 			(font
 				(size 1 1)
@@ -202,7 +182,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c9383849-e6bb-487b-ad2c-c4aa4149bf0b")
+		(uuid "9ce0c8a5-ec70-41b9-b7fd-9a6e8d5fef07")
 	)
 	(pad "2" thru_hole circle
 		(at -2.54 0)
@@ -210,7 +190,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f21e5ec9-576c-4bc8-9959-a6da3143c20e")
+		(uuid "e52b26d6-6619-42da-8deb-17adb9a38fff")
 	)
 	(pad "3" thru_hole circle
 		(at -5.08 0)
@@ -218,7 +198,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "69b347be-75bd-42b8-a7da-f3035627a363")
+		(uuid "6b9aaa0b-26b8-46a1-b446-638e0917c02f")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step"

@@ -514,4 +514,9 @@
 		(uuid "726ab034-b130-4acd-9470-873ab7583b17")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/U10.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
