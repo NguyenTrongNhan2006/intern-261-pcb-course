@@ -1,0 +1,5 @@
+﻿STT,Net,Đầu A,X A (mm),Y A (mm),Đầu B,X B (mm),Y B (mm)
+1,/EN_U9,Pad 15 [/EN_U9] of U9 on B.Cu,16.175,22.9625,Pad 2 [/EN_U9] of R16 on F.Cu,17.6,22.055
+2,/EN_U9,"Track [/EN_U9] on B.Cu, length 0.8883 mm",17.6906,13.0219,Pad 2 [/EN_U9] of R16 on F.Cu,17.6,22.055
+3,/OLED_DC,Pad 33 [/OLED_DC] of U1 on F.Cu,21.6,1.525,"Track [/OLED_DC] on B.Cu, length 1.5402 mm",34.5641,4.0871
+4,/DC_O,Pad 15 [/DC_O] of U7 on B.Cu,34.125,11.5625,Pad 15 [/DC_O] of DS1 on F.Cu,36.7,13.95

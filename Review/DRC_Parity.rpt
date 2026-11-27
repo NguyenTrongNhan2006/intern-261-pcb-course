@@ -1,10 +1,26 @@
 ** Drc report for STM32F407_DEVKIT.kicad_pcb **
-** Created on 2026-11-25T13:29:10 **
-** Report includes: Errors, Warnings **
+** Created on 2026-11-25T05:26:34 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 
-** Found 0 unconnected pads **
+** Found 4 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(16.1750 mm, 22.9625 mm): Pad 15 [/EN_U9] of U9 on B.Cu
+    @(17.6000 mm, 22.0550 mm): Pad 2 [/EN_U9] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.6906 mm, 13.0219 mm): Track [/EN_U9] on B.Cu, length 0.8883 mm
+    @(17.6000 mm, 22.0550 mm): Pad 2 [/EN_U9] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.6000 mm, 1.5250 mm): Pad 33 [/OLED_DC] of U1 on F.Cu
+    @(34.5641 mm, 4.0871 mm): Track [/OLED_DC] on B.Cu, length 1.5402 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.1250 mm, 11.5625 mm): Pad 15 [/DC_O] of U7 on B.Cu
+    @(36.7000 mm, 13.9500 mm): Pad 15 [/DC_O] of DS1 on F.Cu
 
 ** Found 0 Footprint errors **
 
