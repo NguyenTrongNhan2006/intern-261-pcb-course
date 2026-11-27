@@ -1,0 +1,8 @@
+# Trạng thái cục bộ và bản sao tự động của KiCad
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+.history/
+*-backups/
+fp-info-cache
