@@ -54,4 +54,4 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 
 ## 5. Exact Next Step
 
-Cần quyết định có mở rộng phạm vi placement ngoài Y1/Y2 và bốn tụ tải hay giữ phạm vi và khảo sát thêm. Giữ U4 và keepout theo yêu cầu hiện tại. Nhân đã giao thực hiện cả routing CAN.
+**[IN_PROGRESS] Phương án C đã duyệt.** Nhân giao cả CAN. Đã thử lưới 0,25 mm / 15° ở khu vực hai IC. C1 thử Y1 (156,25; 99,50), Y2 (163,75; 92,25), cả hai góc KiCad +90°. C2 giữ Y1, Y2 (164,75; 94,00), góc +75°. Kiểm tra vị trí các tụ tải và linh kiện phải dời, rồi chạy DRC trên bản sao, so với 4/107/117. PCB chính còn tại baseline.
