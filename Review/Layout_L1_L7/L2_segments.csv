@@ -1,0 +1,371 @@
+uuid,net,layer,kind,x1,y1,x2,y2,width,length,action,reason,target_mm
+011c4dad-faa4-4191-b62e-bf4b430642fe,+3.3V,F.Cu,track,148.9935,86.2,148.9935,85.5917,0.157,0.6083,widen,meets measured clearance,0.4
+016c1587-9e4b-47ef-a7c0-5406ec1e6a34,+3.3V,F.Cu,track,129.39,104.305,129.0278,104.6672,0.157,0.512228,widen,meets measured clearance,0.4
+03762507-ee3c-48bf-888d-a43c36ab9a2a,+3.3V,F.Cu,track,136.9463,82.9915,136.9463,82.9947,0.157,0.0032,widen,meets measured clearance,0.4
+04a58cd3-e03c-4865-b499-c2ee2c0dc661,+3.3V,F.Cu,track,152.32,93.535,151.485,92.7,0.157,1.180868,widen,meets measured clearance,0.4
+04c29f36-6849-434f-828e-15218e4ca6d8,+3.3V,F.Cu,track,152.2664,94.9114,152.2664,93.5886,0.157,1.3228,widen,meets measured clearance,0.4
+051c466c-52e3-412f-8019-f2b712fb75af,+3.3V,B.Cu,track,170.195,89.8316,170.195,88.8,0.157,1.0316,widen,meets measured clearance,0.4
+051d8609-f5dc-4095-8a1e-58bd86b3a109,+3.3V,F.Cu,track,156.0547,82.3097,157.5953,82.3097,0.157,1.5406,remove,clearance C10.2,0.4
+061dc2a0-e171-4c7d-ab6a-ae94f44ec221,+3.3V,F.Cu,track,130.98,84.55,132.485,86.055,0.157,2.128391,widen,meets measured clearance,0.4
+075ca814-5854-4b97-95d4-254eeef391c7,+3.3V,B.Cu,track,159.617,122.4001,159.8112,122.5943,0.157,0.27464,remove,"clearance cd7d98b5-cc54-44c8-bca2-798e0b2874c2,D1.1",0.4
+0caa4ec9-0b65-47e9-a795-6845a0e5e696,+3.3V,B.Cu,track,126.325,108.3,126.325,108.8352,0.157,0.5352,remove,clearance d740be4a-9e8e-4f5f-b1ae-6f13e1d8c9c6,0.4
+0d1baa5e-e1f8-4471-9bec-4e4865c97c0d,+3.3V,B.Cu,track,125.675,109.9,125.675,109.3648,0.157,0.5352,widen,meets measured clearance,0.4
+0dbb2d8e-90ec-4efa-a844-459b84e55712,+3.3V,B.Cu,track,170.2601,122.0401,161.4314,122.0401,0.157,8.8287,remove,"clearance 4e1ec31f-0421-426b-9816-b98af119acb4,802f94ec-9445-4a0a-b5a6-615dcc153098,fb1745fa-0a7a-4529-b31f-a593932a7876,70912dfe-c01f-4869-971b-94f535aa9d21",0.4
+0dc5d9c8-916c-41bd-9c92-c5883bb28464,+3.3V,F.Cu,track,154.1586,105.622,154.1587,105.622,0.157,0.0001,remove,"clearance 9b07ec5c-a708-4719-992a-80eef0bce829,a48cdd28-506f-46ef-8326-6b9064e8ee10",0.4
+114bb14b-c4fe-4e26-9914-64a538ba48a0,+3.3V,F.Cu,track,139.8786,91.9884,139.076,92.791,0.157,1.135048,remove,clearance 2beaa3e3-393e-4b6f-919f-8dfc897b8ca2,0.4
+11597bad-2b4d-41b0-89fb-f4ca51921fb7,+3.3V,In2.Cu,track,150.6514,96.9514,152.2664,95.3364,0.157,2.283955,remove,clearance 70370710-426b-49b8-9ddc-5fea90574f79,0.4
+11d10773-7352-4489-92a2-80063eb385f5,+3.3V,B.Cu,track,171.0853,100.7585,172.6856,99.1582,0.157,2.263166,widen,meets measured clearance,0.4
+11e22591-c512-47b4-9295-be9d2aedf02a,+3.3V,F.Cu,track,155.285,81.54,155.285,82.43,0.157,0.89,widen,meets measured clearance,0.4
+12dd54c5-6ffa-4bb6-a9f2-0c98ea2984a6,+3.3V,B.Cu,track,133.235,105.74,134.0747,104.9003,0.157,1.187515,widen,meets measured clearance,0.4
+140bfec8-568e-4dbc-8b5e-12ab8e0d56ed,+3.3V,B.Cu,track,168.6,87.645,169.04,87.645,0.157,0.44,widen,meets measured clearance,0.4
+1424c385-c2c9-4ec7-baaa-87b4d8ef8ec2,+3.3V,B.Cu,track,169.04,87.645,170.195,88.8,0.157,1.633417,widen,meets measured clearance,0.4
+147770a7-989d-43a2-86e6-373e0e50af2a,+3.3V,F.Cu,track,141.1,104.6207,141.1,103.705,0.157,0.9157,widen,meets measured clearance,0.4
+14f5f8b1-1016-4b5a-8fcb-ce759cd8f1a6,+3.3V,F.Cu,track,159.935,120.48,160.315,120.1,0.157,0.537401,widen,meets measured clearance,0.4
+15ae3aa0-105f-4f43-8037-ac8eefe0ba2d,+3.3V,F.Cu,track,148.9935,86.2,148.6984,86.2,0.157,0.2951,remove,clearance 3be34b00-c1b2-49b4-818d-9ecd714f8ad5,0.4
+1a96bba1-7702-4ab8-94d5-077ae626ed25,+3.3V,F.Cu,track,147.6,82.6638,147.6,81.525,0.157,1.1388,remove,"clearance U1.29,U1.27",0.4
+1ac40b0b-0034-46d2-97b7-2a33b1c5842e,+3.3V,F.Cu,track,151.9114,103.0964,151.9114,98.1236,0.157,4.9728,remove,"clearance U4.6,b1a84c74-0c3b-4bbc-993e-abe3fed3a66f,U4.5",0.4
+1fbfc748-e7a5-43d2-a85b-5ba07317d9fd,+3.3V,B.Cu,track,130.7352,113.2922,128.0944,110.6514,0.157,3.734655,remove,clearance c24f26a3-dc74-4fa6-8a21-555bbc970897,0.4
+22a16a9a-db43-4a80-a195-e536185cb3d4,+3.3V,F.Cu,track,150.275,85.2,149.3852,85.2,0.157,0.8898,remove,clearance U1.20,0.4
+22c0dc44-2411-4e85-8552-df8ae0a84566,+3.3V,In2.Cu,track,150.8322,110.0062,150.8322,102.6761,0.157,7.3301,remove,"clearance 7e9ddb4a-d915-4f84-8c4e-d32cd5f8aa83,b1a84c74-0c3b-4bbc-993e-abe3fed3a66f,2cb98822-5ad6-4874-820c-3f12d83bf063,15dc0c76-4e3d-48c5-b36b-45afa444f285",0.4
+23b28e90-83e6-44bd-be07-26f59412ac74,+3.3V,B.Cu,track,129.3198,109.9,126.975,109.9,0.157,2.3448,widen,meets measured clearance,0.4
+24ffacca-3986-4d43-8471-516a0a91bc38,+3.3V,B.Cu,track,128.2359,103.8754,128.237,103.8765,0.157,0.001556,widen,meets measured clearance,0.4
+25e043df-2ff7-4024-9e72-e50058b8e3a0,+3.3V,F.Cu,track,149.3852,85.2,148.9935,85.5917,0.157,0.553947,remove,clearance U1.20,0.4
+25fc5dc8-9843-44d0-a9a4-922a11b45e50,+3.3V,B.Cu,track,139.35,82.525,139.7692,82.1058,0.157,0.592838,widen,meets measured clearance,0.4
+26c4b6c4-359d-4cd9-b567-482c4a78c6ce,+3.3V,F.Cu,track,160.2293,105.0908,160.6355,105.497,0.157,0.574454,widen,meets measured clearance,0.4
+29244612-ea82-4fad-a8f4-e29d5da2e22b,+3.3V,In2.Cu,track,159.2853,119.0703,160.315,120.1,0.157,1.456216,remove,use In2 plane; remove long span or same-layer plane track,0.4
+2b19d683-a682-4a3d-b6f7-06d9ef4a9c17,+3.3V,F.Cu,track,157.5953,82.3097,158.365,81.54,0.157,1.08852,widen,meets measured clearance,0.4
+2dd6ad4c-55e2-42be-97dc-3658af28d486,+3.3V,B.Cu,track,126.975,109.9,126.975,110.6514,0.157,0.7514,widen,meets measured clearance,0.4
+2ed4ca63-dc49-4266-ae24-fb76984806af,+3.3V,B.Cu,track,130.7352,115.9795,130.7352,113.2922,0.157,2.6873,remove,use In2 plane; remove long span or same-layer plane track,0.4
+2fb1dead-b0a4-4ea7-8cd3-5cc6edc5e68e,+3.3V,B.Cu,track,125.2527,86.82,124.059,88.0137,0.157,1.688147,remove,required copper-to-edge 0.5 mm,0.4
+312a4894-37f3-474a-827e-a5ac05a18879,+3.3V,F.Cu,track,161.345,105.905,161.345,107.0402,0.157,1.1352,remove,clearance C27.2,0.4
+31ec194d-1f8d-4ec6-bf39-7438d3ba17a7,+3.3V,B.Cu,track,152.9023,94.2755,152.2664,94.9114,0.157,0.899298,widen,meets measured clearance,0.4
+31f80538-28e7-4764-84cb-452a9e392932,+3.3V,B.Cu,track,160.315,120.1,161.4314,121.2164,0.157,1.578828,widen,meets measured clearance,0.4
+333f141e-53c1-42ff-aabe-882de7e634dc,+3.3V,F.Cu,track,150.275,85.2,151.5589,85.2,0.157,1.2839,remove,clearance U1.20,0.4
+35b94074-31c9-4843-9694-4a9ff01183a9,+3.3V,F.Cu,track,148.6984,86.2,146.9244,87.974,0.157,2.508815,remove,clearance 3be34b00-c1b2-49b4-818d-9ecd714f8ad5,0.4
+3640f359-1f0d-4798-b9ce-213d568ebded,+3.3V,B.Cu,track,124.82,91.3753,124.6818,91.5135,0.157,0.195444,widen,meets measured clearance,0.4
+36b370f7-0f35-4c1a-a740-ed5e68f8b2cf,+3.3V,F.Cu,track,154.1587,105.622,154.1587,107.79,0.157,2.168,remove,"clearance 9b07ec5c-a708-4719-992a-80eef0bce829,a48cdd28-506f-46ef-8326-6b9064e8ee10",0.4
+37163a64-83c6-474b-abd2-5490c5bc51df,+3.3V,F.Cu,track,147.866,84.4642,147.866,82.9298,0.157,1.5344,remove,clearance 6f113c66-e6a8-43a5-b9e6-6c7bf51cdcf0,0.4
+37689715-3460-40e9-8d78-f915a3f0ed3c,+3.3V,F.Cu,track,152.3705,103.3491,153.8046,104.7832,0.157,2.028124,remove,"clearance 9b07ec5c-a708-4719-992a-80eef0bce829,U4.4",0.4
+37d06d8f-232a-4383-ad85-8f12de868f69,+3.3V,B.Cu,track,142.3702,105.52,141.625,104.7748,0.157,1.053872,widen,meets measured clearance,0.4
+38bd7880-23fc-43fa-9e79-e577aed4420c,+3.3V,B.Cu,track,128.3889,107.3811,127.0061,107.3811,0.157,1.3828,remove,clearance C16.2,0.4
+3989a285-c550-41c7-be40-25ef672e933f,+3.3V,B.Cu,track,153.64,83.635,153.64,84.415,0.19,0.78,widen,meets measured clearance,0.4
+3bc5b9a6-d2c1-4c3a-9c0b-6056d97fa6d6,+3.3V,In2.Cu,track,150.8322,102.6761,150.6514,102.4953,0.157,0.25569,remove,"clearance 7e9ddb4a-d915-4f84-8c4e-d32cd5f8aa83,b1a84c74-0c3b-4bbc-993e-abe3fed3a66f,2cb98822-5ad6-4874-820c-3f12d83bf063,15dc0c76-4e3d-48c5-b36b-45afa444f285",0.4
+3ea5606b-e594-48d4-92f2-ee9954fba46b,+3.3V,B.Cu,track,125.7954,109.3648,126.325,108.8352,0.157,0.748968,remove,"clearance d740be4a-9e8e-4f5f-b1ae-6f13e1d8c9c6,e08fb8e6-d2cc-47d2-8f2f-49d5c6f8e6d5,518cf723-a2e0-4f46-9201-daa24f8aab06",0.4
+3ef2b367-2473-41e5-9595-0a96b3869708,+3.3V,B.Cu,track,147.7807,81.9418,148.7062,82.8673,0.157,1.308855,remove,"clearance 5e7d3d3b-ada1-434d-a448-3daa90687298,4578e2b2-dccd-4013-8c56-9335f020e547",0.4
+3f7278b4-5124-4601-8af7-c4dd50fd3bb8,+3.3V,B.Cu,track,139.025,103.9536,139.025,102.9625,0.157,0.9911,remove,clearance 09d9eb23-861f-4228-bccd-85e0b093922f,0.4
+3fa0628c-f8f5-4800-86f9-f33e0795c85e,+3.3V,F.Cu,track,152.2664,93.5886,152.32,93.535,0.157,0.075802,widen,meets measured clearance,0.4
+3fd5b940-e826-4624-8c68-2dbbc4ae9bc9,+3.3V,F.Cu,track,133.773,83.0062,134.1559,82.6233,0.157,0.541502,remove,"clearance C1.2,U1.51",0.4
+402e98aa-4921-49de-8265-59ff9cf50b8d,+3.3V,B.Cu,track,141.625,102.9625,141.625,104.0297,0.157,1.0672,widen,meets measured clearance,0.4
+42268f81-d264-4269-9a43-4256b7d508ac,+3.3V,F.Cu,track,151.1956,110.3696,151.9934,110.3696,0.157,0.7978,widen,meets measured clearance,0.4
+474c1705-d3bb-4f43-afd4-6102ee32f686,+3.3V,B.Cu,track,125.6297,121.085,130.7352,115.9795,0.157,7.220267,remove,clearance BT1.1,0.4
+486bf530-2de7-4460-ae22-4dfbb383558b,+3.3V,B.Cu,track,147.63,105.52,142.3702,105.52,0.157,5.2598,remove,use In2 plane; remove long span or same-layer plane track,0.4
+4b29f604-ec6f-49ab-9ff9-eee8d468c9ca,+3.3V,F.Cu,track,151.9114,98.1236,152.32,97.715,0.157,0.577848,widen,meets measured clearance,0.4
+4c05582c-554e-4795-9960-5fe564429a74,+3.3V,In2.Cu,track,152.2664,95.3364,152.2664,94.9114,0.157,0.425,remove,use In2 plane; remove long span or same-layer plane track,0.4
+4c0ecb8d-67d8-4f9f-befb-560ad1170889,+3.3V,F.Cu,track,149.1847,92.7,149.1847,90.4773,0.157,2.2227,remove,"clearance a96376bc-d3e4-4a7d-979d-1ef2d00ef234,U1.10,U1.9,U1.8,U1.7",0.4
+4cd5d2b4-6fb1-4b72-8bad-7e2f13bd6931,+3.3V,B.Cu,track,124.059,89.304,124.82,90.065,0.157,1.076217,remove,required copper-to-edge 0.5 mm,0.4
+4cfa49ed-ed28-4b22-9302-fc6594230eb3,+3.3V,B.Cu,track,156.7048,122.4001,159.617,122.4001,0.157,2.9122,remove,"clearance cd7d98b5-cc54-44c8-bca2-798e0b2874c2,J5.SH",0.4
+4d81644a-2d5c-44bb-8b21-52644dcc6c72,+3.3V,B.Cu,track,170.605,122.385,170.2601,122.0401,0.157,0.487762,widen,meets measured clearance,0.4
+4e29e05b-fa84-4ba7-bcc5-8151251f5f63,+3.3V,F.Cu,track,155.4,107.5805,157.8897,105.0908,0.157,3.520968,remove,clearance J3.1,0.4
+4f07bf6f-df5a-46b4-aee6-6bdc80b38362,+3.3V,F.Cu,track,125.4022,94.4328,124.655,95.18,0.157,1.0567,widen,meets measured clearance,0.4
+4fb3f0f2-450b-4f50-af00-88b9b20e7b49,+3.3V,B.Cu,track,124.6818,91.5135,125.6413,92.4731,0.157,1.357009,remove,clearance d41e64e9-3cce-4b95-8c41-6f9e4eef59f9,0.4
+523e82f4-b87c-48cf-b9c3-978cc677072b,+3.3V,B.Cu,track,124.6,98.205,127.6189,98.205,0.19,3.0189,remove,use In2 plane; remove long span or same-layer plane track,0.4
+525ee7b7-22ba-431f-aa60-c0847e3129ca,+3.3V,F.Cu,track,131.13,89.24,131.13,91.44,0.157,2.2,widen,meets measured clearance,0.4
+533a40c2-80a7-4c13-a046-2e404fb51316,+3.3V,B.Cu,track,147.63,106.804,151.1956,110.3696,0.157,5.04252,remove,use In2 plane; remove long span or same-layer plane track,0.4
+537b19dc-428c-45a7-985f-b7e9ff399ee9,+3.3V,B.Cu,track,141.625,104.7748,141.625,104.0297,0.157,0.7451,widen,meets measured clearance,0.4
+5380b78b-e067-4719-9423-764c9f68bd7c,+3.3V,F.Cu,track,134.1559,82.6233,136.5781,82.6233,0.157,2.4222,remove,use In2 plane; remove long span or same-layer plane track,0.4
+553bc3eb-80df-4ac0-93e9-45aa4ab3f792,+3.3V,F.Cu,track,125.4022,92.7122,125.4022,94.4328,0.157,1.7206,remove,"clearance D5.1,D5.2",0.4
+57755c31-153a-481a-a247-902a1a04276c,+3.3V,F.Cu,track,161.345,107.0402,160.6355,107.0402,0.157,0.7095,remove,clearance C27.2,0.4
+57a22a76-43a4-4d04-8a29-d8d85cdbc7e6,+3.3V,B.Cu,track,168.9629,95.0133,168.9629,91.0637,0.157,3.9496,remove,"clearance 3fa03d7b-0049-42fb-acbe-ff932ad49c0c,JP2.2",0.4
+5bc15408-6cb0-425b-9e14-4dc70a6d1bca,+3.3V,B.Cu,track,172.2957,103.0954,170.6213,104.7698,0.157,2.367959,remove,clearance SW2.2,0.4
+62884daf-53bd-40df-94f5-5b36ba8a4bca,+3.3V,F.Cu,track,132.96,86.055,133.773,85.242,0.157,1.149756,remove,clearance U1.55,0.4
+62d203f1-5334-4e7a-ab6a-b2b8c1f071f1,+3.3V,B.Cu,track,166.62,98.865,168.5135,100.7585,0.157,2.677813,remove,use In2 plane; remove long span or same-layer plane track,0.4
+652dd96e-2ec0-42b0-904d-db6a42deea1d,+3.3V,F.Cu,track,138.218,92.791,135.809,95.2,0.157,3.40684,remove,"clearance 25a4048e-77a2-4b26-bdc2-04871608e39a,U1.74,8ee0df1e-7661-445c-9044-4846a65c5802",0.4
+657758cc-e34f-4330-aea1-2d89865a6297,+3.3V,F.Cu,track,136.9463,82.9947,136.9463,83.4862,0.157,0.4915,widen,meets measured clearance,0.4
+658e115a-78e2-40e2-8f30-f4aa587140a6,+3.3V,F.Cu,track,155.4,107.79,155.4,107.5805,0.157,0.2095,widen,meets measured clearance,0.4
+662fb72d-721a-4a7f-b53f-e2a03f112791,+3.3V,B.Cu,track,172.6856,97.308,171.1252,95.7476,0.157,2.206739,remove,"clearance c521aa25-bed1-4eaa-b4c0-e415e333a1b4,7adb96d3-f020-4848-b9d1-b55da9373c62,c662d527-dc83-4b4d-aa28-54402ef2e213",0.4
+664d9e43-2468-4a1e-aa44-cd512d631c02,+3.3V,F.Cu,track,129.0278,104.6672,128.237,103.8765,0.157,1.118289,widen,meets measured clearance,0.4
+66c7cba3-5f5a-49fb-91d4-e33ca3252f78,+3.3V,F.Cu,track,146.9244,87.974,146.9244,92.0883,0.157,4.1143,remove,"clearance 81ac93de-c423-4d9f-9d9c-384449a2ec4c,c84cf5ee-8edd-4377-9bb1-0f9d58923b9b",0.4
+69f88e15-88bd-455e-bc96-51d2cf1500e4,+3.3V,F.Cu,track,139.8786,86.4185,139.8786,91.9884,0.157,5.5699,remove,"clearance 257e754b-3318-47e4-9fb4-326d26e0c6cd,342cf90b-f75a-4a65-a1d1-dc8c7e9257b8",0.4
+6cd0100b-6de5-4730-b3bc-805463e49b01,+3.3V,B.Cu,track,138.0783,104.9003,139.025,103.9536,0.157,1.338836,remove,"clearance bd019192-e50f-4d91-9b33-34f2697f306c,2358d4af-e33c-426f-ab75-63177a996079,09d9eb23-861f-4228-bccd-85e0b093922f",0.4
+6cdee9d9-ad6f-4845-9c9b-58512fcfc2a4,+3.3V,F.Cu,track,160.326,107.3497,160.326,111.271,0.157,3.9213,remove,"clearance C27.2,C27.1",0.4
+6dfd46fa-d29b-4d1e-ac98-90b20c77bff2,+3.3V,B.Cu,track,172.6856,99.1582,172.6856,97.308,0.157,1.8502,remove,"clearance 7adb96d3-f020-4848-b9d1-b55da9373c62,c662d527-dc83-4b4d-aa28-54402ef2e213,34c266df-a227-4451-93a4-b1ecf44b7165",0.4
+6e139859-d6c6-48b4-9f6b-d350f2f25c91,+3.3V,B.Cu,track,126.3881,93.2199,128.3482,93.2199,0.157,1.9601,widen,meets measured clearance,0.4
+6e612047-b7ad-49df-88e9-00248e9092b9,+3.3V,F.Cu,track,125.2406,105.3744,124.435,106.18,0.157,1.13929,widen,meets measured clearance,0.4
+706f2e4b-5b2d-46db-840b-c0f6769f2a80,+3.3V,B.Cu,track,126.13,106.735,126.245,106.62,0.157,0.162635,widen,meets measured clearance,0.4
+708e5d32-d0bc-4ff7-a6f0-52928399d4b8,+3.3V,F.Cu,track,132.0125,104.305,129.39,104.305,0.157,2.6225,remove,use In2 plane; remove long span or same-layer plane track,0.4
+725d45b3-9cb2-456e-ae6c-e21df9224540,+3.3V,In2.Cu,track,151.1956,110.3696,150.8322,110.0062,0.157,0.513925,remove,use In2 plane; remove long span or same-layer plane track,0.4
+732a9f02-d609-49d0-8aaa-1021f12ec72b,+3.3V,B.Cu,track,161.0554,122.5943,161.4314,122.2183,0.157,0.531744,remove,"clearance 70912dfe-c01f-4869-971b-94f535aa9d21,D1.1",0.4
+73739588-bf26-45d1-b7a2-d571bbde6d75,+3.3V,B.Cu,track,126.8574,107.2324,126.325,107.7648,0.157,0.752927,widen,meets measured clearance,0.4
+74a226e1-c34d-4549-91fb-9717a6728c5a,+3.3V,B.Cu,track,128.0944,110.6514,126.975,110.6514,0.157,1.1194,widen,meets measured clearance,0.4
+76894c7f-8cf9-4492-a8a5-87fdedc21321,+3.3V,B.Cu,track,140.9459,104.7748,140.3106,105.4101,0.157,0.89845,widen,meets measured clearance,0.4
+777346ba-d1d2-49be-82ad-00b0596b6db1,+3.3V,F.Cu,track,152.1641,103.3491,151.235,104.2782,0.157,1.313946,widen,meets measured clearance,0.4
+77f1ab9d-bd3b-4293-9e16-a8108243bc58,+3.3V,B.Cu,track,126.325,108.3,126.325,107.7648,0.157,0.5352,widen,meets measured clearance,0.4
+82c5829b-6476-4794-9c11-51bb9106daf2,+3.3V,B.Cu,track,163.4024,104.7698,162.4802,105.692,0.157,1.304188,remove,"clearance 177af177-d12f-4354-9eb1-fb4d9f28f30c,J2.2",0.4
+83637e7e-7b7b-4902-8ec1-87f1ba352597,+3.3V,F.Cu,track,150.275,92.7,149.1847,92.7,0.157,1.0903,remove,"clearance U1.7,U1.5",0.4
+83d64c20-89e8-48fe-b148-fd2e62e9b41a,+3.3V,B.Cu,track,134.0747,104.9003,138.0783,104.9003,0.157,4.0036,remove,"clearance bd019192-e50f-4d91-9b33-34f2697f306c,2358d4af-e33c-426f-ab75-63177a996079,R23.2,09d9eb23-861f-4228-bccd-85e0b093922f",0.4
+88124c17-0c44-449c-9b24-1245e3993574,+3.3V,B.Cu,track,172.2957,101.9689,172.2957,103.0954,0.157,1.1265,remove,clearance SW2.2,0.4
+88191bdc-3c01-4907-afc2-dcd1e9300270,+3.3V,F.Cu,track,147.866,82.9298,147.6,82.6638,0.157,0.376181,remove,clearance 6f113c66-e6a8-43a5-b9e6-6c7bf51cdcf0,0.4
+88390997-200d-41c7-a6d1-4f3f5b681046,+3.3V,B.Cu,track,148.7062,82.8673,149.2206,82.8673,0.157,0.5144,remove,"clearance e4249429-eb30-4e87-b5f5-0bd7250d6b4e,7ece360f-c374-4642-a924-90ca7d121a98,5e7d3d3b-ada1-434d-a448-3daa90687298,4578e2b2-dccd-4013-8c56-9335f020e547",0.4
+88d7f24c-fea2-4aa5-9408-605c12b7fcd9,+3.3V,B.Cu,track,149.7783,83.425,153.43,83.425,0.157,3.6517,remove,"clearance U11.3,U11.2",0.4
+8baf42b4-b4a1-4e0a-84cc-e9d8dab4e2d2,+3.3V,F.Cu,track,146.9244,92.0883,148.1026,93.2665,0.157,1.666226,remove,"clearance bb8b0725-1597-42f9-bdf7-d5cafdfb9f4b,81ac93de-c423-4d9f-9d9c-384449a2ec4c",0.4
+8d7bec4c-d4ad-4f8a-8e2d-f5efde9f4ae7,+3.3V,B.Cu,track,143.3608,81.9418,147.7807,81.9418,0.157,4.4199,remove,clearance U11.18,0.4
+90edd97d-80cc-40b7-9f4c-f3e62afabda3,+3.3V,B.Cu,track,162.4802,105.692,162.4802,105.905,0.157,0.213,widen,meets measured clearance,0.4
+93a32d7f-9568-4c12-9380-b0bcde2c4c5b,+3.3V,F.Cu,track,151.5589,82.1861,151.5589,85.2,0.157,3.0139,remove,clearance C5.2,0.4
+93eba695-6a10-4e01-8010-86c2fb4b0f82,+3.3V,F.Cu,track,149.1847,92.7,148.6182,93.2665,0.157,0.801152,widen,meets measured clearance,0.4
+942578e3-75c6-4e97-8b1c-0dfaf17dacf6,+3.3V,F.Cu,track,157.2325,120.48,159.935,120.48,0.157,2.7025,remove,use In2 plane; remove long span or same-layer plane track,0.4
+9550d07b-6973-48f5-a8a9-cdb6fe622500,+3.3V,B.Cu,track,126.8574,107.2324,126.245,106.62,0.157,0.866064,widen,meets measured clearance,0.4
+95a5be6a-1fa5-40b2-a32d-3298f9d91b43,+3.3V,B.Cu,track,159.8112,122.5943,161.0554,122.5943,0.157,1.2442,remove,"clearance 70912dfe-c01f-4869-971b-94f535aa9d21,D1.1",0.4
+95db20ee-78da-4ce5-b945-c617b21fb4d3,+3.3V,B.Cu,track,158.7,95.075,157.9005,94.2755,0.157,1.130664,widen,meets measured clearance,0.4
+97932e8c-5457-4830-8d84-cf9f0fe0fe0e,+3.3V,F.Cu,track,160.6355,105.497,160.6355,107.0402,0.157,1.5432,remove,clearance C27.2,0.4
+9870e895-dc30-4cb7-a39c-19cb3053abe5,+3.3V,B.Cu,track,125.675,109.3648,125.7954,109.3648,0.157,0.1204,widen,meets measured clearance,0.4
+989c7837-bde7-4a39-bfbf-76067cc4e474,+3.3V,F.Cu,track,154.1587,108.2043,154.1587,107.79,0.157,0.4143,widen,meets measured clearance,0.4
+98a752cc-fa37-4e04-ac17-8ce6169d4979,+3.3V,F.Cu,track,132.485,86.055,132.96,86.055,0.157,0.475,widen,meets measured clearance,0.4
+9a839b71-9bb5-401c-9497-144634af4b0a,+3.3V,F.Cu,track,148.9935,85.5917,147.866,84.4642,0.157,1.594526,remove,clearance 9cc82fa6-8733-4200-8661-3ac9c16b19b8,0.4
+9a83c6eb-c778-462d-a656-69c942f94c09,+3.3V,F.Cu,track,125.6413,92.4731,125.4022,92.7122,0.157,0.338138,widen,meets measured clearance,0.4
+9b0aff1a-f5d8-45aa-96eb-8806e4760efe,+3.3V,F.Cu,track,152.205,81.54,151.5589,82.1861,0.157,0.913723,widen,meets measured clearance,0.4
+9b2246f3-31b8-4721-9b63-c1e456af7874,+3.3V,F.Cu,track,150.275,84.7,150.275,85.2,0.157,0.5,remove,"clearance U1.23,U1.20",0.4
+9bb7edb4-0d62-47d3-9df8-9916af8da1bc,+3.3V,F.Cu,track,155.285,81.54,156.0547,82.3097,0.157,1.08852,widen,meets measured clearance,0.4
+9c65d0ed-f525-485e-afef-48cecf2c3847,+3.3V,B.Cu,track,125.315,86.82,125.2527,86.82,0.157,0.0623,widen,meets measured clearance,0.4
+9ea41357-f448-44f0-8b86-639864bf00a3,+3.3V,F.Cu,track,154.1587,107.79,155.4,107.79,0.157,1.2413,widen,meets measured clearance,0.4
+a1239c36-d9c9-42fd-b4fd-b406cad3b1a4,+3.3V,F.Cu,track,136.5781,82.6233,136.6,82.6014,0.157,0.030971,widen,meets measured clearance,0.4
+a1c81321-6b0c-4e83-b49a-a49e657d83a8,+3.3V,F.Cu,track,133.773,85.242,133.773,83.0062,0.157,2.2358,remove,"clearance C1.2,U1.51,U1.52,U1.53,U1.54,C12.2,U1.55",0.4
+a39a9d77-8eeb-4ccc-aa6b-b498e4c780c9,+3.3V,F.Cu,track,152.1641,103.3491,152.3705,103.3491,0.157,0.2064,widen,meets measured clearance,0.4
+a422f026-c826-4a20-94e1-86dd0805649c,+3.3V,F.Cu,track,136.5781,82.6233,136.9463,82.9915,0.157,0.520713,widen,meets measured clearance,0.4
+a5381d02-d32c-4b91-9385-2d6f03aeb2c9,+3.3V,F.Cu,track,151.5589,85.2,152.125,85.2,0.157,0.5661,widen,meets measured clearance,0.4
+ad39326b-a1fa-47af-9368-dc826ed42657,+3.3V,B.Cu,track,147.63,105.52,147.63,106.804,0.157,1.284,widen,meets measured clearance,0.4
+b00f7976-c347-4014-8f5f-840c64ece011,+3.3V,B.Cu,track,124.6,121.085,125.6297,121.085,0.157,1.0297,widen,meets measured clearance,0.4
+b06240b5-500a-4a4a-8d98-5cddb78a744d,+3.3V,F.Cu,track,148.6,96.875,148.8896,96.5854,0.157,0.409556,remove,clearance U1.99,0.4
+b10b1c9a-e2df-456e-a9ba-b7b714a8439e,+3.3V,F.Cu,track,148.8896,96.5854,148.8896,93.5379,0.157,3.0475,remove,clearance f62782df-9c66-440a-bdfd-3affc7c168c4,0.4
+b23342ac-39b0-40c9-a3e1-99d64cdf1111,+3.3V,B.Cu,track,125.6413,92.4731,126.3881,93.2199,0.157,1.056135,widen,meets measured clearance,0.4
+b4f65acf-5011-4e77-8ab8-03dce104e638,+3.3V,B.Cu,track,171.0853,100.7585,172.2957,101.9689,0.157,1.711764,remove,clearance SW2.2,0.4
+b58f1df1-40e8-43dd-8613-d387c1996e3f,+3.3V,B.Cu,track,168.5135,100.7585,171.0853,100.7585,0.157,2.5718,remove,use In2 plane; remove long span or same-layer plane track,0.4
+b6f50bd3-1cc1-4ac4-ad18-7a85eb5d8c12,+3.3V,F.Cu,track,136.6,82.6014,136.6,81.525,0.157,1.0764,remove,clearance U1.49,0.4
+b748f891-15a4-4a51-8981-bcd4a121e3d2,+3.3V,F.Cu,track,129.0278,104.6672,127.515,106.18,0.157,2.139422,widen,meets measured clearance,0.4
+b83b3eeb-6ee5-44c8-a1d7-1994503c0158,+3.3V,F.Cu,track,160.326,111.271,162.0,112.945,0.157,2.367394,widen,meets measured clearance,0.4
+bb2168b4-b61e-42f9-86dc-fd5cdf42ad01,+3.3V,B.Cu,track,157.9005,94.2755,152.9023,94.2755,0.157,4.9982,remove,"clearance cefd8929-36a9-4f14-a883-ffe04785c242,Y1.2",0.4
+bbb01fc5-6111-4dc1-8dda-0c9f65d66af0,+3.3V,F.Cu,track,148.8896,93.5379,148.6182,93.2665,0.157,0.383818,widen,meets measured clearance,0.4
+beb58c92-fde3-436d-85bb-af0cbf499794,+3.3V,B.Cu,track,131.3715,103.8765,133.235,105.74,0.157,2.635387,remove,use In2 plane; remove long span or same-layer plane track,0.4
+c27c6c95-1745-4840-be93-1fb2c3aac05a,+3.3V,B.Cu,track,149.2206,82.8673,149.7783,83.425,0.157,0.788707,remove,"clearance e4249429-eb30-4e87-b5f5-0bd7250d6b4e,7ece360f-c374-4642-a924-90ca7d121a98",0.4
+c3d9fa35-136a-4d98-a767-c750cda2891b,+3.3V,F.Cu,track,155.285,82.43,152.32,85.395,0.157,4.193143,remove,use In2 plane; remove long span or same-layer plane track,0.4
+c40fefb1-b772-4f79-b4cf-acd04e0ed8b7,+3.3V,B.Cu,track,124.82,90.065,124.82,91.3753,0.157,1.3103,widen,meets measured clearance,0.4
+c4848ff3-c5ab-4aec-86ce-39dd0903c233,+3.3V,B.Cu,track,133.235,105.9848,129.3198,109.9,0.157,5.536929,remove,clearance C17.2,0.4
+c4bae686-0e87-4ab1-a60d-b05a68523cc0,+3.3V,B.Cu,track,170.6213,104.7698,163.4024,104.7698,0.157,7.2189,remove,"clearance 177af177-d12f-4354-9eb1-fb4d9f28f30c,J2.3,J2.2,3ec85008-bbf4-4c8a-b725-3879f2aa2578,J2.4",0.4
+c555c738-92e0-4fa1-850c-702922a56217,+3.3V,F.Cu,track,148.1026,93.2665,148.6182,93.2665,0.157,0.5156,remove,"clearance 81ac93de-c423-4d9f-9d9c-384449a2ec4c,f62782df-9c66-440a-bdfd-3affc7c168c4",0.4
+c5c7aa42-e828-4c7a-8fc9-563a74fb5d2b,+3.3V,F.Cu,track,151.55,126.1625,157.2325,120.48,0.157,8.036269,remove,use In2 plane; remove long span or same-layer plane track,0.4
+c6567b2c-26a7-4e17-b15d-2d4f923cbc2f,+3.3V,B.Cu,track,169.6972,95.7476,168.9629,95.0133,0.157,1.038457,remove,clearance JP2.2,0.4
+c68c4ff4-4395-4445-a900-88ff54ed2043,+3.3V,F.Cu,track,140.3106,105.4101,141.1,104.6207,0.157,1.11638,widen,meets measured clearance,0.4
+c7dc6958-5ab7-44a7-8458-d001848d704d,+3.3V,F.Cu,track,136.9463,83.4862,139.8786,86.4185,0.157,4.146898,remove,clearance 9b9baf36-dd75-4f31-beca-c214cc2b9db6,0.4
+c90f4c09-3bc0-4b4b-b50d-02ccac9e0736,+3.3V,F.Cu,track,151.9934,110.3696,154.1587,108.2043,0.157,3.062197,remove,clearance U10.17,0.4
+cab2cd88-5d41-4d4b-86e3-1d12d7d2f20f,+3.3V,B.Cu,track,126.0264,111.6,125.665,111.6,0.157,0.3614,remove,"clearance U3.4,U3.6",0.4
+cb995224-a8d2-44c7-a0fe-eb1b036a4ea2,+3.3V,B.Cu,track,129.37,106.4,128.3889,107.3811,0.157,1.387485,remove,clearance C16.2,0.4
+cbaaa767-d1d2-45b7-a239-902f5ed49901,+3.3V,F.Cu,track,134.925,96.41,132.96,98.375,0.157,2.77893,remove,use In2 plane; remove long span or same-layer plane track,0.4
+cc290426-d2ad-46b8-8c36-7f523f32419b,+3.3V,F.Cu,track,157.8897,105.0908,160.2293,105.0908,0.157,2.3396,widen,meets measured clearance,0.4
+cc7d05a6-571e-4468-9f50-ac986865be77,+3.3V,In2.Cu,track,161.345,105.905,161.345,112.105,0.157,6.2,remove,use In2 plane; remove long span or same-layer plane track,0.4
+cdbf39a7-5e90-48eb-b207-09f98a446435,+3.3V,B.Cu,track,124.059,88.0137,124.059,89.304,0.157,1.2903,remove,required copper-to-edge 0.5 mm,0.4
+cf117aa8-e02e-494b-97c4-55236769fc64,+3.3V,F.Cu,track,130.1281,91.44,128.3482,93.2199,0.157,2.517159,remove,use In2 plane; remove long span or same-layer plane track,0.4
+cf9065a1-2af0-4893-8e00-f33175c9f4e2,+3.3V,In2.Cu,track,150.6514,102.4953,150.6514,96.9514,0.157,5.5439,remove,"clearance b1a84c74-0c3b-4bbc-993e-abe3fed3a66f,15dc0c76-4e3d-48c5-b36b-45afa444f285",0.4
+d1e4639a-8e2d-4459-ba05-8448d31f8535,+3.3V,F.Cu,track,153.8046,105.268,154.1586,105.622,0.157,0.500632,remove,"clearance 9b07ec5c-a708-4719-992a-80eef0bce829,a48cdd28-506f-46ef-8326-6b9064e8ee10",0.4
+d2e3236f-a3f0-4bd7-9110-8ce0040907d1,+3.3V,F.Cu,track,152.1641,103.3491,151.9114,103.0964,0.157,0.357372,widen,meets measured clearance,0.4
+d3f32fd0-f632-4934-971e-f62fbfb857c3,+3.3V,F.Cu,track,151.235,104.2782,151.235,105.075,0.157,0.7968,widen,meets measured clearance,0.4
+d4b47543-8d12-47fb-9468-8e9cf95c0703,+3.3V,F.Cu,track,126.7094,105.3744,125.2406,105.3744,0.157,1.4688,remove,clearance R2.2,0.4
+d6902fd8-1ea8-4232-b4fd-a64ea288cc9d,+3.3V,F.Cu,track,135.809,95.2,134.925,95.2,0.157,0.884,remove,"clearance U1.74,8ee0df1e-7661-445c-9044-4846a65c5802",0.4
+d751202f-fe27-48b5-b8d9-af58243fb30c,+3.3V,B.Cu,track,153.8549,125.25,156.7048,122.4001,0.157,4.030367,remove,"clearance cd7d98b5-cc54-44c8-bca2-798e0b2874c2,F1.1",0.4
+d9bbedd3-a621-4a47-98b1-38f60a81ac90,+3.3V,B.Cu,track,161.345,105.905,162.4802,105.905,0.157,1.1352,widen,meets measured clearance,0.4
+da730701-7cce-47f0-8835-1db8d38b32b8,+3.3V,B.Cu,track,151.22,125.25,153.8549,125.25,0.157,2.6349,remove,use In2 plane; remove long span or same-layer plane track,0.4
+dab65504-99bd-4172-b141-f5d848e07721,+3.3V,F.Cu,track,149.1847,90.4773,149.462,90.2,0.157,0.392161,remove,"clearance U1.12,a96376bc-d3e4-4a7d-979d-1ef2d00ef234,U1.10",0.4
+db243e98-8896-4d31-9286-2e6831c9d7d2,+3.3V,B.Cu,track,143.1968,82.1058,143.3608,81.9418,0.157,0.231931,remove,clearance U11.18,0.4
+dba18741-4ce0-422f-8aa6-43462ccc2682,+3.3V,F.Cu,track,131.13,91.44,130.1281,91.44,0.157,1.0019,widen,meets measured clearance,0.4
+dbc2f495-b1a4-447f-872a-d9fe97e6bf29,+3.3V,F.Cu,track,160.6355,107.0402,160.326,107.3497,0.157,0.437699,remove,clearance C27.2,0.4
+e1d0642f-d2de-4efc-9612-89b561f75863,+3.3V,B.Cu,track,171.1252,95.7476,169.6972,95.7476,0.157,1.428,remove,clearance JP2.2,0.4
+e2ab5a49-5a69-470e-aec7-328df7ec9820,+3.3V,F.Cu,track,139.076,92.791,138.218,92.791,0.157,0.858,remove,clearance 2beaa3e3-393e-4b6f-919f-8dfc897b8ca2,0.4
+e3aa3f23-a7ac-4b00-b78b-de029924123f,+3.3V,B.Cu,track,141.625,104.7748,140.9459,104.7748,0.157,0.6791,widen,meets measured clearance,0.4
+e4c81f2d-df01-4a03-a222-bf27cf865615,+3.3V,F.Cu,track,153.8046,104.7832,153.8046,105.268,0.157,0.4848,remove,clearance 9b07ec5c-a708-4719-992a-80eef0bce829,0.4
+e52de5f5-8b67-442c-aacc-b065fd1285d2,+3.3V,B.Cu,track,128.237,103.8765,131.3715,103.8765,0.157,3.1345,remove,use In2 plane; remove long span or same-layer plane track,0.4
+e5337b79-01b3-4940-a6a0-4e4a993b5f2f,+3.3V,B.Cu,track,152.6046,110.3696,152.815,110.58,0.157,0.297551,widen,meets measured clearance,0.4
+e7c746c1-0b13-4c2d-b282-5a9bedeeca21,+3.3V,F.Cu,track,149.462,90.2,150.275,90.2,0.157,0.813,remove,"clearance U1.12,a96376bc-d3e4-4a7d-979d-1ef2d00ef234,U1.10",0.4
+e7f42971-02e3-48d0-a178-2abf01c9d256,+3.3V,In2.Cu,track,161.345,112.105,159.2853,114.1647,0.157,2.912856,remove,use In2 plane; remove long span or same-layer plane track,0.4
+e89484ea-f392-472e-bf22-26350a9a3343,+3.3V,B.Cu,track,168.9629,91.0637,170.195,89.8316,0.157,1.742453,remove,clearance 3fa03d7b-0049-42fb-acbe-ff932ad49c0c,0.4
+e97f7a74-c4dd-4495-936d-f1ac03da1ff1,+3.3V,B.Cu,track,161.4314,121.2164,161.4314,122.0401,0.157,0.8237,remove,clearance 70912dfe-c01f-4869-971b-94f535aa9d21,0.4
+ea2c217d-33fe-4610-8fba-0def11c91c0e,+3.3V,F.Cu,track,127.515,106.18,126.7094,105.3744,0.157,1.13929,widen,meets measured clearance,0.4
+eed16692-fd93-43cb-b1bf-2104c20716f1,+3.3V,B.Cu,track,139.7692,82.1058,143.1968,82.1058,0.157,3.4276,remove,"clearance U11.18,U11.17",0.4
+eede1179-6e50-436f-82ad-98fdf5c7e097,+3.3V,B.Cu,track,133.235,105.74,133.235,105.9848,0.157,0.2448,widen,meets measured clearance,0.4
+ef8aab97-9052-4d84-a0fa-ca4cbf0c6b54,+3.3V,B.Cu,track,124.6,106.735,126.13,106.735,0.157,1.53,widen,meets measured clearance,0.4
+f09cc052-bf12-4d6b-a610-c8cf0a869346,+3.3V,B.Cu,track,161.4314,122.2183,161.4314,122.0401,0.157,0.1782,remove,clearance 70912dfe-c01f-4869-971b-94f535aa9d21,0.4
+f0eda533-f0df-4aa3-be0a-411de8e7c257,+3.3V,In2.Cu,track,159.2853,114.1647,159.2853,119.0703,0.157,4.9056,remove,"clearance RV1.3,RV1.2",0.4
+f1112ded-0478-46db-9f6f-e51d457d2900,+3.3V,F.Cu,track,152.125,85.2,152.32,85.395,0.157,0.275772,widen,meets measured clearance,0.4
+f2df2597-fbb9-4ff3-a4ab-10f53e9d6ecc,+3.3V,B.Cu,track,127.0061,107.3811,126.8574,107.2324,0.157,0.210294,widen,meets measured clearance,0.4
+f563c1c3-6d62-40c5-a13e-fea8c2e2074f,+3.3V,B.Cu,track,151.1956,110.3696,152.6046,110.3696,0.157,1.409,widen,meets measured clearance,0.4
+f79a2b35-49a9-402c-9d56-f8f527c7b26c,+3.3V,F.Cu,track,134.925,95.2,134.925,96.41,0.157,1.21,remove,clearance U1.74,0.4
+f8a64eef-c1e7-4aa8-819c-02dfaac73de2,+3.3V,F.Cu,track,151.485,92.7,150.275,92.7,0.157,1.21,remove,"clearance U1.7,U1.5",0.4
+f92954ee-8d08-484a-ae70-4cfcd8f3a2ee,+3.3V,F.Cu,track,150.275,86.2,148.9935,86.2,0.157,1.2815,remove,"clearance U1.20,U1.18",0.4
+fb709539-e990-494b-be12-bb914d00605a,+3.3V,B.Cu,track,153.43,83.425,153.64,83.635,0.157,0.296985,widen,meets measured clearance,0.4
+fed1f7e4-d865-4e1e-8334-a11e49a29436,+3.3V,B.Cu,track,126.975,110.6514,126.0264,111.6,0.157,1.341523,remove,"clearance U3.4,U3.6",0.4
+0a2d2b1c-e817-4d68-ac34-abe57ea10c84,/+3V0,B.Cu,track,161.1539,96.1029,161.1539,96.4539,0.157,0.351,remove,"clearance R8.1,C20.2",0.4
+1104c5bb-fc20-49d5-bf03-a105f5747cbb,/+3V0,B.Cu,track,160.8184,80.8916,160.68,81.03,0.157,0.195727,widen,meets measured clearance,0.4
+1110189d-4463-43ac-9e45-c1575316a989,/+3V0,F.Cu,track,161.8851,95.8849,161.8851,97.7501,0.157,1.8652,remove,"clearance 7cb5976d-5774-4001-a796-dbc88a38a02e,4f74903d-55db-4440-beac-a22fa8354f3d,95692c33-5b66-4dbc-bd3f-e62c2a84465f,ed72a563-74f3-44f9-86d4-9dddad9bf501,1e9feb31-57f9-48c2-ada8-3ce3cf103e8e,7844b959-0e9f-4e25-9b27-9140d14c2a97",0.4
+11fe17a1-bd88-423a-977b-124ec601c23d,/+3V0,B.Cu,track,160.39,93.64,160.39,95.339,0.157,1.699,widen,meets measured clearance,0.4
+17f7b271-5f15-4643-994f-4d5fc3246727,/+3V0,B.Cu,track,164.9918,95.6071,165.6288,95.6071,0.157,0.637,widen,meets measured clearance,0.4
+27caf618-1d3b-432b-a48f-ef9fb59ac7cc,/+3V0,B.Cu,track,166.3168,80.9295,165.3838,81.8625,0.157,1.319461,widen,meets measured clearance,0.4
+2f9227a9-1c82-4c34-9ac9-afb5612ca5df,/+3V0,F.Cu,track,164.7881,96.4478,165.6288,95.6071,0.157,1.188929,remove,clearance C29.2,0.4
+33a00ba8-8209-4e0a-be10-4e9ee0fdb67f,/+3V0,F.Cu,track,161.8851,97.7501,161.4852,98.15,0.157,0.565544,widen,meets measured clearance,0.4
+3ad787d9-97c8-41f0-af83-14c2bb35a7c5,/+3V0,In2.Cu,track,165.6288,95.6071,166.3168,94.9191,0.157,0.972979,widen,meets measured clearance,0.4
+3d4df61d-69fa-439b-96c4-857cf7100d35,/+3V0,F.Cu,track,160.7513,98.15,160.2,98.15,0.157,0.5513,widen,meets measured clearance,0.4
+41ae65b3-8459-4c1c-97d1-9c2741ca3df3,/+3V0,B.Cu,track,160.39,95.339,161.1539,96.1029,0.157,1.080318,remove,clearance R8.1,0.4
+4259eab8-75e4-42a5-a553-467194ef8ee5,/+3V0,B.Cu,track,163.0841,97.5148,164.9918,95.6071,0.157,2.697895,remove,clearance SW2.1,0.4
+7156e88e-c12e-4c48-a286-316cab985ab8,/+3V0,In2.Cu,track,166.3168,94.9191,166.3168,80.9295,0.157,13.9896,widen,meets measured clearance,0.4
+71ddae9a-dd18-4b0b-80c9-1048ffaa39d3,/+3V0,B.Cu,track,162.2148,97.5148,163.0841,97.5148,0.157,0.8693,remove,clearance 7844b959-0e9f-4e25-9b27-9140d14c2a97,0.4
+8f0e008f-f0e5-4d06-9574-f150303179c3,/+3V0,B.Cu,track,161.1539,96.4539,162.2148,97.5148,0.157,1.500339,remove,"clearance C20.2,7844b959-0e9f-4e25-9b27-9140d14c2a97",0.4
+b4902367-9fe2-4574-9d60-a1375c5908ef,/+3V0,F.Cu,track,163.4178,96.4478,164.7881,96.4478,0.157,1.3703,remove,clearance C29.2,0.4
+bf566c95-441b-4c0f-a497-0a6ad2e07435,/+3V0,B.Cu,track,164.45,81.8625,163.4791,80.8916,0.157,1.37306,widen,meets measured clearance,0.4
+ce8d266a-8c4c-4951-bc62-664fcccaf4a4,/+3V0,F.Cu,track,160.7513,98.15,161.4852,98.15,0.157,0.7339,widen,meets measured clearance,0.4
+d204eab8-839d-4b65-83ef-ac2b4e8ed328,/+3V0,B.Cu,track,153.5678,92.067,153.8705,92.067,0.157,0.3027,widen,meets measured clearance,0.4
+d8f1767a-b82e-4b40-9ace-d699a2cfb938,/+3V0,B.Cu,track,165.3838,81.8625,164.45,81.8625,0.157,0.9338,widen,meets measured clearance,0.4
+dd5013db-4c3f-4348-a25c-aa53c9542abd,/+3V0,B.Cu,track,163.4791,80.8916,160.8184,80.8916,0.157,2.6607,remove,clearance U6.4,0.4
+e1b36742-e843-46de-a623-75a021a0c1de,/+3V0,F.Cu,track,162.37,95.4,161.8851,95.8849,0.157,0.685752,remove,"clearance 7cb5976d-5774-4001-a796-dbc88a38a02e,4f74903d-55db-4440-beac-a22fa8354f3d",0.4
+e99c4e7a-4b62-41e1-9519-4e4352724819,/+3V0,B.Cu,track,153.8705,92.067,154.375,91.5625,0.157,0.713471,widen,meets measured clearance,0.4
+f52f2621-af92-40d3-8e0d-391636f4967a,/+3V0,F.Cu,track,162.37,95.4,163.4178,96.4478,0.157,1.481813,widen,meets measured clearance,0.4
+0d111d76-1b6d-42fc-84bb-d2cfec8e995b,/+3V8,F.Cu,track,162.167,80.537,159.4264,80.61,0.157,2.741572,remove,required copper-to-edge 0.5 mm,0.4
+3b417ec0-ea47-47ef-a05c-8d2d00e5c844,/+3V8,B.Cu,track,159.4264,80.61,158.6305,80.537,0.157,0.799241,remove,required copper-to-edge 0.5 mm,0.4
+42114ab0-efd7-4ee8-8b73-8466f641cc9f,/+3V8,B.Cu,track,160.3012,99.7112,161.9865,99.7112,0.157,1.6853,remove,"clearance C28.2,69d6c8a5-b7b6-47e9-9145-659f87ceed30,C26.2",0.4
+422c9ccd-617b-47d6-b692-5861501e4b79,/+3V8,B.Cu,track,161.9865,99.7112,162.2608,99.4369,0.157,0.387919,widen,meets measured clearance,0.4
+5d9503e6-e275-41e5-86c1-6820b7494c64,/+3V8,F.Cu,track,160.2,100.25,161.4852,100.25,0.157,1.2852,widen,meets measured clearance,0.4
+781e8ec5-f746-493f-8f0a-2c61c7db1626,/+3V8,F.Cu,track,162.2608,99.4369,162.2608,99.4744,0.157,0.0375,widen,meets measured clearance,0.4
+89b4c311-4f1e-4960-ac6c-c8fd53b9d98b,/+3V8,B.Cu,track,158.6305,80.537,157.95,81.2175,0.157,0.962372,remove,required copper-to-edge 0.5 mm,0.4
+9fa41241-77fc-4a96-a669-c4aa5389358a,/+3V8,In2.Cu,track,162.2608,99.4369,159.4264,96.6025,0.157,4.008447,widen,meets measured clearance,0.4
+acf4c7a3-c454-4e54-b03b-b192faa49327,/+3V8,In2.Cu,track,159.4264,96.6025,159.4264,80.61,0.157,15.9925,remove,required copper-to-edge 0.5 mm,0.4
+ba43726b-8061-4d75-ae25-aec716f2da60,/+3V8,B.Cu,track,159.29,98.7,160.3012,99.7112,0.157,1.430053,remove,"clearance d48fccb2-e2ba-4453-9ee7-a9bbe6de08b0,69d6c8a5-b7b6-47e9-9145-659f87ceed30",0.4
+dc1eb06d-c7de-4083-8997-ec77659ed5f1,/+3V8,F.Cu,track,162.66,81.03,162.167,80.537,0.157,0.697207,remove,required copper-to-edge 0.5 mm,0.4
+de85edca-3032-40d8-87be-3962eed5b787,/+3V8,F.Cu,track,162.2608,99.4744,161.4852,100.25,0.157,1.096864,widen,meets measured clearance,0.4
+0107ba58-ed72-4705-8e68-ed0619319ba9,/+5VP,In2.Cu,track,147.5833,84.4595,148.3785,83.6643,0.157,1.124583,remove,clearance 9cc82fa6-8733-4200-8661-3ac9c16b19b8,0.4
+0271c230-d340-4ff1-b0b6-8a6aca7c239a,/+5VP,In2.Cu,track,146.9526,99.2058,147.151,99.0074,0.157,0.28058,remove,"clearance 2fa7b2ed-9e7e-422f-914a-5a1ec6889c27,8d8b4167-c8bf-47c7-b05b-dee375f88dbb,1128f9dd-d411-4fe7-944a-00bbde9cf44f,9ec72f2b-b370-4840-841f-27aa40f507c0",0.4
+053647cd-4080-4288-b427-e59efa11dda8,/+5VP,F.Cu,track,154.3888,126.5136,154.3888,128.4375,0.157,1.9239,remove,clearance C7.2,0.4
+190aabc8-65b9-4bcd-8e58-ac28ba041e72,/+5VP,B.Cu,track,162.7252,85.3648,163.9697,85.3648,0.157,1.2445,remove,clearance SW1.1,0.4
+21cd8a4f-6406-4020-988b-53ad1c321bfe,/+5VP,B.Cu,track,156.1882,83.0925,157.0,83.0925,0.157,0.8118,widen,meets measured clearance,0.4
+305df47c-029c-4fee-b9af-3b290c86a489,/+5VP,B.Cu,track,159.646,124.984,155.9184,124.984,0.157,3.7276,widen,meets measured clearance,0.4
+33d91c64-92fc-4ef5-ba44-0d300bf93282,/+5VP,B.Cu,track,162.3055,84.382,162.55,84.1375,0.157,0.345775,widen,meets measured clearance,0.4
+33f68a1b-174b-4d1e-b0d2-ee91fad617dc,/+5VP,In2.Cu,track,146.9526,116.0182,146.9526,99.2058,0.157,16.8124,remove,"clearance 2fa7b2ed-9e7e-422f-914a-5a1ec6889c27,8d8b4167-c8bf-47c7-b05b-dee375f88dbb,1128f9dd-d411-4fe7-944a-00bbde9cf44f,9ec72f2b-b370-4840-841f-27aa40f507c0",0.4
+3720cd2e-4f02-4384-9a2e-25c1a3735163,/+5VP,B.Cu,track,166.62,84.47,166.2875,84.1375,0.35,0.470226,widen,meets measured clearance,0.4
+3f29a5e1-157e-4573-b05b-b189963ebcfa,/+5VP,B.Cu,track,163.9697,85.3648,165.197,84.1375,0.157,1.735664,remove,clearance SW1.1,0.4
+435d3207-e365-408d-92b0-1fa1fd4542a4,/+5VP,B.Cu,track,160.292,84.382,162.3055,84.382,0.157,2.0135,widen,meets measured clearance,0.4
+49cdbc2a-30b4-4d65-bd7e-08e1725d8291,/+5VP,B.Cu,track,162.0,86.09,162.7252,85.3648,0.157,1.025588,widen,meets measured clearance,0.4
+4e11f672-3356-4919-9152-ca07028cd9a1,/+5VP,B.Cu,track,166.2875,84.1375,165.197,84.1375,0.35,1.0905,widen,meets measured clearance,0.4
+535e568e-ebd8-4f1e-8fc1-dc6ce3099b88,/+5VP,In2.Cu,track,147.5833,85.5311,147.5833,84.4595,0.157,1.0716,remove,"clearance 080c71b1-0ce6-4cc9-a21d-d0f164937741,3344da39-e01b-4a78-97fb-c79ab660e092,2ce8d188-9fb9-4680-8027-ea60a7f1f03b",0.4
+5615ded0-5d67-4df3-b351-7c789218a6da,/+5VP,In2.Cu,track,147.0653,88.6518,147.0653,86.0491,0.157,2.6027,remove,"clearance 3344da39-e01b-4a78-97fb-c79ab660e092,b4edfd53-bc03-4e95-88c3-a6fc1c0dff51,5b4a7284-976b-4f10-8084-58342206b4a1,c84cf5ee-8edd-4377-9bb1-0f9d58923b9b",0.4
+66164f34-d62d-4ab6-bfd3-bbcfac58ea79,/+5VP,B.Cu,track,159.0025,83.0925,157.0,83.0925,0.35,2.0025,remove,"clearance b4b94c54-ecc0-4d83-808e-503b04517b1b,120c7bbe-c03f-47cd-be43-438660ad3188",0.4
+68044bb0-f779-490d-9054-223070b4eb01,/+5VP,F.Cu,track,155.9184,124.984,154.3888,126.5136,0.157,2.163181,remove,clearance C7.2,0.4
+6abdb393-4fd4-4842-97da-9e76e25f4ff8,/+5VP,F.Cu,track,153.45,128.0299,152.8491,127.429,0.157,0.849801,remove,clearance U5.2,0.4
+7f260345-40c8-42b3-98cb-ed7b53a31845,/+5VP,F.Cu,track,154.9275,128.4375,155.4,128.91,0.157,0.668216,widen,meets measured clearance,0.4
+8eb4de81-a30f-4876-a681-ffd9ce40e93d,/+5VP,B.Cu,track,162.0,86.09,160.292,84.382,0.35,2.415477,widen,meets measured clearance,0.4
+9287f46d-4a63-49aa-954b-ff98c478b1d6,/+5VP,F.Cu,track,153.45,128.4375,153.45,128.0299,0.157,0.4076,widen,meets measured clearance,0.4
+a64eb1f1-085d-4209-bcd8-18351f2d29b3,/+5VP,B.Cu,track,160.4,124.23,159.646,124.984,0.157,1.066317,widen,meets measured clearance,0.4
+a695a0ce-02e9-420b-8949-9b1affbe89a4,/+5VP,In2.Cu,track,146.9244,88.7927,147.0653,88.6518,0.157,0.199263,remove,"clearance b4edfd53-bc03-4e95-88c3-a6fc1c0dff51,5b4a7284-976b-4f10-8084-58342206b4a1,9f760dd2-949e-475a-abaa-c5f3cc662aeb,c84cf5ee-8edd-4377-9bb1-0f9d58923b9b",0.4
+b2d22756-a75d-4ed7-bf4d-92828d23330c,/+5VP,In2.Cu,track,147.151,99.0074,147.151,90.8723,0.157,8.1351,remove,"clearance 3cab1980-4dfd-4d64-a154-1fbed558ce1c,833e858f-f07f-4e08-854e-6ae8bda3c8ae,2fa7b2ed-9e7e-422f-914a-5a1ec6889c27,8d8b4167-c8bf-47c7-b05b-dee375f88dbb,1128f9dd-d411-4fe7-944a-00bbde9cf44f",0.4
+b7c20b20-e26c-462f-ac13-1f2917456f53,/+5VP,F.Cu,track,154.3888,128.4375,154.9275,128.4375,0.157,0.5387,widen,meets measured clearance,0.4
+b845aa7f-5b7d-4124-b413-0cb80874afbd,/+5VP,B.Cu,track,160.292,84.382,159.0025,83.0925,0.35,1.823628,remove,clearance 120c7bbe-c03f-47cd-be43-438660ad3188,0.4
+ba08b75f-30fc-4aa1-9279-776cbd3a92d2,/+5VP,In2.Cu,track,147.0653,86.0491,147.5833,85.5311,0.157,0.732563,remove,"clearance 3344da39-e01b-4a78-97fb-c79ab660e092,b4edfd53-bc03-4e95-88c3-a6fc1c0dff51,2ce8d188-9fb9-4680-8027-ea60a7f1f03b",0.4
+ce5a74dc-032f-4764-a789-46bcde906735,/+5VP,B.Cu,track,155.2431,84.0376,156.1882,83.0925,0.157,1.336573,widen,meets measured clearance,0.4
+d1619e02-035e-463f-a51b-94313637aebb,/+5VP,F.Cu,track,152.1914,127.429,151.55,128.0704,0.157,0.907077,remove,clearance U5.2,0.4
+d6c38276-7821-470a-bb4a-9ff6afbbef4d,/+5VP,In2.Cu,track,147.151,90.8723,146.9244,90.6457,0.157,0.320461,remove,"clearance 9f760dd2-949e-475a-abaa-c5f3cc662aeb,3cab1980-4dfd-4d64-a154-1fbed558ce1c,833e858f-f07f-4e08-854e-6ae8bda3c8ae,2fa7b2ed-9e7e-422f-914a-5a1ec6889c27",0.4
+dcd1a3ad-3c1f-4c24-be80-b05dd6bce530,/+5VP,F.Cu,track,152.8491,127.429,152.1914,127.429,0.157,0.6577,remove,clearance U5.2,0.4
+e2036d46-69ee-4473-8715-f13249552fa1,/+5VP,F.Cu,track,153.45,128.4375,154.3888,128.4375,0.157,0.9388,widen,meets measured clearance,0.4
+e6115119-dc56-4842-9466-143329fc7bf7,/+5VP,F.Cu,track,151.55,128.0704,151.55,128.4375,0.157,0.3671,widen,meets measured clearance,0.4
+ea7c8188-ac62-46f3-a2ef-6cd0197c4cb9,/+5VP,In2.Cu,track,148.3785,83.6643,154.8698,83.6643,0.157,6.4913,remove,clearance 9cc82fa6-8733-4200-8661-3ac9c16b19b8,0.4
+ed681f68-2ca0-4063-acc4-d35a466ddbbc,/+5VP,In2.Cu,track,154.8698,83.6643,155.2431,84.0376,0.157,0.527926,widen,meets measured clearance,0.4
+f3a03ed7-176b-4533-aa8d-1575d304588d,/+5VP,In2.Cu,track,155.9184,124.984,146.9526,116.0182,0.157,12.679556,remove,clearance 9ec72f2b-b370-4840-841f-27aa40f507c0,0.4
+f50659f3-9303-454e-8fe1-2d76a3d0d5a7,/+5VP,In2.Cu,track,146.9244,90.6457,146.9244,88.7927,0.157,1.853,remove,"clearance b4edfd53-bc03-4e95-88c3-a6fc1c0dff51,5b4a7284-976b-4f10-8084-58342206b4a1,9f760dd2-949e-475a-abaa-c5f3cc662aeb,c84cf5ee-8edd-4377-9bb1-0f9d58923b9b,833e858f-f07f-4e08-854e-6ae8bda3c8ae,2fa7b2ed-9e7e-422f-914a-5a1ec6889c27",0.4
+fd59af09-ee3b-49f7-bc57-439d0ef477b3,/+5VP,B.Cu,track,165.197,84.1375,164.45,84.1375,0.35,0.747,widen,meets measured clearance,0.4
+21f46297-d672-470e-9dbc-ae68db989d38,/+5V_IN,B.Cu,track,154.4,122.0625,154.4588,122.0037,0.157,0.083156,widen,meets measured clearance,0.5
+27a5a0b2-77f8-4ebb-87b6-4009dd7eb339,/+5V_IN,F.Cu,track,160.9074,122.0926,160.98,122.02,0.42,0.102672,widen,meets measured clearance,0.5
+2af16d75-cab1-4c2a-8cbc-7974ee6fae54,/+5V_IN,F.Cu,track,163.02,122.02,163.52,122.52,0.42,0.707107,remove,clearance 0102bb8d-4fa9-438b-9ab5-aa3191252a0c,0.5
+59162cce-8825-4029-a2d4-e34b41183922,/+5V_IN,F.Cu,track,160.48,123.47,160.48,122.52,0.42,0.95,widen,meets measured clearance,0.5
+bbdde94c-5777-4349-814e-1500a659d3b3,/+5V_IN,F.Cu,track,163.52,122.52,163.52,123.47,0.42,0.95,remove,clearance 0102bb8d-4fa9-438b-9ab5-aa3191252a0c,0.5
+cd7d98b5-cc54-44c8-bca2-798e0b2874c2,/+5V_IN,B.Cu,track,154.4588,122.0037,160.8184,122.0037,0.157,6.3596,remove,"clearance 4cfa49ed-ed28-4b22-9302-fc6594230eb3,075ca814-5854-4b97-95d4-254eeef391c7,d751202f-fe27-48b5-b8d9-af58243fb30c",0.5
+d2a29562-a47f-446a-bfb7-23bbdf713cf5,/+5V_IN,F.Cu,track,160.48,122.52,160.9074,122.0926,0.42,0.604435,widen,meets measured clearance,0.5
+ebe24ca5-b558-4af5-8a6e-4fb45305140d,/+5V_IN,F.Cu,track,160.8185,122.0037,160.9074,122.0926,0.157,0.125724,widen,meets measured clearance,0.5
+f1d50ab4-c806-4ad6-8146-bb5faa038ab8,/+5V_IN,F.Cu,track,160.8184,122.0037,160.8185,122.0037,0.157,0.0001,widen,meets measured clearance,0.5
+fe834abf-f0cf-4fe6-b8f5-f83d4ca0dcc5,/+5V_IN,F.Cu,track,160.98,122.02,163.02,122.02,0.42,2.04,remove,clearance 0102bb8d-4fa9-438b-9ab5-aa3191252a0c,0.5
+85e03083-71aa-49f4-93c6-36807ab97621,/OLED_VCC,F.Cu,track,166.2287,83.4187,167.06,84.25,0.157,1.175636,widen,meets measured clearance,0.4
+878de1a2-6bca-4abc-85de-dce9a00f5754,/OLED_VCC,F.Cu,track,160.2,84.85,162.4388,84.85,0.157,2.2388,widen,meets measured clearance,0.4
+d7848719-ac4c-4cc9-b806-521e55eadebb,/OLED_VCC,F.Cu,track,163.8701,83.4187,166.2287,83.4187,0.157,2.3586,remove,clearance C30.1,0.4
+e603c48a-dcc8-4d0d-afa6-4b37576080ed,/OLED_VCC,F.Cu,track,162.4388,84.85,163.8701,83.4187,0.157,2.024164,widen,meets measured clearance,0.4
+0506d6d1-0531-4cc0-becf-b7d88aad6c61,/PI_3V3,In2.Cu,track,135.702,85.9964,135.702,98.608,0.157,12.6116,remove,clearance cdf6a571-bd67-4915-bb06-fccd64fa1303,0.4
+0897e323-18d3-4547-8919-79104fd20b19,/PI_3V3,B.Cu,track,137.96,83.21,137.96,80.78,0.2,2.43,remove,"clearance U14.1,U14.2",0.4
+0a0c8397-f3ef-4f0c-850d-73d5bbb47c1a,/PI_3V3,F.Cu,track,143.3808,105.7805,143.3808,101.7166,0.157,4.0639,remove,"clearance c3bba792-d609-4d73-9bb0-0dec4ecee7e7,U12.6,U12.5",0.4
+11b25aa3-b032-4ae8-a36c-bb171c9df634,/PI_3V3,B.Cu,track,137.96,80.78,138.14,80.6,0.2,0.254558,remove,required copper-to-edge 0.5 mm,0.4
+138f43b3-41f3-4f3f-8f99-437ca9fa91e6,/PI_3V3,In2.Cu,track,132.5,114.237,132.5,126.5148,0.157,12.2778,widen,meets measured clearance,0.4
+1ddca2e9-c9b4-4ff3-81e2-e442e1ea6c48,/PI_3V3,B.Cu,track,127.7198,85.0272,127.6386,84.946,0.157,0.114834,widen,meets measured clearance,0.4
+1f3d815c-a8ea-47a7-bec9-ca5de5acddaf,/PI_3V3,In2.Cu,track,135.702,98.608,135.9515,98.8575,0.157,0.352846,remove,clearance cdf6a571-bd67-4915-bb06-fccd64fa1303,0.4
+263e933d-f2e4-4c7d-8a6b-19081eda4717,/PI_3V3,F.Cu,track,140.4409,106.2961,142.8652,106.2961,0.157,2.4243,remove,"clearance 2713d50f-ca84-46e1-bcdb-a57a2effae0c,933c4aaf-01c8-4f94-9308-e6fe481a85f5,1ea06cbe-1c93-4cd6-9c78-cfacf31a32c2,416a9be6-8f84-4b81-8e4b-fc9bd5a94a15,b8caf591-354c-44ba-8495-38f0c4235458,c5e29c17-95b1-4b1d-a94b-1c848f3ad8fa",0.4
+319cab6b-fd9e-407b-87ee-8d8a4a1e1f52,/PI_3V3,B.Cu,track,155.198,110.1278,153.9602,108.89,0.157,1.750514,remove,clearance R25.2,0.4
+49744ff2-36c4-4d3b-903f-95e49fd1cb28,/PI_3V3,In2.Cu,track,131.6466,81.941,135.702,85.9964,0.157,5.735202,widen,meets measured clearance,0.4
+4c727878-9137-4ec2-b258-8a03e9ac7e6c,/PI_3V3,F.Cu,track,143.5231,100.3669,144.065,99.825,0.157,0.766362,widen,meets measured clearance,0.4
+4ca26dcf-3226-4944-ab18-5973f61ec060,/PI_3V3,In2.Cu,track,139.2892,107.4478,132.5,114.237,0.157,9.601379,widen,meets measured clearance,0.4
+5892c63a-aa1e-4a67-9c67-70d3b96ec897,/PI_3V3,F.Cu,track,143.5231,101.5743,143.5231,100.3669,0.157,1.2074,remove,clearance c3bba792-d609-4d73-9bb0-0dec4ecee7e7,0.4
+5e7bda0d-1e4c-4c0e-ab56-182f38c61d50,/PI_3V3,B.Cu,track,153.3524,112.9366,155.198,111.091,0.157,2.610073,remove,clearance R25.2,0.4
+64eb9eb0-ba1a-4ccd-a350-100d8a111e39,/PI_3V3,B.Cu,track,138.14,80.6,141.11,80.6,0.2,2.97,remove,required copper-to-edge 0.5 mm,0.4
+6cec964e-cb3a-4404-8cda-55bbfda9c035,/PI_3V3,B.Cu,track,137.7458,83.4582,137.7458,83.3568,0.157,0.1014,widen,meets measured clearance,0.4
+6d550a01-e394-4b97-a500-6bf7d4befb60,/PI_3V3,B.Cu,track,137.78,83.39,137.96,83.21,0.2,0.254558,widen,meets measured clearance,0.4
+6e52af7a-51e5-403c-bdc8-44b36665c2f8,/PI_3V3,B.Cu,track,127.9,88.415,127.7198,88.415,0.157,0.1802,widen,meets measured clearance,0.4
+6f27ac83-5f76-4468-90a4-59183acb7256,/PI_3V3,B.Cu,track,137.7458,83.3568,137.7458,83.4582,0.157,0.1014,widen,meets measured clearance,0.4
+78bf61b8-d837-4b15-b205-bf9b0db5c801,/PI_3V3,B.Cu,track,141.11,80.6,142.01,81.5,0.2,1.272792,remove,required copper-to-edge 0.5 mm,0.4
+8553e6ee-d2de-4c3e-a67c-ce8b15a46b86,/PI_3V3,B.Cu,track,137.7458,83.3568,137.78,83.39,0.2,0.047664,widen,meets measured clearance,0.4
+87b39826-bd8b-42d7-a654-33d3bb57eb1b,/PI_3V3,B.Cu,track,132.5,127.65,133.6352,127.65,0.157,1.1352,widen,meets measured clearance,0.4
+8a435f01-12fe-4bbf-8fb8-236f0c02f908,/PI_3V3,B.Cu,track,127.7198,88.415,126.36,88.415,0.157,1.3598,widen,meets measured clearance,0.4
+8acaf2b0-cc3b-473e-a6a3-ecf9914b2012,/PI_3V3,In2.Cu,track,140.4409,106.2961,139.2892,107.4478,0.157,1.62875,widen,meets measured clearance,0.4
+9569072b-3950-43a2-a4c2-7b2b173f4a8a,/PI_3V3,In2.Cu,track,135.9515,98.8575,135.9515,99.3423,0.157,0.4848,remove,clearance cdf6a571-bd67-4915-bb06-fccd64fa1303,0.4
+9b4e0e52-55ea-4d84-af9f-06541dd2e802,/PI_3V3,In2.Cu,track,135.9515,99.3423,135.7004,99.5934,0.157,0.355109,remove,clearance cdf6a571-bd67-4915-bb06-fccd64fa1303,0.4
+9b53fafe-f343-4194-969e-fdbd6723216a,/PI_3V3,B.Cu,track,133.6352,127.4371,148.1357,112.9366,0.157,20.506804,remove,clearance J4.2,0.4
+9f9050ed-4a97-467f-ba62-c3c796e9ef67,/PI_3V3,In2.Cu,track,135.7004,99.5934,135.7004,103.859,0.157,4.2656,remove,"clearance cdf6a571-bd67-4915-bb06-fccd64fa1303,3d3d8617-cba7-47d2-a7c7-20cce35c6ff2,8b0fe231-0cd5-4128-a5d7-fe69b7b540c4",0.4
+a759e7ad-67d4-431e-9750-b4c0c9b797a8,/PI_3V3,In2.Cu,track,135.7004,103.859,139.2892,107.4478,0.157,5.07533,remove,clearance 8b0fe231-0cd5-4128-a5d7-fe69b7b540c4,0.4
+b04acfda-9e63-430a-85c1-076d8cb85bad,/PI_3V3,B.Cu,track,142.01,81.5,142.05,81.52,0.2,0.044721,widen,meets measured clearance,0.4
+b20f5961-22f9-45db-9034-d3d229d209f2,/PI_3V3,B.Cu,track,133.6352,127.65,133.6352,127.4371,0.157,0.2129,widen,meets measured clearance,0.4
+d09a2131-ebf9-4902-b012-49370bafe9c5,/PI_3V3,F.Cu,track,143.3808,101.7166,143.5231,101.5743,0.157,0.201243,remove,clearance c3bba792-d609-4d73-9bb0-0dec4ecee7e7,0.4
+d3afcb14-dfd9-40ba-9627-90feafe93935,/PI_3V3,B.Cu,track,148.1357,112.9366,153.3524,112.9366,0.157,5.2167,widen,meets measured clearance,0.4
+d3ce0c5b-36b5-41f9-a8a2-44fbc69211bd,/PI_3V3,In2.Cu,track,132.5,127.65,132.5,126.5148,0.157,1.1352,widen,meets measured clearance,0.4
+dcae6c98-54b8-4cfb-8985-00a5d0dd8efa,/PI_3V3,B.Cu,track,127.7198,88.415,127.7198,85.0272,0.157,3.3878,remove,clearance R28.2,0.4
+e2d15c9a-47a0-491c-adeb-4dc7aa9175cc,/PI_3V3,F.Cu,track,131.6466,81.941,131.451,81.941,0.157,0.1956,widen,meets measured clearance,0.4
+eb8cd80e-64c7-4f57-b0ed-27ca6925f77a,/PI_3V3,B.Cu,track,153.9602,108.89,153.2,108.89,0.157,0.7602,widen,meets measured clearance,0.4
+f68cd977-df28-4499-a29d-5e176859728b,/PI_3V3,B.Cu,track,155.198,111.091,155.198,110.1278,0.157,0.9632,remove,clearance R25.2,0.4
+ff18b1ff-2ba7-471d-80a4-d43b5354cb72,/PI_3V3,F.Cu,track,142.8652,106.2961,143.3808,105.7805,0.157,0.729169,remove,"clearance U12.5,2713d50f-ca84-46e1-bcdb-a57a2effae0c",0.4
+ffc06ec9-fa1c-443f-a47f-84ea7893a537,/PI_3V3,F.Cu,track,131.451,81.941,130.54,81.03,0.157,1.288349,widen,meets measured clearance,0.4
+2fb1fe9b-1cc0-4cf6-8aca-603f6ed99da7,Net-(BT1-+),In2.Cu,track,129.6836,94.0014,129.6836,81.7822,0.157,12.2192,remove,"clearance 7321e926-8d6e-4960-8086-8d6f07f86af4,7cb71d58-332f-42ea-bd23-8813c4218e65,0b2c6d0e-7b8a-4fdd-a7fc-b04f4d343baf,d1b1eccb-9e72-48d2-aebe-de9a11cced62",0.4
+32593a3f-155e-485f-b7bc-f0266782cb0c,Net-(BT1-+),B.Cu,track,128.2353,83.7619,130.0169,83.7619,0.157,1.7816,widen,meets measured clearance,0.4
+4780408b-9474-44aa-aa74-6800872a5a52,Net-(BT1-+),In2.Cu,track,127.663,80.9246,127.663,81.438,0.157,0.5134,remove,clearance dc3f9ed7-d55f-46bc-8784-bce287fd42c2,0.4
+536f0097-8244-4586-ac36-6fdaf111e9fb,Net-(BT1-+),In2.Cu,track,128.7269,113.1021,129.6053,112.2237,0.157,1.242245,widen,meets measured clearance,0.4
+556694b7-55eb-4c92-a903-c6e670182bd5,Net-(BT1-+),B.Cu,track,130.0169,83.7619,130.05,83.795,0.157,0.04681,widen,meets measured clearance,0.4
+5ba62717-0187-434d-b35c-08972bd06236,Net-(BT1-+),In2.Cu,track,127.8171,81.5921,127.8171,83.3437,0.157,1.7516,remove,"clearance dc3f9ed7-d55f-46bc-8784-bce287fd42c2,8636f5d3-e0e0-40c3-a475-6c72d0a321db",0.4
+7ab7cf98-2117-440c-a84f-f76a1ba197e0,Net-(BT1-+),In2.Cu,track,128.5029,80.6015,127.9861,80.6015,0.157,0.5168,remove,required copper-to-edge 0.5 mm,0.4
+946b3d54-3b26-4e85-bf70-c787363f7ed8,Net-(BT1-+),In2.Cu,track,129.6053,112.2237,129.6053,94.0797,0.157,18.144,remove,"clearance 540bd8ba-951c-42a6-b9d5-bea9c51c41b6,83afcbf6-b74a-48f7-9987-be39982d18af,15700fcf-c8e2-412a-a528-73d04cc04d16",0.4
+a027cb18-64f1-4561-beb7-3cd328a55d77,Net-(BT1-+),B.Cu,track,128.7269,113.3931,128.7269,113.1021,0.157,0.291,widen,meets measured clearance,0.4
+abec6cfc-65c5-4ffe-be73-5ebfcfbf65f6,Net-(BT1-+),In2.Cu,track,127.663,81.438,127.8171,81.5921,0.157,0.21793,remove,clearance dc3f9ed7-d55f-46bc-8784-bce287fd42c2,0.4
+b3ebf4f3-26d9-41c5-b078-d63914e66f4a,Net-(BT1-+),In2.Cu,track,129.6836,81.7822,128.5029,80.6015,0.157,1.669762,remove,required copper-to-edge 0.5 mm,0.4
+d395d192-4faf-4d9e-91a9-e78656fc2260,Net-(BT1-+),In2.Cu,track,127.9861,80.6015,127.663,80.9246,0.157,0.456932,remove,required copper-to-edge 0.5 mm,0.4
+d908824b-9b16-4029-8063-d11a4cc25afd,Net-(BT1-+),B.Cu,track,126.2,115.92,128.7269,113.3931,0.157,3.573576,widen,meets measured clearance,0.4
+e6fcfa08-edce-478c-a67b-f56d22ff5a3c,Net-(BT1-+),In2.Cu,track,129.6053,94.0797,129.6836,94.0014,0.157,0.110733,remove,clearance 540bd8ba-951c-42a6-b9d5-bea9c51c41b6,0.4
+ebeda771-37b7-4690-a03c-bebc6f5da10f,Net-(BT1-+),In2.Cu,track,127.8171,83.3437,128.2353,83.7619,0.157,0.591424,widen,meets measured clearance,0.4
+e6740e7d-42a2-42e7-a41e-4c923dd3fa17,Net-(D1-A),B.Cu,track,158.3525,126.1825,160.4,128.23,0.157,2.895602,widen,meets measured clearance,0.4
+ed8593ea-84f7-4e7e-8a5d-ec24676a1801,Net-(D1-A),B.Cu,track,154.4,126.3375,154.555,126.1825,0.157,0.219203,widen,meets measured clearance,0.4
+fb2cff64-643c-40c2-9d9e-244912d80869,Net-(D1-A),B.Cu,track,154.555,126.1825,158.3525,126.1825,0.157,3.7975,remove,clearance J5.SH,0.4
+29af69e5-3a2e-4eb1-8fdb-6abc88d72f1b,Net-(U1-VCAP_1),F.Cu,track,133.1678,80.6022,132.74,81.03,0.157,0.605001,remove,required copper-to-edge 0.5 mm,0.4
+4f7ab1f7-945c-4fe0-b834-24eb35bb9ac6,Net-(U1-VCAP_1),F.Cu,track,137.1,80.7108,136.8287,80.4395,0.157,0.383676,remove,required copper-to-edge 0.5 mm,0.4
+54037bfb-b5d2-43fd-89eb-cbaddc5dedfc,Net-(U1-VCAP_1),F.Cu,track,137.1,81.525,137.1,80.7108,0.157,0.8142,remove,"clearance U1.50,U1.48",0.4
+7936599e-f863-445c-aa45-b0f5f6759431,Net-(U1-VCAP_1),F.Cu,track,134.339,80.61,133.1678,80.6022,0.157,1.171226,remove,required copper-to-edge 0.5 mm,0.4
+dc32e733-11df-4c9f-bcb1-dd5f9b7b3304,Net-(U1-VCAP_1),F.Cu,track,135.9787,80.4395,135.5509,80.8673,0.157,0.605001,remove,required copper-to-edge 0.5 mm,0.4
+ed44e4fc-c869-40c7-8410-29cec0fcbd92,Net-(U1-VCAP_1),F.Cu,track,136.8287,80.4395,135.9787,80.4395,0.157,0.85,remove,required copper-to-edge 0.5 mm,0.4
+1834618c-583a-45da-968d-40ef4b5d1cf9,Net-(U1-VCAP_2),F.Cu,track,134.925,94.2,133.59,94.2,0.24,1.335,remove,"clearance U1.72,U1.74",0.4
+64195066-6706-4f01-9e86-b07c4801426e,Net-(U1-VCAP_2),F.Cu,track,133.59,94.2,132.74,93.35,0.24,1.202082,widen,meets measured clearance,0.4
+174b8baf-69ca-4b33-a989-0ef93375c093,Net-(U10-5V_OUT),F.Cu,track,131.2572,94.3706,131.536,94.6494,0.157,0.394283,remove,"clearance 61ae6721-43fc-439c-9272-db2eed2815f1,R18.1",0.4
+238f6ec1-f116-497c-a505-afb2172398f2,Net-(U10-5V_OUT),F.Cu,track,130.2098,102.6672,129.7554,102.2128,0.157,0.642619,widen,meets measured clearance,0.4
+23eedad7-bdc1-47be-b1bc-2fe8c329718f,Net-(U10-5V_OUT),F.Cu,track,129.7554,102.2128,129.7554,94.9023,0.157,7.3105,remove,"clearance 60caefc0-181b-45cb-8ca5-300e7f48d430,2b9bbbec-4610-4d65-ac8c-0da786fb552c,f3d8a8f0-ecbd-44af-8aa7-a50df32adc8b,77f1aca5-28eb-4aea-809b-73ab4122c5d8,f177a58a-dc3f-412a-a69b-2c60d51266d0",0.4
+33ad9048-bc3e-44d7-abd8-cd8d33476def,Net-(U10-5V_OUT),F.Cu,track,145.9783,110.3906,146.106,110.2629,0.157,0.180595,widen,meets measured clearance,0.4
+4c427434-58d5-4822-9b25-13ee0abc8554,Net-(U10-5V_OUT),F.Cu,track,131.536,94.6494,131.536,96.659,0.157,2.0096,remove,"clearance 61ae6721-43fc-439c-9272-db2eed2815f1,R18.1",0.4
+6a6c2130-5a0d-4f5a-890f-7338b8c21563,Net-(U10-5V_OUT),F.Cu,track,131.536,96.659,131.42,96.775,0.157,0.164049,widen,meets measured clearance,0.4
+a04a9027-6a7b-4878-b890-85c3ac6cef42,Net-(U10-5V_OUT),F.Cu,track,129.7554,94.9023,130.2871,94.3706,0.157,0.751937,remove,"clearance 60caefc0-181b-45cb-8ca5-300e7f48d430,R18.1,f3d8a8f0-ecbd-44af-8aa7-a50df32adc8b",0.4
+c080cef4-dfaa-425b-a6d7-89e7ec8fa62e,Net-(U10-5V_OUT),F.Cu,track,146.106,110.2629,146.106,107.98,0.157,2.2829,widen,meets measured clearance,0.4
+c3000f30-7242-4834-bc9e-052ecf06a49a,Net-(U10-5V_OUT),F.Cu,track,130.2871,94.3706,131.2572,94.3706,0.157,0.9701,remove,"clearance 60caefc0-181b-45cb-8ca5-300e7f48d430,61ae6721-43fc-439c-9272-db2eed2815f1,R18.1",0.4
+084827f0-867d-41c3-b633-9e0d27ffadc4,Net-(U10-T_VCC),B.Cu,track,137.9801,101.9254,136.2872,103.6183,0.157,2.394122,remove,clearance 5cdf9cda-6df0-4c36-98de-f9fe4f9a1b9e,0.4
+31537b44-4bb8-4f69-907d-fae7c7ba3c10,Net-(U10-T_VCC),F.Cu,track,135.946,103.9595,135.946,107.98,0.157,4.0205,widen,meets measured clearance,0.4
+739b65dc-ac4c-4a3e-b1e7-89ad4087b366,Net-(U10-T_VCC),B.Cu,track,140.325,102.2963,139.9541,101.9254,0.157,0.524532,remove,"clearance 5cdf9cda-6df0-4c36-98de-f9fe4f9a1b9e,U9.15",0.4
+803af125-07c0-44b7-9ef5-89c48eb07c37,Net-(U10-T_VCC),B.Cu,track,140.325,102.9625,140.325,102.2963,0.157,0.6662,widen,meets measured clearance,0.4
+858dfa1c-bad4-4b1b-8978-631bba59375a,Net-(U10-T_VCC),B.Cu,track,139.9541,101.9254,137.9801,101.9254,0.157,1.974,remove,"clearance 5cdf9cda-6df0-4c36-98de-f9fe4f9a1b9e,U9.16,U9.15",0.4
+c01f8083-afaf-4087-9c19-e9f13d3ff22d,Net-(U10-T_VCC),F.Cu,track,136.2872,103.6183,135.946,103.9595,0.157,0.48253,widen,meets measured clearance,0.4

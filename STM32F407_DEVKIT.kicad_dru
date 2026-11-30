@@ -9,3 +9,11 @@
 (rule "CAN_diff_clearance"
   (condition "A.NetClass == 'CAN_DIFF' && B.NetClass == 'CAN_DIFF'")
   (constraint clearance (min 0.2mm)))
+
+(rule "Power rail minimum width"
+  (condition "A.NetName == '+3.3V' || A.NetName == '/+3V0' || A.NetName == '/+3V8' || A.NetName == '/+5VP' || A.NetName == '/OLED_VCC' || A.NetName == '/PI_3V3' || A.NetName == 'Net-(BT1-+)' || A.NetName == 'Net-(D1-A)' || A.NetName == 'Net-(U1-VCAP_1)' || A.NetName == 'Net-(U1-VCAP_2)' || A.NetName == 'Net-(U10-5V_OUT)' || A.NetName == 'Net-(U10-T_VCC)'")
+  (constraint track_width (min 0.4mm) (opt 0.4mm)))
+
+(rule "5V input minimum width"
+  (condition "A.NetName == '/+5V_IN'")
+  (constraint track_width (min 0.5mm) (opt 0.5mm)))
