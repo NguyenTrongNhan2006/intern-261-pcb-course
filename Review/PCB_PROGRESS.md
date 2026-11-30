@@ -4,6 +4,8 @@
 
 Nhánh **review** · gốc `85c7182` · checkpoint **L7**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `aa571af8d2880db45fc7fe8e555b0724c999947c`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
+**Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
+
 ## 2. Trạng thái L1..L7
 
 Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DONE là hoàn tất phạm vi chỉnh hoặc kiểm tra của nhóm. Các kết nối cần route tay được liệt kê ở mục 4.
@@ -50,4 +52,4 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 
 ## 5. Exact Next Step
 
-Mở STM32F407_DEVKIT.kicad_pro trên review. Trong PCB Editor, chọn Y2 và U4.6/U4.7 rồi thống nhất phương án giải phóng pad trước khi route CAN. Bản hiện tại dành cho review.
+So sánh hai placement B.Cu của Y1/Y2 và tụ tải theo copper thực tế trước khi áp dụng.
