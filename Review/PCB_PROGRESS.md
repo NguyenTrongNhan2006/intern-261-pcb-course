@@ -2,11 +2,11 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **C2/C3**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `41f3efd31fd96c6712fd82512f392d7bc78bbb12`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **C2/C3**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `4d5d84616b6132cb9837c85b330743f8521a7f07`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
-**Vòng tiếp tục · Bước 1 [BLOCKED] · HEAD.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
+**Vòng tiếp tục · Bước 1 [BLOCKED] · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
 
@@ -68,5 +68,7 @@ Cả hai phương án đưa 10 pad cũ ra ngoài hai keepout. Khoảng cách t�
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**CHECKPOINT_PUSH — đã dừng ngày 30/11/2026.** Mốc đo gần nhất là `4d5d846`. Đã hoàn tất phép đo C2/C3 và lưu JSON DRC; chưa áp dụng placement, chưa thay linh kiện. PCB chính còn 4 lỗi thermal / 107 cảnh báo / 117 kết nối hở, parity 0. Hai net CAN có 0 segment. Các bước 2–7 của vòng hiện tại còn chờ. Checkpoint này chỉ cập nhật nhật ký; phiên sau tiếp tục từ quyết định dưới đây.
 
 **[BLOCKED]** Cần Nhân quyết định có cho phép khảo sát thay footprint HC49-SD bằng crystal SMD 8 MHz nhỏ hơn hay không. Nếu duyệt, đối chiếu datasheet của MPN cụ thể với yêu cầu oscillator của U1 và U11 (CL, ESR, drive level, tụ tải), dựng hai placement mới sát IC và đo lại đường thoát CAN trước khi áp dụng. Trước mọi thay đổi, fetch origin/review và đối chiếu blob PCB `35d57505950ddc296f3c588da87c574fc2f44da1`. Bản chính hiện còn 4 / 107 / 117. C2/C3 chỉ là phương án sàng hình học; báo cáo DRC kèm theo được chạy trên chính PCB hiện hành.
