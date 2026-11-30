@@ -6,7 +6,7 @@ Nhánh **review** · gốc `85c7182` · checkpoint **L7**. SHA chính xác của
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
-**Vòng tiếp tục · Bước 1 [BLOCKED].** Hai PA đã kiểm tra và dừng trước khi sửa PCB. Chi tiết tại [Placement.md](Crystal_Review/Placement.md). Mốc baseline mới f7947ab. Bước 2–7 vòng mới [PENDING].
+**Vòng tiếp tục · Bước 1 [BLOCKED].** C1 đã thử trên bản sao; xem Trial_C1.md và mục 5. Hai PA đã kiểm tra và dừng trước khi sửa PCB. Chi tiết tại [Placement.md](Crystal_Review/Placement.md). Mốc baseline mới f7947ab. Bước 2–7 vòng mới [PENDING].
 
 ## 2. Trạng thái L1..L7
 
@@ -54,4 +54,7 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 
 ## 5. Exact Next Step
 
-**[IN_PROGRESS] Phương án C đã duyệt.** Nhân giao cả CAN. Đã thử lưới 0,25 mm / 15° ở khu vực hai IC. C1 thử Y1 (156,25; 99,50), Y2 (163,75; 92,25), cả hai góc KiCad +90°. C2 giữ Y1, Y2 (164,75; 94,00), góc +75°. Kiểm tra vị trí các tụ tải và linh kiện phải dời, rồi chạy DRC trên bản sao, so với 4/107/117. PCB chính còn tại baseline.
+**[BLOCKED] C1**. Baseline 4 lỗi / 107 cảnh báo / 117 hở. C1 32 lỗi / 121 cảnh báo / 136 hở. Parity 0. U4 giữ nguyên. Di chuyển 20 footprint gồm 2 crystal và 18 linh kiện R/C (kể cả bốn tụ tải); gỡ 68 đối tượng track/via trong bản thử. Đây là placement thử, chưa route CAN. Mở ZIP bằng cách giải nén và chép riêng PCB thử vào một bản sao đầy đủ của project gốc, giữ nguyên tên PCB.
+
+Bộ lọc placement ban đầu xét courtyard mặt sau và pad SMD; đã bỏ sót chân xuyên lỗ của nút ở mặt trước và các track GND được phép trong keepout nhưng có thể chạm pad crystal. DRC đã phát hiện chạm thật giữa Y2.2 và SW1.2 (/NRST), cũng như Y2.1 và SW2.1 (/USER_BUTTON). C1 bị loại. Bước tiếp theo là đưa toàn bộ hình đồng pad PTH trên B.Cu, vùng lỗ, đồng GND và hai courtyard vào bộ lọc trước khi thử tọa độ tiếp theo. Giữ nguyên các nút và U4. Cần Nhân cho phép tiếp tục thử trên bản sao sau mốc DRC tăng, theo điều kiện dừng của project.
+
