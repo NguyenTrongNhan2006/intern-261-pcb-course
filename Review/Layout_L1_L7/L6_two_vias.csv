@@ -1,0 +1,5 @@
+stage,uuid,net,x,y,attached_segment_endpoints,filled_zone_contacts,DRC_dangling
+source,e3c856de-fb5c-4c0b-b0fb-38ddac88dac9,GND,154.428331,80.755156,0,B.Cu In1.Cu,False
+source,f5546bda-a32d-43a8-9f11-6ab2d6f4b8aa,+3.3V,126.433948,107.513201,0,F.Cu In2.Cu,False
+L6,e3c856de-fb5c-4c0b-b0fb-38ddac88dac9,GND,154.17833,82.005,0,F.Cu B.Cu In1.Cu,False
+L6,f5546bda-a32d-43a8-9f11-6ab2d6f4b8aa,+3.3V,126.433948,107.513201,0,In2.Cu,False

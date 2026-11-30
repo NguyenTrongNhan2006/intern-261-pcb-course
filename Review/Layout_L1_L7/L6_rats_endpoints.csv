@@ -1,0 +1,118 @@
+net,item_a,x_a,y_a,item_b,x_b,y_b
+GND,"Track [GND] on F.Cu, length 0.8330 mm",124.6125,86.8,"Track [GND] on F.Cu, length 0.8330 mm",124.0835,89.5565
+GND,"Track [GND] on F.Cu, length 0.8330 mm",124.6125,97.0,"Zone 'GND front' [GND] on F.Cu, priority 0",123.5,80.0
+GND,"Track [GND] on F.Cu, length 0.8330 mm",124.0835,101.0435,"Zone 'GND front' [GND] on F.Cu, priority 0",123.5,80.0
++3.3V,"Track [+3.3V] on F.Cu, length 1.1393 mm",125.2406,105.3744,"Track [+3.3V] on B.Cu, length 1.5300 mm",124.6,106.735
++3.3V,Pad 5 [+3.3V] of U3 on B.Cu,125.205,112.39,"Track [+3.3V] on B.Cu, length 0.7514 mm",126.975,109.9
++3.3V,"Track [+3.3V] on B.Cu, length 0.1204 mm",125.675,109.3648,"Track [+3.3V] on B.Cu, length 0.5352 mm",126.325,108.3
++3.3V,Via [+3.3V] on F.Cu - B.Cu,127.6189,98.205,Pad 1 [+3.3V] of R24 on B.Cu,124.6,98.205
++3.3V,"Track [+3.3V] on B.Cu, length 1.9601 mm",126.3881,93.2199,Via [+3.3V] on F.Cu - B.Cu,130.28147,92.28853
++3.3V,Pad 1 [+3.3V] of C17 on B.Cu,129.37,106.4,"Track [+3.3V] on F.Cu, length 1.1183 mm",129.0278,104.6672
++3.3V,"Track [+3.3V] on F.Cu, length 0.4750 mm",132.485,86.055,"Track [+3.3V] on F.Cu, length 2.2000 mm",131.13,89.24
++3.3V,Pad 75 [+3.3V] of U1 on F.Cu,134.925,95.2,"Track [+3.3V] on F.Cu, length 1.0000 mm",132.96,98.375
++3.3V,Pad 28 [+3.3V] of U1 on F.Cu,147.6,81.525,"Track [+3.3V] on F.Cu, length 0.9137 mm",152.205,81.54
++3.3V,"Track [+3.3V] on B.Cu, length 1.2840 mm",147.63,105.52,Pad 3 [+3.3V] of U4 on F.Cu,151.235,105.075
++3.3V,Pad 22 [+3.3V] of U1 on F.Cu,150.275,84.7,Pad 21 [+3.3V] of U1 on F.Cu,150.275,85.2
++3.3V,Pad 21 [+3.3V] of U1 on F.Cu,150.275,85.2,"Track [+3.3V] on F.Cu, length 0.5661 mm",151.5589,85.2
++3.3V,Pad 19 [+3.3V] of U1 on F.Cu,150.275,86.2,Pad 21 [+3.3V] of U1 on F.Cu,150.275,85.2
++3.3V,Pad 11 [+3.3V] of U1 on F.Cu,150.275,90.2,Pad 19 [+3.3V] of U1 on F.Cu,150.275,86.2
++3.3V,Pad 6 [+3.3V] of U1 on F.Cu,150.275,92.7,Pad 1 [+3.3V] of C4 on F.Cu,152.32,93.535
++3.3V,Pad 6 [+3.3V] of U1 on F.Cu,150.275,92.7,Pad 11 [+3.3V] of U1 on F.Cu,150.275,90.2
++3.3V,"Track [+3.3V] on F.Cu, length 0.9137 mm",152.205,81.54,"Track [+3.3V] on B.Cu, length 0.2970 mm",153.43,83.425
++3.3V,Pad 1 [+3.3V] of C14 on F.Cu,152.32,97.715,Pad 100 [+3.3V] of U1 on F.Cu,148.6,96.875
++3.3V,Pad 1 [+3.3V] of C14 on F.Cu,152.32,97.715,Pad 1 [+3.3V] of C4 on F.Cu,152.32,93.535
++3.3V,Pad 1 [+3.3V] of C14 on F.Cu,152.32,97.715,Pad 3 [+3.3V] of U4 on F.Cu,151.235,105.075
++3.3V,Via [+3.3V] on F.Cu - B.Cu,153.64,84.415,Pad 1 [+3.3V] of C5 on F.Cu,152.32,85.395
++3.3V,"Track [+3.3V] on F.Cu, length 1.2413 mm",154.1587,107.79,Pad 3 [+3.3V] of U4 on F.Cu,151.235,105.075
++3.3V,"Track [+3.3V] on F.Cu, length 0.8900 mm",155.285,81.54,"Track [+3.3V] on B.Cu, length 0.7800 mm",153.64,83.635
++3.3V,"Track [+3.3V] on F.Cu, length 1.0885 mm",157.5953,82.3097,"Track [+3.3V] on F.Cu, length 1.0885 mm",155.285,81.54
++3.3V,Pad 1 [+3.3V] of C21 on B.Cu,158.7,95.075,Pad 1 [+3.3V] of C4 on F.Cu,152.32,93.535
++3.3V,"Track [+3.3V] on F.Cu, length 0.5745 mm",160.2293,105.0908,"Track [+3.3V] on F.Cu, length 0.2095 mm",155.4,107.79
++3.3V,"Track [+3.3V] on B.Cu, length 1.1352 mm",161.345,105.905,"Track [+3.3V] on F.Cu, length 2.3674 mm",160.326,111.271
+/CAN1_TX,Via [/CAN1_TX] on F.Cu - B.Cu,139.8436,98.5944,"Track [/CAN1_TX] on F.Cu, length 0.4868 mm",146.3006,106.0868
+/CAN1_RX,"Track [/CAN1_RX] on F.Cu, length 0.5346 mm",138.722,98.0846,"Track [/CAN1_RX] on F.Cu, length 0.1663 mm",152.505,105.075
+/CAN_L,Pad 6 [/CAN_L] of U4 on F.Cu,151.235,100.125,Pad 6 [/CAN_L] of U12 on F.Cu,144.065,104.775
+/CAN_L,PTH pad 2 [/CAN_L] of J3,158.3,109.34,Via [/CAN_L] on F.Cu - B.Cu,167.75,110.1549
+/CAN_L,PTH pad 2 [/CAN_L] of J3,158.3,109.34,Pad 6 [/CAN_L] of U4 on F.Cu,151.235,100.125
+/CAN_L,PTH pad 2 [/CAN_L] of JP1,165.9,119.54,Via [/CAN_L] on F.Cu - B.Cu,167.75,110.1549
+/CAN_L,Via [/CAN_L] on F.Cu - B.Cu,167.75,110.1549,PTH pad 2 [/CAN_L] of JP2,170.14,94.52
+/CAN_H,Pad 7 [/CAN_H] of U4 on F.Cu,149.965,100.125,Pad 7 [/CAN_H] of U12 on F.Cu,145.335,104.775
+/CAN_H,PTH pad 1 [/CAN_H] of J3,158.3,106.8,Pad 7 [/CAN_H] of U4 on F.Cu,149.965,100.125
+/CAN_H,Pad 1 [/CAN_H] of R4 on F.Cu,162.88,118.8625,PTH pad 1 [/CAN_H] of J3,158.3,106.8
+/CAN_H,Pad 1 [/CAN_H] of R22 on B.Cu,167.5,92.4625,Via [/CAN_H] on F.Cu - B.Cu,167.3177,90.6666
+/CAN_H,Pad 1 [/CAN_H] of R22 on B.Cu,167.5,92.4625,Via [/CAN_H] on F.Cu - B.Cu,168.9814,102.9836
+/CAN_H,Via [/CAN_H] on F.Cu - B.Cu,168.9814,102.9836,PTH pad 1 [/CAN_H] of J3,158.3,106.8
+Net-(U1-VCAP_1),Via [Net-(U1-VCAP_1)] on F.Cu - B.Cu,134.339,80.805,Pad 1 [Net-(U1-VCAP_1)] of C1 on F.Cu,132.74,81.03
+Net-(U1-VCAP_1),Via [Net-(U1-VCAP_1)] on F.Cu - B.Cu,135.5509,80.8673,Via [Net-(U1-VCAP_1)] on F.Cu - B.Cu,134.339,80.805
+Net-(U1-VCAP_1),Pad 49 [Net-(U1-VCAP_1)] of U1 on F.Cu,137.1,81.525,Via [Net-(U1-VCAP_1)] on F.Cu - B.Cu,135.5509,80.8673
+/+5VP,"Track [/+5VP] on F.Cu, length 0.9388 mm",153.45,128.4375,Pad 1 [/+5VP] of U5 on F.Cu,151.55,128.4375
+/+5VP,"Track [/+5VP] on B.Cu, length 2.4155 mm",162.0,86.09,"Track [/+5VP] on B.Cu, length 0.8133 mm",156.1882,83.0925
+/+5VP,"Track [/+5VP] on B.Cu, length 0.7470 mm",165.197,84.1375,"Track [/+5VP] on B.Cu, length 0.3458 mm",162.3055,84.382
+/I2C1_SDA,Pad 6 [/I2C1_SDA] of U3 on B.Cu,124.705,112.39,"Track [/I2C1_SDA] on B.Cu, length 0.7275 mm",128.1485,111.5856
+/I2C1_SDA,"Track [/I2C1_SDA] on F.Cu, length 4.3891 mm",129.165,110.5691,"Track [/I2C1_SDA] on B.Cu, length 1.0155 mm",124.6595,107.7648
+/I2C1_SDA,Via [/I2C1_SDA] on F.Cu - B.Cu,143.3914,95.106,Pad 96 [/I2C1_SDA] of U1 on F.Cu,146.6,96.875
+/I2C1_SDA,Via [/I2C1_SDA] on F.Cu - B.Cu,143.3914,95.106,"Track [/I2C1_SDA] on In2.Cu, length 11.1675 mm",129.3048,82.252
+/+5V_IN,"Track [/+5V_IN] on F.Cu, length 0.6044 mm",160.48,122.52,"Track [/+5V_IN] on B.Cu, length 0.0832 mm",154.4,122.0625
+/+5V_IN,Pad A9 [/+5V_IN] of J5 on F.Cu,163.52,123.47,"Track [/+5V_IN] on F.Cu, length 0.1027 mm",160.9074,122.0926
+/BOOT0,Pad 94 [/BOOT0] of U1 on F.Cu,145.6,96.875,"Track [/BOOT0] on F.Cu, length 0.9438 mm",142.7766,98.1763
+/MODE_BUTTON,PTH pad 1 [/MODE_BUTTON] of SW3,164.5,109.0,"Track [/MODE_BUTTON] on F.Cu, length 3.1506 mm",152.997,86.872
+/MODE_BUTTON,PTH pad 1 [/MODE_BUTTON] of SW3,171.0,109.0,PTH pad 1 [/MODE_BUTTON] of SW3,164.5,109.0
+/+3V0,Pad 20 [/+3V0] of U7 on B.Cu,154.375,91.5625,"Track [/+3V0] on B.Cu, length 1.6990 mm",160.39,93.64
+/+3V0,Pad 1 [/+3V0] of C29 on F.Cu,162.37,95.4,"Track [/+3V0] on B.Cu, length 1.6990 mm",160.39,93.64
+/+3V0,"Track [/+3V0] on F.Cu, length 1.4818 mm",162.37,95.4,"Track [/+3V0] on F.Cu, length 0.5655 mm",161.8851,97.7501
+/+3V0,"Track [/+3V0] on B.Cu, length 1.3731 mm",164.45,81.8625,"Track [/+3V0] on B.Cu, length 0.1957 mm",160.8184,80.8916
+/+3V0,"Track [/+3V0] on B.Cu, length 0.6370 mm",164.9918,95.6071,"Track [/+3V0] on F.Cu, length 1.4818 mm",162.37,95.4
+Net-(U10-T_JCLK{slash}T_SWCLK),Via [Net-(U10-T_JCLK/T_SWCLK)] on F.Cu - B.Cu,149.1775,110.3457,"Track [Net-(U10-T_JCLK/T_SWCLK)] on B.Cu, length 1.7737 mm",137.6067,100.449
+Net-(U10-5V_OUT),"Track [Net-(U10-5V_OUT)] on F.Cu, length 0.1640 mm",131.536,96.659,"Track [Net-(U10-5V_OUT)] on F.Cu, length 0.6426 mm",130.2098,102.6672
+Net-(U10-5V_OUT),Pad 22 [Net-(U10-5V_OUT)] of U10 on F.Cu,146.106,107.97997,"Track [Net-(U10-5V_OUT)] on F.Cu, length 0.6426 mm",130.2098,102.6672
+Net-(U10-T_VCC),"Track [Net-(U10-T_VCC)] on B.Cu, length 0.6662 mm",140.325,102.9625,"Track [Net-(U10-T_VCC)] on F.Cu, length 0.4825 mm",136.2872,103.6183
+/OLED_VCC,"Track [/OLED_VCC] on F.Cu, length 1.1756 mm",166.2287,83.4187,"Track [/OLED_VCC] on F.Cu, length 2.0242 mm",162.4388,84.85
+/SPI1_MOSI,"Track [/SPI1_MOSI] on B.Cu, length 1.8757 mm",168.16,97.985,"Track [/SPI1_MOSI] on B.Cu, length 1.0321 mm",155.675,86.5021
+/SPI1_SCK,"Track [/SPI1_SCK] on B.Cu, length 0.0535 mm",163.155,100.2935,"Track [/SPI1_SCK] on B.Cu, length 0.5905 mm",154.6347,86.8606
+/+3V8,Pad 2 [/+3V8] of U8 on B.Cu,157.95,81.2675,"Track [/+3V8] on In2.Cu, length 4.0084 mm",162.2608,99.4369
+/+3V8,Pad 1 [/+3V8] of C28 on B.Cu,159.29,98.7,"Track [/+3V8] on F.Cu, length 1.2852 mm",160.2,100.25
+/+3V8,Pad 1 [/+3V8] of C34 on F.Cu,162.66,81.03,Pad 2 [/+3V8] of U8 on B.Cu,157.95,81.2675
+/NRST,"Track [/NRST] on B.Cu, length 2.6197 mm",148.58,106.0859,"Track [/NRST] on B.Cu, length 0.0048 mm",143.575,102.9625
+/NRST,PTH pad 2 [/NRST] of SW1,164.5,91.15,"Track [/NRST] on F.Cu, length 1.8491 mm",171.0,91.15
+/NRST,PTH pad 2 [/NRST] of SW1,164.5,91.15,"Track [/NRST] on F.Cu, length 1.2374 mm",152.32,89.575
+/HSE_IN,"Track [/HSE_IN] on B.Cu, length 0.4050 mm",139.12,93.525,"Track [/HSE_IN] on B.Cu, length 1.7125 mm",146.85,95.6
+/HSE_OUT,"Track [/HSE_OUT] on B.Cu, length 1.7188 mm",152.8965,93.4317,"Track [/HSE_OUT] on F.Cu, length 0.0899 mm",150.2114,89.1364
+/IAT_ADC,Via [/IAT_ADC] on F.Cu - B.Cu,162.6728,92.3125,"Track [/IAT_ADC] on F.Cu, length 2.8963 mm",153.5523,87.9645
+/MAP_ADC,"Track [/MAP_ADC] on F.Cu, length 2.3054 mm",150.275,87.7,"Track [/MAP_ADC] on B.Cu, length 0.3524 mm",164.8892,92.4352
+/TEMP_ALERT,"Track [/TEMP_ALERT] on F.Cu, length 7.0304 mm",124.18,117.4687,"Track [/TEMP_ALERT] on In2.Cu, length 0.1448 mm",124.4498,110.4394
+/TEMP_ALERT,"Track [/TEMP_ALERT] on In2.Cu, length 6.1836 mm",128.8223,106.0669,Pad 3 [/TEMP_ALERT] of U3 on B.Cu,125.705,110.91
+/TEMP_ALERT,"Track [/TEMP_ALERT] on In2.Cu, length 0.3124 mm",128.7119,91.7491,"Track [/TEMP_ALERT] on In2.Cu, length 2.6245 mm",150.6872,88.7503
+/USER_BUTTON,PTH pad 1 [/USER_BUTTON] of SW2,164.5,98.0,"Track [/USER_BUTTON] on B.Cu, length 3.5950 mm",170.215,97.215
+/OLED_DC,Via [/OLED_DC] on F.Cu - B.Cu,171.4424,84.8168,"Track [/OLED_DC] on B.Cu, length 1.5402 mm",158.0641,84.0871
+/OLED_DC,"Track [/OLED_DC] on B.Cu, length 1.1366 mm",172.12,94.905,"Track [/OLED_DC] on B.Cu, length 2.0948 mm",172.9165,86.3052
+/OLED_RST,"Track [/OLED_RST] on B.Cu, length 2.8670 mm",155.5977,88.505,"Track [/OLED_RST] on B.Cu, length 0.0830 mm",171.845,88.8
+/OLED_CS,"Track [/OLED_CS] on In2.Cu, length 2.5371 mm",152.7737,80.585,"Track [/OLED_CS] on F.Cu, length 0.8188 mm",144.1,80.7062
+/OLED_CS,"Track [/OLED_CS] on In2.Cu, length 0.4752 mm",158.311,84.427,"Track [/OLED_CS] on B.Cu, length 0.5156 mm",168.6,84.8401
+/SWDIO,"Track [/SWDIO] on B.Cu, length 1.5989 mm",139.8444,99.4517,PTH pad 2 [/SWDIO] of J2,163.885,105.905
+Net-(U1-VCAP_2),"Track [Net-(U1-VCAP_2)] on F.Cu, length 1.2021 mm",133.59,94.2,Pad 73 [Net-(U1-VCAP_2)] of U1 on F.Cu,134.925,94.2
+/SWCLK,"Track [/SWCLK] on F.Cu, length 4.7366 mm",137.1703,95.4884,"Track [/SWCLK] on B.Cu, length 0.5460 mm",143.3111,96.1351
+/SWCLK,PTH pad 4 [/SWCLK] of J2,168.965,105.905,Pad 7 [/SWCLK] of U9 on B.Cu,142.925,97.2375
+/I2C1_SCL,Pad 1 [/I2C1_SCL] of U3 on B.Cu,124.705,110.91,"Track [/I2C1_SCL] on F.Cu, length 3.5809 mm",124.9315,109.0701
+/I2C1_SCL,"Track [/I2C1_SCL] on In2.Cu, length 5.4533 mm",128.2924,100.8328,Pad 95 [/I2C1_SCL] of U1 on F.Cu,146.1,96.875
+/Base,"Track [/Base] on B.Cu, length 0.5340 mm",142.2375,94.3,"Track [/Base] on F.Cu, length 0.5245 mm",130.3891,95.4959
+/C1P,"Track [/C1P] on B.Cu, length 1.9516 mm",161.34,102.51,Pad 4 [/C1P] of DS1 on F.Cu,160.2,101.65
+/C1N,Pad 5 [/C1N] of DS1 on F.Cu,160.2,100.95,"Track [/C1N] on B.Cu, length 1.2135 mm",159.7494,99.7519
+/CS_O,"Track [/CS_O] on B.Cu, length 0.6698 mm",156.975,90.8927,Pad 13 [/CS_O] of DS1 on F.Cu,160.2,95.35
+/RST_O,Pad 14 [/RST_O] of U7 on B.Cu,158.275,91.5625,"Track [/RST_O] on F.Cu, length 1.3610 mm",160.2,94.65
+/DC_O,"Track [/DC_O] on B.Cu, length 0.0839 mm",157.625,91.5625,"Track [/DC_O] on F.Cu, length 1.1470 mm",158.994,93.887
+/MOSI_O,"Track [/MOSI_O] on F.Cu, length 0.5508 mm",156.1819,89.9846,Pad 17 [/MOSI_O] of U7 on B.Cu,156.325,91.5625
+/PI_3V3,"Track [/PI_3V3] on B.Cu, length 0.1148 mm",127.7198,85.0272,"Track [/PI_3V3] on B.Cu, length 1.3598 mm",127.7198,88.415
+/PI_3V3,"Track [/PI_3V3] on F.Cu, length 0.1956 mm",131.6466,81.941,"Track [/PI_3V3] on B.Cu, length 0.1148 mm",127.7198,85.0272
+/PI_3V3,"Track [/PI_3V3] on In2.Cu, length 5.7352 mm",131.6466,81.941,"Track [/PI_3V3] on F.Cu, length 0.7664 mm",143.5231,100.3669
+/PI_3V3,Via [/PI_3V3] on F.Cu - B.Cu,137.7458,83.4582,"Track [/PI_3V3] on In2.Cu, length 5.7352 mm",131.6466,81.941
+/PI_3V3,"Track [/PI_3V3] on B.Cu, length 0.0447 mm",142.01,81.5,"Track [/PI_3V3] on B.Cu, length 0.2546 mm",137.78,83.39
+/PI_3V3,"Track [/PI_3V3] on F.Cu, length 0.7664 mm",143.5231,100.3669,"Track [/PI_3V3] on In2.Cu, length 1.6287 mm",140.4409,106.2961
+/PI_3V3,"Track [/PI_3V3] on F.Cu, length 0.7664 mm",143.5231,100.3669,Pad 1 [/PI_3V3] of C37 on B.Cu,153.2,108.89
+/PI_MOSI,"Track [/PI_MOSI] on In2.Cu, length 0.8956 mm",141.9832,92.7113,"Track [/PI_MOSI] on B.Cu, length 0.8910 mm",144.89,89.87
+/PI_MISO,Via [/PI_MISO] on F.Cu - B.Cu,137.835,88.065,Pad 15 [/PI_MISO] of U11 on B.Cu,142.05,85.33
+Net-(U11-TXCAN),Pad 1 [Net-(U11-TXCAN)] of U12 on F.Cu,146.605,99.825,"Track [Net-(U11-TXCAN)] on In2.Cu, length 0.1594 mm",147.5378,99.4481
+Net-(U11-TXCAN),"Track [Net-(U11-TXCAN)] on B.Cu, length 1.5286 mm",149.5122,81.8292,Via [Net-(U11-TXCAN)] on F.Cu - B.Cu,147.6505,90.5443
+Net-(BT1-+),"Track [Net-(BT1-+)] on In2.Cu, length 1.2422 mm",128.7269,113.1021,"Track [Net-(BT1-+)] on B.Cu, length 0.0468 mm",130.0169,83.7619
+Net-(D1-A),"Track [Net-(D1-A)] on B.Cu, length 2.8956 mm",158.3525,126.1825,"Track [Net-(D1-A)] on B.Cu, length 0.2192 mm",154.4,126.3375
+/OSC2,"Track [/OSC2] on B.Cu, length 2.5950 mm",156.765,100.785,"Track [/OSC2] on B.Cu, length 0.3159 mm",152.6718,90.7989
+/OSC1,"Track [/OSC1] on B.Cu, length 1.1775 mm",150.4214,90.41,Pad 1 [/OSC1] of Y2 on B.Cu,147.45,101.6
