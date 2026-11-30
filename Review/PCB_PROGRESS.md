@@ -6,6 +6,8 @@ Nhánh **review** · gốc `85c7182` · checkpoint **L7**. SHA chính xác của
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
+**Vòng tiếp tục · Bước 1 [BLOCKED].** Hai PA đã kiểm tra và dừng trước khi sửa PCB. Chi tiết tại [Placement.md](Crystal_Review/Placement.md). Mốc baseline mới f7947ab. Bước 2–7 vòng mới [PENDING].
+
 ## 2. Trạng thái L1..L7
 
 Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DONE là hoàn tất phạm vi chỉnh hoặc kiểm tra của nhóm. Các kết nối cần route tay được liệt kê ở mục 4.
@@ -52,4 +54,4 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 
 ## 5. Exact Next Step
 
-So sánh hai placement B.Cu của Y1/Y2 và tụ tải theo copper thực tế trước khi áp dụng.
+Cần quyết định có mở rộng phạm vi placement ngoài Y1/Y2 và bốn tụ tải hay giữ phạm vi và khảo sát thêm. Giữ U4 và keepout theo yêu cầu hiện tại. Nhân đã giao thực hiện cả routing CAN.
