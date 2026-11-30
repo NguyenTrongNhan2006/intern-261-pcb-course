@@ -1,0 +1,11 @@
+(version 1)
+
+# In1.Cu = solid GND reference plane: vias/zones allowed, tracks forbidden
+(rule "No_tracks_on_In1_GND_plane"
+  (layer "In1.Cu")
+  (constraint disallow track))
+
+# CAN differential pair: both nets must be routed as a coupled pair
+(rule "CAN_diff_clearance"
+  (condition "A.NetClass == 'CAN_DIFF' && B.NetClass == 'CAN_DIFF'")
+  (constraint clearance (min 0.2mm)))
