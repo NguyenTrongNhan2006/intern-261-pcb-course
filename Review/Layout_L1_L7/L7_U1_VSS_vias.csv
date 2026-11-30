@@ -1,0 +1,6 @@
+pad,function,nearest_GND_via_x,nearest_GND_via_y,center_mm,pad_copper_to_via_center_mm,via_within_1mm_center,via_touches_In1_fill,straight_same_surface_GND
+U1.10,VSS,154.17833,82.005,9.531,9.1123,False,True,False
+U1.20,VSSA,154.17833,82.005,5.3748,4.7424,False,True,False
+U1.27,VSS,154.17833,82.005,6.0973,5.9283,False,True,False
+U1.74,VSS,137.095,99.0884,4.8956,4.4742,False,True,False
+U1.99,VSS,137.095,99.0884,11.2254,10.9566,False,True,False

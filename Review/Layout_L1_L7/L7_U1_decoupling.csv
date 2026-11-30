@@ -1,0 +1,12 @@
+U1_pin,function,net,candidate_cap,cap_layer,supply_xy_mm,same_supply_copper_component,closest_GND,GND_return_lower_bound_xy_mm,verified_straight_return_mm,GND_return_2mm,loop_xy_lower_bound_mm,nearest_GND_via_x,nearest_GND_via_y,center_mm,pad_copper_to_via_center_mm,via_within_1mm_center,via_touches_In1_fill,straight_same_surface_GND
+U1.6,VBAT,+3.3V,C4,F.Cu,2.2089,False,U1.10,2.4152,,FAIL lower bound,4.6241,154.17833,82.005,10.1515,9.6648,False,True,False
+U1.11,VDD,+3.3V,C4,F.Cu,3.9121,False,U1.10,2.4152,,FAIL lower bound,6.3273,154.17833,82.005,10.1515,9.6648,False,True,False
+U1.19,VDD,+3.3V,C5,F.Cu,2.1977,False,U1.20,2.761,,FAIL lower bound,4.9587,154.17833,82.005,2.6151,2.0542,False,True,False
+U1.21,VREF+,+3.3V,C5,F.Cu,2.0543,False,U1.20,2.761,,FAIL lower bound,4.8153,154.17833,82.005,2.6151,2.0542,False,True,False
+U1.22,VDDA,+3.3V,C5,F.Cu,2.1599,False,U1.20,2.761,,FAIL lower bound,4.9209,154.17833,82.005,2.6151,2.0542,False,True,False
+U1.28,VDD,+3.3V,C6,F.Cu,4.605,False,U1.20,5.4237,,FAIL lower bound,10.0287,154.17833,82.005,0.6288,0.0683,True,True,True
+U1.49,VCAP_1,Net-(U1-VCAP_1),C1,F.Cu,4.388,False,U1.74,11.9711,,FAIL lower bound,16.3591,132.29,83.84,1.0152,0.41,False,True,False
+U1.50,VDD,+3.3V,C12,F.Cu,5.8112,False,U1.74,10.3826,,FAIL lower bound,16.1938,132.29,83.84,0.944,0.3834,True,True,False
+U1.73,VCAP_2,Net-(U1-VCAP_2),C2,F.Cu,2.3445,False,U1.74,2.2532,,FAIL lower bound,4.5977,131.8589,90.3247,5.0035,4.4439,False,True,False
+U1.75,VDD,+3.3V,C13,F.Cu,3.7339,False,U1.74,2.8943,,FAIL lower bound,6.6282,137.095,99.0884,4.7139,4.1633,False,True,False
+U1.100,VDD,+3.3V,C14,F.Cu,3.8137,False,U1.99,4.2793,,FAIL lower bound,8.093,154.17833,82.005,14.2814,13.804,False,True,False

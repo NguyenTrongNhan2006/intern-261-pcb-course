@@ -1,0 +1,57 @@
+{
+  "3V3": [
+    55,
+    20
+  ],
+  "5VP": [
+    9,
+    4
+  ],
+  "edge_min": {
+    "via": {
+      "left": 0.5265,
+      "top": 0.505,
+      "right": 1.2963,
+      "bottom": 1.2625,
+      "min_mm": 0.505
+    },
+    "track": {
+      "left": 0.505,
+      "top": 0.506505,
+      "right": 0.505001,
+      "bottom": 0.505,
+      "min_mm": 0.505
+    },
+    "zone": {
+      "left": 0.5005,
+      "top": 0.5005,
+      "right": 0.5005,
+      "bottom": 0.5005,
+      "min_mm": 0.5005
+    },
+    "pad": {
+      "left": 0.535,
+      "top": 0.53,
+      "right": 0.905,
+      "bottom": 0.52,
+      "min_mm": 0.52
+    }
+  },
+  "crystal_hit_count": 0,
+  "trapped": 10,
+  "trapped_CAN": [
+    "U4.6",
+    "U4.7"
+  ],
+  "transitions": 48,
+  "transitions_near": 2,
+  "GND_vias": 6,
+  "In1_tracks": 0,
+  "all_signal_thin": 0,
+  "bad_vias": 0,
+  "power_undersize": 0,
+  "5VP_islands_mm2": [
+    204.127
+  ],
+  "5VP_overlap_existing_3V3_contacts": []
+}

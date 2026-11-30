@@ -1,0 +1,54 @@
+cap,candidate_IC,cap_GND,IC_GND,xy_lower_mm,copper_path_upper_mm,result
+C1,U1,C1.2,U1.74,11.9711,15.6492,FAIL by lower bound
+C2,U1,C2.2,U1.74,2.2532,2.41,FAIL by lower bound
+C3,U1,C3.2,U1.10,3.0964,5.4145,FAIL by lower bound
+C4,U1,C4.2,U1.10,2.4152,2.9526,FAIL by lower bound
+C5,U1,C5.2,U1.27,2.761,6.1456,FAIL by lower bound
+C6,U1,C6.2,U1.27,5.4237,7.2534,FAIL by lower bound
+C7,U5,C7.2,U5.2,3.2323,3.9427,FAIL by lower bound
+C8,U5,C8.2,U5.2,1.8155,5.987,REVIEW
+C9,U1,C9.2,U1.27,4.9388,9.5716,FAIL by lower bound
+C10,U1,C10.2,U1.20,7.7678,9.4628,FAIL by lower bound
+C11,U1,C11.2,U1.20,10.4993,12.1446,FAIL by lower bound
+C12,U1,C12.2,U1.74,10.3826,15.6881,FAIL by lower bound
+C13,U1,C13.2,U1.74,2.8943,4.0064,FAIL by lower bound
+C14,U1,C14.2,U1.99,4.2793,5.5115,FAIL by lower bound
+C15,U4,C15.2,U4.2,0.6223,33.0226,REVIEW
+C16,U2,C16.2,U2.1,1.8694,2.2326,REVIEW
+C17,U13,C17.2,U13.4,9.877,14.491,FAIL by lower bound
+C18,U2,C18.2,U2.1,3.9171,6.3669,FAIL by lower bound
+C19,U1,C19.2,U1.74,4.2117,24.7912,FAIL by lower bound
+C20,U1,C20.2,U1.27,11.7408,29.3049,FAIL by lower bound
+C21,U1,C21.2,U1.27,8.886,29.2157,FAIL by lower bound
+C22,U1,C22.2,U1.99,15.345,32.2729,FAIL by lower bound
+C23,U1,C23.2,U1.27,16.7945,24.2992,FAIL by lower bound
+C24,U6,C24.2,U6.2,3.4916,4.2203,FAIL by lower bound
+C25,U6,C25.2,U6.2,3.0676,3.7714,FAIL by lower bound
+C26,,,,,,N/A
+C27,,,,,,N/A
+C28,U8,C28.2,U8.1,18.1745,19.8945,FAIL by lower bound
+C29,U7,C29.2,U7.1,10.0098,23.9964,FAIL by lower bound
+C30,,,,,,N/A
+C31,,,,,,N/A
+C32,U7,C32.2,U7.10,7.5562,9.0116,FAIL by lower bound
+C33,U6,C33.2,U6.2,4.1342,4.6197,FAIL by lower bound
+C34,U8,C34.2,U8.1,6.8159,12.6577,FAIL by lower bound
+C35,U1,C35.2,U1.74,3.7708,7.1669,FAIL by lower bound
+C36,U4,C36.2,U4.2,5.4958,7.022,FAIL by lower bound
+C37,U12,C37.2,U12.8,6.957,37.5033,FAIL by lower bound
+C38,U11,C38.2,U11.9,13.6824,14.1715,FAIL by lower bound
+C39,U11,C39.2,U11.9,13.33,18.1981,FAIL by lower bound
+C40,U11,C40.1,U11.9,22.5747,39.8051,FAIL by lower bound
+C41,U1,C41.2,U1.74,5.7795,9.0405,FAIL by lower bound
+C42,U1,C42.2,U1.74,9.1447,22.7659,FAIL by lower bound
+C4,U1.6,C4.2,U1.10,2.4152,2.9526,FAIL lower bound
+C4,U1.11,C4.2,U1.10,2.4152,2.9526,FAIL lower bound
+C5,U1.19,C5.2,U1.27,2.761,6.1456,FAIL lower bound
+C5,U1.21,C5.2,U1.27,2.761,6.1456,FAIL lower bound
+C5,U1.22,C5.2,U1.27,2.761,6.1456,FAIL lower bound
+C6,U1.28,C6.2,U1.27,5.4237,7.2534,FAIL lower bound
+C1,U1.49,C1.2,U1.74,11.9711,15.6492,FAIL lower bound
+C12,U1.50,C12.2,U1.74,10.3826,15.6881,FAIL lower bound
+C2,U1.73,C2.2,U1.74,2.2532,2.41,FAIL lower bound
+C13,U1.75,C13.2,U1.74,2.8943,4.0064,FAIL lower bound
+C14,U1.100,C14.2,U1.99,4.2793,5.5115,FAIL lower bound
