@@ -2,11 +2,11 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **L7**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `aa571af8d2880db45fc7fe8e555b0724c999947c`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **C2/C3**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `41f3efd31fd96c6712fd82512f392d7bc78bbb12`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
-**Vòng tiếp tục · Bước 1 [BLOCKED].** C1 đã thử trên bản sao; xem Trial_C1.md và mục 5. Hai PA đã kiểm tra và dừng trước khi sửa PCB. Chi tiết tại [Placement.md](Crystal_Review/Placement.md). Mốc baseline mới f7947ab. Bước 2–7 vòng mới [PENDING].
+**Vòng tiếp tục · Bước 1 [BLOCKED] · HEAD.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
 
@@ -20,9 +20,24 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L4 | [DONE] | 440dd14 | 5 / 108 / 103 → 4 / 115 / 119 | 104 đoạn và 19 via gỡ khỏi hai vùng crystal. U4 giữ nguyên. |
 | L5 | [DONE] | 5ef4dd4 | 4 / 115 / 119 → 4 / 115 / 125 | Gỡ 30 đoạn CAN còn lại, giữ 3 via và CAN_DIFF. |
 | L6 | [DONE] | aa571af | 4 / 115 / 125 → 4 / 107 / 117 | 8 đoạn đồng cô lập gỡ; 0 via gỡ. 141 đoạn lịch sử thuộc 31 net. |
-| L7 | [DONE] | HEAD | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
+| L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**Fact — kiểm tra lại trên PCB gốc của nhánh review ngày 30/11/2026.** KiCad 10.0.8, refill và schematic parity: 4 lỗi thermal, 107 warnings, 117 unconnected, 0 parity. RefDes từ schematic BOM và sheet JLCPCB_BOM_Full trùng đủ 113/113. Y1 và Y2 đều là crystal 8 MHz, footprint Crystal_SMD_HC49-SD. Bố trí hiện tại có cự ly tâm pad 1/2 tới oscillator tương ứng 6,82/8,17 mm cho Y1 và 11,85/13,28 mm cho Y2.
+
+**Fact — thử C2 và C3 trong bộ nhớ.** Quét cả board theo lưới 0,25 mm và bước xoay 15°, xét hình đồng pad cố định B.Cu, lỗ khoan, courtyard B.Cu, pad SMD bị phủ kín và hai đường tâm oscillator cắt nhau. So với 131 vị trí lọt sàng cho mỗi crystal có 768 tổ hợp có hai bbox rời nhau. C2/C3 tối thiểu hóa nhánh dài nhất trong từng cách gán crystal trái/phải. Đo lại hai phương án bằng pcbnew tại góc KiCad +90° cho cả hai crystal.
+
+| PA | Tâm Y1 (mm) | Tâm Y2 (mm) | Y1 pad 1/2 → U1 (mm) | Y2 pad 1/2 → U11 (mm) | Số track/via lạ trong vùng Y1 / Y2 |
+|---|---|---|---|---|---|
+| C2 | 129,25 / 98,00 | 156,25 / 99,50 | 24,49 / 21,51 | 14,21 / 7,83 | 86 / 10 |
+| C3 | 156,25 / 99,50 | 129,25 / 98,00 | 15,27 / 8,50 | 25,07 / 22,58 | 6 / 86 |
+
+Cả hai phương án đưa 10 pad cũ ra ngoài hai keepout. Khoảng cách từ mép pad U4.6 /CAN_L và U4.7 /CAN_H đến keepout gần nhất lần lượt 1,32 và 2,59 mm. Hai pad C4.1 và C14.1 chỉ cách keepout 0,06 mm. Đồng của hai crystal cách Edge.Cuts ít nhất 4,75 mm. Còn một via GND gần pad crystal bên trái tại (127,9975; 104,6833) và hai segment GND gần pad bên phải, đều lọt bộ lọc khoảng cách đồng 0,201 mm. Giá trị này là ngưỡng sàng hình học, chưa tính thành lỗi DRC. File native_pair.json trong ZIP chứa từng UUID và đầy đủ khoảng cách của 10 pad.
+
+**Inference.** Đưa CAN ra ngoài keepout giải quyết được xung đột tại U4. Tuy nhiên nhánh oscillator dài nhất trong C2/C3 có khoảng cách tâm–tâm ít nhất 24,49/25,07 mm và còn nhiều track/via lạ phải gỡ. Cả hai không đáp ứng mục tiêu placement oscillator ngắn, gần IC; dừng trước khi áp dụng lên PCB. Hai net CAN vẫn có 0 segment.
+
+**Assumption.** Phép quét khảo sát các vị trí rời rạc, giữ hai bbox riêng, có tính dung sai sàng. Số đo oscillator là khoảng cách thẳng tâm–tâm trong XY, chiều dài đường đồng và dung tải thực tế chưa đo. Kết quả chưa loại trừ mọi tọa độ/góc liên tục. Giới hạn chiều dài oscillator tối đa chưa được chỉ định thành số.
 
 **Fact.** KiCad 10.0.8, DRC mốc L7: 4 / 107 / 117, parity 0. Tọa độ dưới đây tính theo mm trong PCB Editor.
 - Pad 2 [GND] of U5 on F.Cu tại (152.5, 128.4375) — Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1).
@@ -47,14 +62,11 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
 2. Khôi phục từng rail nguồn theo danh sách pad và ratsnest, ưu tiên +3.3V, /+5VP và VCAP.
 3. Route lại chân TMP102 U3 và các đoạn sát mép đã gỡ; giữ copper–edge ≥ 0,50 mm.
-4. Quyết định lại placement Y1/Y2 hoặc duyệt thay đổi keepout để giải phóng 10 pad SMD, gồm U4.6 và U4.7.
-5. Sau khi giải phóng pad, route CAN_H/CAN_L cùng lớp ngoài, giữ termination sát bus; đo lệch ≤ 2 mm, kiểm tra zero track cả hai lớp trong. Chỉ cân nhắc chuyển R22 cạnh JP2 và U11 cạnh U12 sau khi kiểm tra chỗ lắp.
+4. Giữ U4 và đủ keepout; chờ quyết định tại mục 5 trước khi triển khai placement crystal.
+5. Sau khi placement được duyệt, Nhân đã giao trợ lý route CAN_H/CAN_L cùng lớp ngoài, giữ termination sát bus; đo lệch ≤ 2 mm, kiểm tra zero track cả hai lớp trong. Chỉ cân nhắc chuyển R22 cạnh JP2 và U11 cạnh U12 sau khi kiểm tra chỗ lắp.
 6. Route các đầu hở theo L6_rats_endpoints.csv; xem từng via trong L6_dangling_vias.csv, chỉ xóa sau khi xác định không cần.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
 
-**[BLOCKED] C1**. Baseline 4 lỗi / 107 cảnh báo / 117 hở. C1 32 lỗi / 121 cảnh báo / 136 hở. Parity 0. U4 giữ nguyên. Di chuyển 20 footprint gồm 2 crystal và 18 linh kiện R/C (kể cả bốn tụ tải); gỡ 68 đối tượng track/via trong bản thử. Đây là placement thử, chưa route CAN. Mở ZIP bằng cách giải nén và chép riêng PCB thử vào một bản sao đầy đủ của project gốc, giữ nguyên tên PCB.
-
-Bộ lọc placement ban đầu xét courtyard mặt sau và pad SMD; đã bỏ sót chân xuyên lỗ của nút ở mặt trước và các track GND được phép trong keepout nhưng có thể chạm pad crystal. DRC đã phát hiện chạm thật giữa Y2.2 và SW1.2 (/NRST), cũng như Y2.1 và SW2.1 (/USER_BUTTON). C1 bị loại. Bước tiếp theo là đưa toàn bộ hình đồng pad PTH trên B.Cu, vùng lỗ, đồng GND và hai courtyard vào bộ lọc trước khi thử tọa độ tiếp theo. Giữ nguyên các nút và U4. Cần Nhân cho phép tiếp tục thử trên bản sao sau mốc DRC tăng, theo điều kiện dừng của project.
-
+**[BLOCKED]** Cần Nhân quyết định có cho phép khảo sát thay footprint HC49-SD bằng crystal SMD 8 MHz nhỏ hơn hay không. Nếu duyệt, đối chiếu datasheet của MPN cụ thể với yêu cầu oscillator của U1 và U11 (CL, ESR, drive level, tụ tải), dựng hai placement mới sát IC và đo lại đường thoát CAN trước khi áp dụng. Trước mọi thay đổi, fetch origin/review và đối chiếu blob PCB `35d57505950ddc296f3c588da87c574fc2f44da1`. Bản chính hiện còn 4 / 107 / 117. C2/C3 chỉ là phương án sàng hình học; báo cáo DRC kèm theo được chạy trên chính PCB hiện hành.
