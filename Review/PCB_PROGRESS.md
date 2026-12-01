@@ -2,11 +2,11 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **khảo sát ECX-53**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha của mốc khảo sát trung gian: `6b6b45e714b02781e26b3bda732b8f12adc101a3`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **khảo sát ECX-53**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `6d2e5eec318a3a6efa72bda5d1b2a72e1105beef`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
-**Vòng tiếp tục · Bước 1 [BLOCKED] · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
+**Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
 
@@ -57,18 +57,42 @@ Cả hai phương án đưa 10 pad cũ ra ngoài hai keepout. Khoảng cách t�
 
 **Inference.** Khoảng cách hình học cho biết đường hồi ngắn nhất có thể; dòng trong mặt phẳng phân bố theo tần số. L7_U1_decoupling.csv và L7_capacitors.csv tách cận dưới và đường đồng thẳng đã xác nhận.
 
+### Khảo sát ECX-53 sau checkpoint 6d2e5ee
+
+**Fact.** PCB nguồn có blob `35d57505950ddc296f3c588da87c574fc2f44da1`. Parser S-expression cho Y1/Y2 cùng mã Abracon ABLS-8.000MHZ-B4-T. C19/C20 = 16 pF ở U1. C38/C39 = 22 pF ở U11. Tập RefDes lắp ráp của schematic trùng 113 RefDes trong báo cáo BOM của chính thiết kế. Lần khảo sát chỉ ghi tài liệu. Kết quả DRC gần nhất của PCB chính vẫn là 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0, chưa có lần DRC mới cho PA bên dưới.
+
+**Đối chiếu điện.** ECS-80-12-30-JGN-TR là ứng viên hai chân, fundamental 8 MHz, CL 12 pF, ESR tối đa 100 Ω, C0 tối đa 5 pF, drive tối đa 100 µW, thân 5,0 × 3,2 mm. Hãng chỉ định hai land 2,0 × 2,4 mm, tâm cách 3,6 mm. Đối với U1, công thức sàng của ST cho gmcrit ≈ 0,292 mA/V với các số trên, so với giới hạn 1 mA/V và gm khởi động tối thiểu 5 mA/V trong DS8626. Đây là phép sàng tại tải danh định. Với hai tụ bằng nhau, CL ≈ C/2 + Cstray. Muốn giữ 16 pF cho Y1 thì cần Cstray ≈ 4 pF; muốn giữ 22 pF cho Y2 thì cần ≈ 1 pF. Microchip đã thử cặp 22 pF ở 8 MHz với crystal khác tại bảng 8-2, không cung cấp bảo đảm start-up hoặc drive cho mã ECS. Cần xác nhận ký sinh, startup và drive trên từng oscillator, cũng như độ lệch tần số cho CAN. Chưa có quyết định thay MPN hoặc giá trị tụ.
+
+**Hai placement khảo sát trên B.Cu.** Tọa độ và cự ly theo mm. Góc là góc KiCad, hình học ECX-53 dựng từ bản vẽ hãng. Giả định courtyard chữ nhật 6,10 × 3,90 gồm dung sai thân và khoảng sân 0,25 mỗi cạnh; keepout 7,10 × 4,90 gồm margin 0,50 cả hai mặt. Quét tâm bước 0,25 mm trong miền X 126..170, Y 83..109 với 4 góc vuông; xét bbox courtyard hiện có, pad hai mặt, chân xuyên lỗ và track/via lớp ngoài. Số giao track/via dưới đây là kết quả sàng hình học với đồng hiện có; DRC và refill KiCad vẫn bắt buộc khi dựng bản thử.
+
+| PA | Y1 (X, Y, góc) | Y1 → U1 pad 12/13 | Y2 (X, Y, góc) | Y2 → U11 pad 8/7 | Track/via net lạ trong Y1/Y2 |
+|---|---|---|---|---|---|
+| A | 154,75 / 95,00 / 0° | 5,94 / 8,54 | 155,50 / 101,25 / 90° | 13,30 / 11,11 | 0 / 0 |
+| B | 155,50 / 101,25 / 90° | 14,34 / 11,50 | 154,75 / 95,00 / 0° | 4,86 / 7,83 | 2 / 8 |
+
+Khoảng hở mép pad U4.6 và U4.7 đến keepout gần nhất trong cả hai PA lần lượt 1,515 và 1,940 mm (bbox copper). Hai vị trí crystal cách mép bo hơn 10 mm. Đường thẳng trong mỗi cặp oscillator không cắt nhau, nhưng cự ly là tâm–tâm XY; chưa xác nhận hành lang đồng đi được toàn tuyến. A có nhánh dài nhất 13,30 mm; B là 14,34 mm. C2/C3 với footprint cũ từng có nhánh dài nhất 24,49/25,07 mm. PCB gốc hiện có nhánh dài nhất 13,28 mm và keepout chắn CAN.
+
+| Tụ tải (B.Cu) | A — tâm / góc | B — tâm / góc |
+|---|---|---|
+| C19 | 150,70 / 94,25 / 90° | 152,00 / 103,05 / 180° |
+| C20 | 158,80 / 94,25 / 90° | 152,00 / 99,45 / 180° |
+| C38 | 152,00 / 103,05 / 180° | 150,70 / 94,25 / 90° |
+| C39 | 152,00 / 99,45 / 180° | 158,80 / 94,25 / 90° |
+
+**Inference.** Ưu tiên thử A. Khoảng cách tâm pad oscillator của tụ đến tâm land crystal là 2,25–2,72 mm. Via GND hiện hữu gần nhất cách tâm pad GND của các tụ thử khoảng 12–15 mm; phải tìm vị trí via GND cục bộ và kiểm tra loop. Với 3 tụ 100 nF lân cận, phép sàng cho C14 dời sang (152,32;97,19), góc 90°. C4 có thể giữ tâm (152,32;92,76) và xoay 270° nếu xử lý hai segment GND. C21 có thể thử (159,50;96,90), góc 180°, dịch 2,72 mm, nếu xử lý hai segment GND và một segment /HSE_OUT. Chưa xác nhận đường hồi hoặc hiệu quả decoupling sau khi dời. Không áp dụng placement nếu làm xấu vòng cấp nguồn hoặc tăng lỗi DRC.
+
+Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surface-mount-crystals/ecx-53/) · [ECS, land pattern hình 2](https://ecsxtal.com/store/pdf/ecx-53r.pdf) · [ST DS8626, bảng 32](https://www.st.com/resource/en/datasheet/stm32f407ve.pdf) · [ST AN2867](https://www.st.com/resource/en/application_note/an2867-oscillator-design-guide-for-stm8afals-stm32-mcus-and-mpus-stmicroelectronics.pdf) · [MCP2515 DS20001801K, mục 8 và bảng 8-2](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Family-Data-Sheet-DS20001801K.pdf).
+
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
 2. Khôi phục từng rail nguồn theo danh sách pad và ratsnest, ưu tiên +3.3V, /+5VP và VCAP.
 3. Route lại chân TMP102 U3 và các đoạn sát mép đã gỡ; giữ copper–edge ≥ 0,50 mm.
-4. Giữ U4 và đủ keepout; chờ quyết định tại mục 5 trước khi triển khai placement crystal.
+4. Giữ U4 và đủ keepout. Dựng thử PA A theo mục 5, rà C4/C14/C21 và via GND trước khi chốt placement.
 5. Sau khi placement được duyệt, Nhân đã giao trợ lý route CAN_H/CAN_L cùng lớp ngoài, giữ termination sát bus; đo lệch ≤ 2 mm, kiểm tra zero track cả hai lớp trong. Chỉ cân nhắc chuyển R22 cạnh JP2 và U11 cạnh U12 sau khi kiểm tra chỗ lắp.
 6. Route các đầu hở theo L6_rats_endpoints.csv; xem từng via trong L6_dangling_vias.csv, chỉ xóa sau khi xác định không cần.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
 
-**[IN_PROGRESS] Khảo sát crystal nhỏ đã được Nhân duyệt.** Đã đối chiếu blob PCB tại 6b6b45e bằng parser S-expression. Y1/Y2 là ABLS-8.000MHZ-B4-T, C19/C20 = 16 pF, C38/C39 = 22 pF. Đã sàng bằng kích thước sơ bộ ECX-53 hai pad trên B.Cu. Hai cặp tâm đề xuất (mm) là Y1 (154,75;95,00), Y2 (155,50;101,25) hoặc đổi vị trí hai crystal. Cả hai phương án cần tìm vị trí khác cho C4/C14/C21 và bốn tụ tải. Chưa thay BOM, PCB hoặc schematic. Báo cáo KiCad gần nhất 4/107/117, parity 0. Môi trường KiCad chưa khả dụng trong phiên này.
-
-**Tiếp theo:** kiểm tra vị trí từng tụ tải, tính CL/ESR/drive và ghi số đo so sánh trước khi đề xuất thử trên bản sao đầy đủ bằng KiCad 10.
+**Khảo sát điện và hai placement [DONE]. PCB sản xuất và kiểm chứng bằng KiCad [PENDING].** Khi có môi trường KiCad 10, lấy nhánh review hiện hành, xác nhận blob PCB `35d57505950ddc296f3c588da87c574fc2f44da1`, sao lưu và dựng PA A trên bản sao theo tọa độ mục 3. Kiểm tra chỗ cho via GND của bốn tụ tải và loop của C4/C14/C21, đo đường thoát của 10 pad bằng footprint thực, kiểm tra DRC sau refill và schematic–PCB parity. Nếu kết quả đạt, trình Nhân xác nhận MPN/giá trị tụ và thay đổi BOM trước khi sửa bản chính. CAN vẫn 0 segment. Checkout cục bộ, refill và DRC mới hiện bị chặn do môi trường KiCad không khả dụng.
