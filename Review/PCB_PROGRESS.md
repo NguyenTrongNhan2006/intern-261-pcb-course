@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **A3 – via GND**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `099e6e16aa7dd837ef59b8cc6060f4d89ba8b923`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **A4b – placement decoupling**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `061bdccacd7e7947a62b5895537ab533638e6956`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -102,6 +102,23 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 **Đính chính mục tiêu loop.** Schematic đặt C4/C21 (100 nF) trong khối 06 I2C TEMPERATURE / PRESSURE, C14 trong khối 05 MCU DECOUPLING. C4/C21 chỉ nối hai net chung +3.3V/GND. Bảng L7 dùng U1 làm IC ứng viên theo vị trí PCB; không đủ căn cứ để gán C4/C21 riêng cho U1. Trên PA A3, từ tâm pad GND C4/C21 đến pad GND gần nhất của BMP280 lần lượt 29,33/33,73 mm, của TMP102 là 32,20/36,33 mm. Với C14, khoảng cách GND tới VSS gần nhất của U1 là 4,245 mm tâm–tâm. Via ngắn chưa xác nhận được loop <2 mm. Cần tái phân bổ decoupling theo IC/pin. Đây là thay đổi ngoài việc dịch cục bộ quanh Y1/Y2 đã duyệt.
 
+### A4 · thử placement decoupling đã được Nhân duyệt
+
+**[IN_PROGRESS]** Bản sao A3 là đầu vào. A4a thử C21 gần U2.8 (VDD). A4b ưu tiên U2.6 (VDDIO) vì U2.8 cùng C16/C18 đã có kết nối tới miền +3.3V chính trên In2. U3.5 là V+, U3.2 là GND. C14 nhắm cặp U1.100 VDD / U1.99 VSS. Schematic/BOM chính không đổi.
+
+| Mốc đã chạy KiCad 10.0.8 sau refill | Errors | Warnings | Unconnected | Parity |
+|---|---:|---:|---:|---:|
+| A3 | 4 | 113 | 124 | 4 |
+| A4a | 4 | 113 | 123 | 4 |
+| A4b placement | 4 | 116 | 123 | 4 |
+| A4b sau dời nhãn BMP280 và nối nguồn cho ba tụ | 4 | 113 | 121 | 4 |
+
+**Placement A4b đã kiểm tra.** Tọa độ tâm / góc KiCad: C14 B.Cu (148,750;96,575) 180°, C21 B.Cu (128,375;109,150) 90°, C4 F.Cu (125,805;111,340) 90°. Nhãn BMP280 B.Silkscreen (130,85;110,8). Ba stub GND tạm cũ của A3 được gỡ, các via cũ giữ làm stitching. Via GND cục bộ mới (tâm via theo mm): C14 (148,233819;95,609074), C21 (127,682180;108,775), C4 (126,406041;111,166041). Stub GND 0,20 mm; via 0,60/0,30. Đã thêm đường GND trực tiếp C21 tới U2.7 dài 1,402 mm. Khoảng cách tâm pad GND đến via cục bộ lần lượt 1,00 / 0,80 / 0,85 mm.
+
+**Fact tại mốc 4/113/121/4.** Cả ba pad nguồn của tụ nối vào vùng +3.3V chính trên In2 qua stub 0,40 mm tại tọa độ via C14 (150,225;96,575), C4 (126,505;112,115), C21 (127,5612;109,9). Truy vết đồng cho U1.100, U2.6 và U3.5 vẫn trả về chưa nối miền nguồn chính. Không thể kết luận loop đã đạt <2 mm. DRC còn bốn lỗi thermal cũ, 72 cảnh báo track treo và 41 cảnh báo via treo. CAN chưa route.
+
+**Lưu trữ.** Đã khởi chạy thử nối riêng ba chân IC và đo đường hồi trên lưới đồng 0,10 mm. Môi trường thực thi ngắt trước khi lấy được kết quả. Chỉ bảng phía trên là các mốc đo đã xác minh. Checkpoint hiện chỉ chứa nhật ký; ZIP board mới nhất trên GitHub vẫn là A3.
+
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
@@ -114,4 +131,4 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 5. Exact Next Step
 
-**[BLOCKED]** Xin Nhân duyệt mở rộng placement từ vùng crystal sang khối cảm biến cho C4/C21 (khoảng 30 mm), và dời C14 sát cặp VDD/VSS của U1 trên bản thử. Nếu được duyệt, kiểm kê các tụ sẵn có tại U2/U3, đối chiếu VDD/VDDIO trước khi gán tụ, rồi thử hai placement; di chuyển hoặc xử lý các via/stub tạm của các tụ này theo kết nối thật. Đo loop qua đồng trước khi áp dụng. PCB chính chưa đổi, CAN chưa route. Sau khi giải quyết placement, cần duyệt đồng bộ footprint/MPN/BOM cho crystal trước khi tích hợp.
+**[IN_PROGRESS]** Đã được Nhân duyệt placement C4/C21/C14. Khi môi trường KiCad khôi phục, kiểm tra lab30/PA-A4b/final.json, ground_paths.json, links.json và PCB thực tế. Nếu còn tiến trình 25358, lấy kết quả. So thời điểm ghi file, chạy lại refill/DRC/parity trên chính file, kiểm chứng U1.100/U2.6/U3.5 về In2 và đường hồi trên đồng. Nếu workspace đã reset, khôi phục từ PA_A3_GND.zip và tọa độ A4b mục 3. Đóng ZIP A4b kèm đúng reports và push ngay trước khi sang nhóm lỗi khác. PCB chính vẫn 4/107/117, parity 0.
