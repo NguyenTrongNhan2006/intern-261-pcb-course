@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **khảo sát ECX-53**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `6d2e5eec318a3a6efa72bda5d1b2a72e1105beef`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **thử PA A bằng KiCad**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `8273fe50530fcd2a530a274a1d342acddfcc4687`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -83,6 +83,19 @@ Khoảng hở mép pad U4.6 và U4.7 đến keepout gần nhất trong cả hai 
 
 Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surface-mount-crystals/ecx-53/) · [ECS, land pattern hình 2](https://ecsxtal.com/store/pdf/ecx-53r.pdf) · [ST DS8626, bảng 32](https://www.st.com/resource/en/datasheet/stm32f407ve.pdf) · [ST AN2867](https://www.st.com/resource/en/application_note/an2867-oscillator-design-guide-for-stm8afals-stm32-mcus-and-mpus-stmicroelectronics.pdf) · [MCP2515 DS20001801K, mục 8 và bảng 8-2](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Family-Data-Sheet-DS20001801K.pdf).
 
+**[BLOCKED] PA A trên bản sao, KiCad 10.0.8, ngày 01/12/2026.** Đã sao lưu PCB nguồn và dựng hai footprint ECX-53 theo land 2 × 2,4 mm. So sánh sau refill và chạy schematic parity trong cùng môi trường:
+
+| Phiên bản | Errors | Warnings | Unconnected | Parity |
+|---|---:|---:|---:|---:|
+| PCB chính | 4 | 107 | 117 | 0 |
+| PA A thử | 6 | 115 | 125 | 4 |
+
+**Fact.** Hai lỗi tăng thêm cùng liên quan Y1.1 /HSE_IN (152,95;95,00) và via /HSE_OUT (154,0867;93,4317) trên F.Cu–B.Cu, gồm clearance và hole_clearance. Bốn lỗi thermal cũ vẫn còn. Schematic gốc được giữ để so sánh. Bốn mục parity gồm hai khác biệt footprint, một MPN và một Manufacturer. Đã gỡ 9 segment, thêm 4 via GND 0,60/0,30 mm với 4 stub trong bản thử. 0 track In1.Cu. CAN vẫn chưa route. Cả 10 pad đã nằm ngoài keepout; khoảng cách đồng mép pad U4.6/U4.7 đến keepout là 1,470/1,9345 mm. C14.1 chỉ cách keepout 0,020 mm. Chưa xác nhận toàn tuyến CAN.
+
+**Fact.** Trong phép thử via tâm–tâm tối đa 1 mm, tìm được via cho C20 (0,800 mm), C38 (0,800 mm), C39 (0,850 mm) và C21 (0,850 mm). C19/C4/C14 chưa tìm được vị trí trong lưới khảo sát. Đối với C4/C14/C21, khoảng cách tâm pad GND tới tâm VSS U1 gần nhất lần lượt 3,496/4,245/10,481 mm. Đây là khoảng cách XY; chưa xác nhận loop đồng <2 mm. Bản thử đã dừng ngay sau lần DRC tăng.
+
+[Bản thử + DRC trước/sau + tọa độ via](Crystal_Review/PA_A_native_trial.zip). Cách mở: tạo một bản sao của toàn bộ project ở commit 8273fe5, giải nén ZIP vào thư mục gốc của bản sao để thay PCB và fp-lib-table, rồi mở .kicad_pro. Bản thử dành để xem lỗi. PCB chính và BOM vẫn ở trạng thái trước thử.
+
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
@@ -95,4 +108,4 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 5. Exact Next Step
 
-**Khảo sát điện và hai placement [DONE]. PCB sản xuất và kiểm chứng bằng KiCad [PENDING].** Khi có môi trường KiCad 10, lấy nhánh review hiện hành, xác nhận blob PCB `35d57505950ddc296f3c588da87c574fc2f44da1`, sao lưu và dựng PA A trên bản sao theo tọa độ mục 3. Kiểm tra chỗ cho via GND của bốn tụ tải và loop của C4/C14/C21, đo đường thoát của 10 pad bằng footprint thực, kiểm tra DRC sau refill và schematic–PCB parity. Nếu kết quả đạt, trình Nhân xác nhận MPN/giá trị tụ và thay đổi BOM trước khi sửa bản chính. CAN vẫn 0 segment. Checkout cục bộ, refill và DRC mới hiện bị chặn do môi trường KiCad không khả dụng.
+**[BLOCKED] PA A làm tăng lỗi.** Chờ Nhân cho tiếp tục khảo sát trên bản sao sau mốc tăng DRC. Nếu được duyệt, mở after.json, cross-probe /HSE_OUT tại (154,0867;93,4317), xác minh các đoạn đồng nối vào hai phía của via, rồi khảo sát dịch/reroute via trên cùng net. Tiếp theo tìm vị trí C19/C4/C14 và via hồi GND, xét lại C21 theo mục tiêu loop <2 mm. Refill và chạy DRC/parity trước khi cân nhắc BOM hoặc áp dụng lên PCB chính. Không xóa via trước khi xác định kết nối. Bản gốc còn 4/107/117, parity 0.
