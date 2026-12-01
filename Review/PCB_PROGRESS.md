@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **A4b – placement decoupling**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `061bdccacd7e7947a62b5895537ab533638e6956`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **A4b – placement decoupling**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `bb621a0ad89396d309f27dbbc371dbe09352eb68`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -113,7 +113,7 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 | A4b placement | 4 | 116 | 123 | 4 |
 | A4b sau dời nhãn BMP280 và nối nguồn cho ba tụ | 4 | 113 | 121 | 4 |
 
-**Placement A4b đã kiểm tra.** Tọa độ tâm / góc KiCad: C14 B.Cu (148,750;96,575) 180°, C21 B.Cu (128,375;109,150) 90°, C4 F.Cu (125,805;111,340) 90°. Nhãn BMP280 B.Silkscreen (130,85;110,8). Ba stub GND tạm cũ của A3 được gỡ, các via cũ giữ làm stitching. Via GND cục bộ mới (tâm via theo mm): C14 (148,233819;95,609074), C21 (127,682180;108,775), C4 (126,406041;111,166041). Stub GND 0,20 mm; via 0,60/0,30. Đã thêm đường GND trực tiếp C21 tới U2.7 dài 1,402 mm. Khoảng cách tâm pad GND đến via cục bộ lần lượt 1,00 / 0,80 / 0,85 mm.
+**Placement A4b đã kiểm tra.** Tọa độ tâm / góc KiCad: C14 B.Cu (148,750;96,575) 180°, C21 B.Cu (128,375;109,150) 90°, C4 F.Cu (125,805;111,340) 90°. Nhãn BMP280 B.Silkscreen (130,85;110,8). Ba stub GND tạm cũ của A3 được gỡ, các via cũ giữ làm stitching. Via GND cục bộ mới (tâm via theo mm): C14 (148,233819;95,609074), C21 (127,682180;108,775), C4 (126,406041;111,166041). Stub GND 0,20 mm; via 0,60/0,30. Đã thêm đường GND trực tiếp C21 tới U2.1 dài 1,402 mm. Khoảng cách tâm pad GND đến via cục bộ lần lượt 1,00 / 0,80 / 0,85 mm.
 
 **Fact tại mốc 4/113/121/4.** Cả ba pad nguồn của tụ nối vào vùng +3.3V chính trên In2 qua stub 0,40 mm tại tọa độ via C14 (150,225;96,575), C4 (126,505;112,115), C21 (127,5612;109,9). Truy vết đồng cho U1.100, U2.6 và U3.5 vẫn trả về chưa nối miền nguồn chính. Không thể kết luận loop đã đạt <2 mm. DRC còn bốn lỗi thermal cũ, 72 cảnh báo track treo và 41 cảnh báo via treo. CAN chưa route.
 
@@ -131,4 +131,6 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 5. Exact Next Step
 
-**[IN_PROGRESS]** Đã được Nhân duyệt placement C4/C21/C14. Khi môi trường KiCad khôi phục, kiểm tra lab30/PA-A4b/final.json, ground_paths.json, links.json và PCB thực tế. Nếu còn tiến trình 25358, lấy kết quả. So thời điểm ghi file, chạy lại refill/DRC/parity trên chính file, kiểm chứng U1.100/U2.6/U3.5 về In2 và đường hồi trên đồng. Nếu workspace đã reset, khôi phục từ PA_A3_GND.zip và tọa độ A4b mục 3. Đóng ZIP A4b kèm đúng reports và push ngay trước khi sang nhóm lỗi khác. PCB chính vẫn 4/107/117, parity 0.
+**[DONE] Đã phục hồi và đóng gói A4b.** KiCad 10.0.8 refill và DRC/parity trên PCB bàn giao: **4 lỗi thermal / 113 cảnh báo / 121 hở / 4 parity**. Xem ZIP STM32F407_A4b_review.zip trong Review/Crystal_Review. Pad C14.1/C21.1/C4.1 và U2.8 nối về miền +3.3V chính In2.Cu; U1.100/U2.6/U3.5 còn hở khỏi miền này. Thử thêm via riêng ở ba chân IC chưa tìm được vị trí đạt bộ lọc. Đính chính: đoạn GND trực tiếp 1,402 mm nối **C21.2 tới U2.1**, không phải U2.7. Truy vết lưới đồng bước 0,10 mm cho đường hồi 3,9014 mm C14→U1.99, 4,4822 mm C4→U3.2, 2,9285 mm C21→U2.7 và 1,4154 mm C21→U2.1. Đây là chiều dài đường tìm được trên lưới theo stackup thiết kế. Chưa xác nhận loop tổng dưới 2 mm.
+
+**[IN_PROGRESS]** Bước kế tiếp: mở A4b trong KiCad, cross-probe ba pad nguồn còn hở, kiểm tra đường thoát cục bộ bằng router tương tác, ưu tiên U1.100 và U2.6. Kiểm tra C14/C4 cùng mặt IC nếu cần đạt loop dưới 2 mm. Chạy DRC và kiểm tra kết nối với miền In2 trước khi tích hợp. CAN chưa route. Bản chính của repo giữ baseline; file A4b là bản review.
