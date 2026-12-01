@@ -133,4 +133,6 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 **A5 thermal [DONE].** Bản tiếp nối A4b. Trước/sau KiCad 10.0.8 refill + DRC: 4/113/121, parity 4 → 0/113/121, parity 4. Hướng nan U1.74, U5.2, R1.2 = 45°, U2.5 = 75°. Gap 0,30 và spoke 0,45 mm của zone giữ nguyên. Tập đầy đủ project và DRC ở Review/Crystal_Review/STM32F407_A5_review.zip. Đây là bản review. Commit cha decee11.
 
-**Bước tiếp theo:** xử lý kết nối CAN trên lớp ngoài; U4/U12/J3/R4/JP1/JP2 ở F.Cu nhưng R22.1 là pad SMD ở B.Cu. Cần giải quyết đường thoát và termination. Kiểm tra lại ba chân nguồn, 121 kết nối hở, 113 cảnh báo và parity footprint/MPN crystal trước khi giao bản sạch.
+**A6 [DONE] Kiểm tra dangling.** KiCad xác nhận ba via đơn lẻ không tiếp xúc pad, track nào hoặc miền đồng cùng net trên lớp đi qua. Đã ghi UUID, net, tọa độ, lớp và kết quả kiểm tra kết nối cho cả 113 mục ở Review/dangling_audit.json trong ZIP A6. Chỉ gỡ ba via đơn lẻ đã xác nhận. Kết quả trước/sau = 0/113/121 → **0/110/118**, parity 4. Ba mục hở giảm do loại đảo đồng, chưa nối thêm chân IC. Cặp CAN có 0 segment, 0 mm chênh lệch không có ý nghĩa. Commit cha 2cbb22e.
+
+**[IN_PROGRESS]** Cần quyết định về placement R22 ở B.Cu hay chuyển F.Cu sát JP2 để hoàn tất cặp CAN trên cùng lớp, và duyệt đồng bộ Y1/Y2 compact sang schematic/BOM. Ba chân U1.100, U2.6, U3.5 chưa nối miền In2; ưu tiên xử lý các đầu thoát thực trước khi route các net còn lại. 72 cảnh báo track treo, 38 cảnh báo via treo. Mốc mới là STM32F407_A6_review.zip.
