@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **C2/C3**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha đã xác định: `4d5d84616b6132cb9837c85b330743f8521a7f07`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **khảo sát ECX-53**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha của mốc khảo sát trung gian: `6b6b45e714b02781e26b3bda732b8f12adc101a3`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -69,6 +69,6 @@ Cả hai phương án đưa 10 pad cũ ra ngoài hai keepout. Khoảng cách t�
 
 ## 5. Exact Next Step
 
-**CHECKPOINT_PUSH — đã dừng ngày 30/11/2026.** Mốc đo gần nhất là `4d5d846`. Đã hoàn tất phép đo C2/C3 và lưu JSON DRC; chưa áp dụng placement, chưa thay linh kiện. PCB chính còn 4 lỗi thermal / 107 cảnh báo / 117 kết nối hở, parity 0. Hai net CAN có 0 segment. Các bước 2–7 của vòng hiện tại còn chờ. Checkpoint này chỉ cập nhật nhật ký; phiên sau tiếp tục từ quyết định dưới đây.
+**[IN_PROGRESS] Khảo sát crystal nhỏ đã được Nhân duyệt.** Đã đối chiếu blob PCB tại 6b6b45e bằng parser S-expression. Y1/Y2 là ABLS-8.000MHZ-B4-T, C19/C20 = 16 pF, C38/C39 = 22 pF. Đã sàng bằng kích thước sơ bộ ECX-53 hai pad trên B.Cu. Hai cặp tâm đề xuất (mm) là Y1 (154,75;95,00), Y2 (155,50;101,25) hoặc đổi vị trí hai crystal. Cả hai phương án cần tìm vị trí khác cho C4/C14/C21 và bốn tụ tải. Chưa thay BOM, PCB hoặc schematic. Báo cáo KiCad gần nhất 4/107/117, parity 0. Môi trường KiCad chưa khả dụng trong phiên này.
 
-**[BLOCKED]** Cần Nhân quyết định có cho phép khảo sát thay footprint HC49-SD bằng crystal SMD 8 MHz nhỏ hơn hay không. Nếu duyệt, đối chiếu datasheet của MPN cụ thể với yêu cầu oscillator của U1 và U11 (CL, ESR, drive level, tụ tải), dựng hai placement mới sát IC và đo lại đường thoát CAN trước khi áp dụng. Trước mọi thay đổi, fetch origin/review và đối chiếu blob PCB `35d57505950ddc296f3c588da87c574fc2f44da1`. Bản chính hiện còn 4 / 107 / 117. C2/C3 chỉ là phương án sàng hình học; báo cáo DRC kèm theo được chạy trên chính PCB hiện hành.
+**Tiếp theo:** kiểm tra vị trí từng tụ tải, tính CL/ESR/drive và ghi số đo so sánh trước khi đề xuất thử trên bản sao đầy đủ bằng KiCad 10.
