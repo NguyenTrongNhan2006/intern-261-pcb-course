@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · checkpoint **thử PA A bằng KiCad**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `8273fe50530fcd2a530a274a1d342acddfcc4687`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · checkpoint **A2 – via HSE_OUT**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `8a745c6284990a24526fc0c2cab02d0576285dec`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -108,4 +108,6 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 5. Exact Next Step
 
-**[BLOCKED] PA A làm tăng lỗi.** Chờ Nhân cho tiếp tục khảo sát trên bản sao sau mốc tăng DRC. Nếu được duyệt, mở after.json, cross-probe /HSE_OUT tại (154,0867;93,4317), xác minh các đoạn đồng nối vào hai phía của via, rồi khảo sát dịch/reroute via trên cùng net. Tiếp theo tìm vị trí C19/C4/C14 và via hồi GND, xét lại C21 theo mục tiêu loop <2 mm. Refill và chạy DRC/parity trước khi cân nhắc BOM hoặc áp dụng lên PCB chính. Không xóa via trước khi xác định kết nối. Bản gốc còn 4/107/117, parity 0.
+**[DONE] A2 — xử lý via /HSE_OUT.** GetConnectedTracks và GetConnectedPads của KiCad xác nhận via ba3ae4d7-f528-42ff-b9e3-376830377306 tại (154,0867;93,4317) và đoạn B.Cu 60bbdd60-68fd-482e-99a8-e5989a0cf376 dài 1,1902 mm chỉ nối với nhau; cả hai trả về 0 pad. Đã gỡ hai đối tượng đồng cô lập trên bản thử. Via tại U1.13 vẫn còn. Refill và DRC/parity KiCad 10.0.8 cho kết quả 6/115/125, parity 4 → **4/113/124, parity 4**. Không còn lỗi clearance/hole_clearance. Bốn lỗi còn lại là thermal U5.2, U2.5, R1.2, U1.74. [ZIP A2 cùng DRC trước/sau](Crystal_Review/PA_A2_HSE.zip). Giải nén trên bản sao toàn project.
+
+**Tiếp theo:** dùng A2 khảo sát đường về GND cho C19/C4/C14 và placement C21. Rà loop <2 mm. Bản chính vẫn dùng HC49-SD và chưa có thay đổi BOM.
