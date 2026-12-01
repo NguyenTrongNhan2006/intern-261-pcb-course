@@ -131,6 +131,6 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 5. Exact Next Step
 
-**[DONE] Đã phục hồi và đóng gói A4b.** KiCad 10.0.8 refill và DRC/parity trên PCB bàn giao: **4 lỗi thermal / 113 cảnh báo / 121 hở / 4 parity**. Xem ZIP STM32F407_A4b_review.zip trong Review/Crystal_Review. Pad C14.1/C21.1/C4.1 và U2.8 nối về miền +3.3V chính In2.Cu; U1.100/U2.6/U3.5 còn hở khỏi miền này. Thử thêm via riêng ở ba chân IC chưa tìm được vị trí đạt bộ lọc. Đính chính: đoạn GND trực tiếp 1,402 mm nối **C21.2 tới U2.1**, không phải U2.7. Truy vết lưới đồng bước 0,10 mm cho đường hồi 3,9014 mm C14→U1.99, 4,4822 mm C4→U3.2, 2,9285 mm C21→U2.7 và 1,4154 mm C21→U2.1. Đây là chiều dài đường tìm được trên lưới theo stackup thiết kế. Chưa xác nhận loop tổng dưới 2 mm.
+**A5 thermal [DONE].** Bản tiếp nối A4b. Trước/sau KiCad 10.0.8 refill + DRC: 4/113/121, parity 4 → 0/113/121, parity 4. Hướng nan U1.74, U5.2, R1.2 = 45°, U2.5 = 75°. Gap 0,30 và spoke 0,45 mm của zone giữ nguyên. Tập đầy đủ project và DRC ở Review/Crystal_Review/STM32F407_A5_review.zip. Đây là bản review. Commit cha decee11.
 
-**[IN_PROGRESS]** Bước kế tiếp: mở A4b trong KiCad, cross-probe ba pad nguồn còn hở, kiểm tra đường thoát cục bộ bằng router tương tác, ưu tiên U1.100 và U2.6. Kiểm tra C14/C4 cùng mặt IC nếu cần đạt loop dưới 2 mm. Chạy DRC và kiểm tra kết nối với miền In2 trước khi tích hợp. CAN chưa route. Bản chính của repo giữ baseline; file A4b là bản review.
+**Bước tiếp theo:** xử lý kết nối CAN trên lớp ngoài; U4/U12/J3/R4/JP1/JP2 ở F.Cu nhưng R22.1 là pad SMD ở B.Cu. Cần giải quyết đường thoát và termination. Kiểm tra lại ba chân nguồn, 121 kết nối hở, 113 cảnh báo và parity footprint/MPN crystal trước khi giao bản sạch.
