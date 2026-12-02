@@ -2,13 +2,18 @@
 
 ## 1. Git Anchor
 
-Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0382c0`. Checkpoint hiện tại **A20 – U1.11**. Xác minh SHA của checkpoint bằng `git log -1 --format=%H -- Review/A20_drc_all.json`. Mở [project A20](Crystal_Review/STM32F407_A20_review.zip).
+Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0382c0`. Checkpoint PCB đã nghiệm thu **A20 – U1.11**, commit `8db031b3c7089c489225a1707df53aa816b555a2`. A21 là checkpoint báo cáo thử nghiệm [BLOCKED], commit báo cáo bằng `git log -1 --format=%H -- Review/A21_trial_drc_all.json`. Xác minh SHA của checkpoint bằng `git log -1 --format=%H -- Review/A20_drc_all.json`. Mở [project A20](Crystal_Review/STM32F407_A20_review.zip).
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+| Mốc tiếp nối | Trạng thái | DRC E/W/U/P | Quyết định |
+|---|---|---|---|
+| A20 (nguồn U1.11) | [DONE] | 0/37/25/0 | Dùng project ZIP tại `8db031b` |
+| A21 (I²C U3) | [BLOCKED] | 1/36/23/0 (trial) | Giữ PCB A20, chờ duyệt thử lại |
 
 Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DONE là hoàn tất phạm vi chỉnh hoặc kiểm tra của nhóm. Các kết nối cần route tay được liệt kê ở mục 4.
 
@@ -23,6 +28,10 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A21** tuyến /I2C1_SCL thử ở B.Cu cản thermal khi ghép với thay đổi SDA. Sau refill, U2.5 GND (125,025 / 109,900 mm) có 1 spoke, yêu cầu 2. Đã dừng theo điều kiện DRC tăng. Xem A21_trial_drc_all.json.
+
+**U11.18** Sàng lọc cục bộ chưa cho lối nối đủ: giữa U14.1 và U14.2 chỉ còn 1,27 − 0,60 = 0,67 mm. Đường nguồn 0,40 với clearance 0,20 mỗi phía cần 0,80 mm. Vị trí via thử (144,20 / 83,45) vướng /OLED_RST, (145,50 / 84,30) vướng /SPI1_MOSI. Các cửa sổ này chưa loại trừ mọi phương án khác.
 
 **A20** còn /PI_3V3 U11.18 (142,050 / 81,520 mm, B.Cu) và 24 mục hở tín hiệu. Bản ở thư mục gốc của commit A19 có 39 cảnh báo và 4 sai khác parity ở Y1/Y2. Project trong ZIP A19 có thư viện ECX53 và parity 0. A20 tiếp nối ZIP.
 
@@ -123,6 +132,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**A21 [BLOCKED]** Sau khi duyệt làm tiếp, rà spoke U2.5 ở B.Cu khi đi vòng ngoài từ U3.1 về via (124,9315 / 109,0701), từng lần refill. U3.6 đi độc lập để tách ảnh hưởng. Đọc các đầu hở từ A20_drc_all.json khi mở ZIP A20.
+
 **Sau A20** kiểm tra neck tại toe U1.11 khi duyệt Gerber. Rà từng endpoint trong A20_drc_all.json, ưu tiên nguồn U11.18 và /OSC2. Các ngoại lệ tụ/ground stitching cùng thử nghiệm oscillator trong ghi chú A19 vẫn còn.
 
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
@@ -134,6 +145,9 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**Hiện tại – chờ Nhân duyệt thử lại sau DRC tăng.** Bắt đầu từ ZIP A20 ở `8db031b`. Nếu duyệt, thử riêng U3.6 SDA (via 124,505 / 112,190), refill + DRC/parity, checkpoint kết quả đạt. Thử U3.1 SCL riêng và kiểm hai spokes U2.5. Không hạ ngưỡng spoke, không dùng exclusion. Sau đó trở lại /PI_3V3 và các net A19 còn hở.
+
 
 **Sau A20** mở ZIP A20, đo hành lang B.Cu quanh /PI_3V3 U11.18 và /SPI1_MOSI. Chỉ chấp nhận ứng viên rộng ≥ 0,40 mm có DRC/parity sạch lỗi và kết nối hở giảm sau refill. Giữ hai miền 3V3 riêng. Các ghi chú dưới đây là lịch sử.
 
@@ -235,3 +249,5 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 - F.Cu thêm 3 đoạn nguồn 0,40 mm từ (149,317 / 90,200) qua (149,250 / 90,200), (148,950 / 90,500) tới (148,950 / 92,700). Không thêm via. Vị trí bắt đầu ở toe pad nhằm giữ clearance hai chân lân cận. Connectivity KiCad sau refill xác nhận U1.11, U1.6 và zone In2.Cu cùng miền.
 - Chỉnh bend trên 3 đoạn /HSE_IN (f1f72030, a96376bc, 8bf83d68). Đi qua (149,000 / 89,700), (148,2358 / 90,4642). U1.12, Y1.1, C19.1 vẫn thông. Không đổi footprint, schematic, BOM, rule, track CAN. In1.Cu vẫn 0 track.
 - Nội dung PCB trong ZIP này là bản review đang đi dây. Gerber, drill, render của A19 không dùng làm đầu ra sản xuất A20. Kết quả EMI và oscillator cần phép đo trên mẫu.
+
+**A21 [BLOCKED] Thử nghiệm trên bản sao A20.** 6 segment 0,157 mm, 1 via 0,60/0,30. /I2C1_SCL trên B.Cu qua (124,400 / 110,605) và (124,400 / 109,6016). /I2C1_SDA đổi B→F tại (124,505 / 112,190), kết thúc tại via (124,3265 / 108,300). KiCad 10.0.8 severity-all + parity sau refill cho 1 error starved_thermal U2.5, 36 warnings, 23 unconnected, 0 parity. PCB bàn giao vẫn là A20 (0/37/25/0).
