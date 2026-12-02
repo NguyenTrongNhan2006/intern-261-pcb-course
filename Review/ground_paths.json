@@ -1,0 +1,495 @@
+{
+  "criteria": "dist_edge_mm <= 1.0 and return_len_mm < 2.0 (min of track length or same-outline pour center-to-via distance)",
+  "items": [
+    {
+      "ref": "C1",
+      "pad": "C1.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        132.29,
+        83.84
+      ],
+      "dist_edge_mm": 0.41,
+      "return_len_mm": 1.0152,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C2",
+      "pad": "C2.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        132.74,
+        95.25
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C4",
+      "pad": "C4.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        126.406,
+        111.166
+      ],
+      "dist_edge_mm": 0.1967,
+      "return_len_mm": 0.85,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C5",
+      "pad": "C5.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        154.1783,
+        82.005
+      ],
+      "dist_edge_mm": 1.961,
+      "return_len_mm": 2.6151,
+      "method": "pour",
+      "pass": false,
+      "exception_reason": "Dense adjacent pads/traces on F.Cu block placing a 0.60/0.30 mm via closer without moving footprints; returns via GND pour"
+    },
+    {
+      "ref": "C6",
+      "pad": "C6.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        154.1783,
+        82.005
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.6288,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C7",
+      "pad": "C7.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        155.4,
+        127.41
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.4,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C8",
+      "pad": "C8.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        150.65,
+        128.12
+      ],
+      "dist_edge_mm": 0.47,
+      "return_len_mm": 1.1251,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C9",
+      "pad": "C9.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        154.1783,
+        82.005
+      ],
+      "dist_edge_mm": 0.0633,
+      "return_len_mm": 0.5442,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C10",
+      "pad": "C10.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        156.85,
+        80.87
+      ],
+      "dist_edge_mm": 0.195,
+      "return_len_mm": 0.6702,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C11",
+      "pad": "C11.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        160.68,
+        82.73
+      ],
+      "dist_edge_mm": 0.7813,
+      "return_len_mm": 1.4147,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C12",
+      "pad": "C12.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        132.29,
+        83.84
+      ],
+      "dist_edge_mm": 0.2903,
+      "return_len_mm": 0.944,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C13",
+      "pad": "C13.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        132.86,
+        96.73
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.1379,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C14",
+      "pad": "C14.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        148.2338,
+        95.6091
+      ],
+      "dist_edge_mm": 0.4909,
+      "return_len_mm": 1.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C15",
+      "pad": "C15.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        149.53,
+        105.52
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C16",
+      "pad": "C16.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        127.9975,
+        104.6833
+      ],
+      "dist_edge_mm": 1.4617,
+      "return_len_mm": 1.9473,
+      "method": "pour",
+      "pass": false,
+      "exception_reason": "Dense adjacent pads/traces on B.Cu block placing a 0.60/0.30 mm via closer without moving footprints; returns via GND pour"
+    },
+    {
+      "ref": "C17",
+      "pad": "C17.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        131.27,
+        106.4
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C18",
+      "pad": "C18.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        124.4,
+        103.89
+      ],
+      "dist_edge_mm": 0.845,
+      "return_len_mm": 1.3104,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C19",
+      "pad": "C19.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        151.5863,
+        93.3187
+      ],
+      "dist_edge_mm": 0.4113,
+      "return_len_mm": 0.9,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C20",
+      "pad": "C20.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        159.2,
+        92.7822
+      ],
+      "dist_edge_mm": 0.2428,
+      "return_len_mm": 0.8,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C21",
+      "pad": "C21.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        127.6822,
+        108.775
+      ],
+      "dist_edge_mm": 0.2178,
+      "return_len_mm": 0.8,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C24",
+      "pad": "C24.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        165.56,
+        82.55
+      ],
+      "dist_edge_mm": 0.335,
+      "return_len_mm": 1.0602,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C25",
+      "pad": "C25.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        160.68,
+        82.73
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.2,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C28",
+      "pad": "C28.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        158.945,
+        96.079
+      ],
+      "dist_edge_mm": 2.5768,
+      "return_len_mm": 3.451,
+      "method": "pour",
+      "pass": false,
+      "exception_reason": "Dense adjacent pads/traces on B.Cu block placing a 0.60/0.30 mm via closer without moving footprints; returns via GND pour"
+    },
+    {
+      "ref": "C29",
+      "pad": "C29.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        163.87,
+        94.4
+      ],
+      "dist_edge_mm": 0.275,
+      "return_len_mm": 1.4,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C30",
+      "pad": "C30.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        165.56,
+        82.55
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.728,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C31",
+      "pad": "C31.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        165.56,
+        82.55
+      ],
+      "dist_edge_mm": 0.775,
+      "return_len_mm": 1.5133,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C32",
+      "pad": "C32.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        162.69,
+        93.24
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.5657,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C33",
+      "pad": "C33.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        162.0,
+        87.99
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C34",
+      "pad": "C34.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        163.36,
+        82.23
+      ],
+      "dist_edge_mm": 0.2,
+      "return_len_mm": 0.9899,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C35",
+      "pad": "C35.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        131.8589,
+        90.3247
+      ],
+      "dist_edge_mm": 0.7763,
+      "return_len_mm": 1.6172,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C36",
+      "pad": "C36.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        156.395,
+        105.3
+      ],
+      "dist_edge_mm": 0.2846,
+      "return_len_mm": 1.1568,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C37",
+      "pad": "C37.2",
+      "layer": "B.Cu",
+      "via_xy": [
+        154.2,
+        106.59
+      ],
+      "dist_edge_mm": 0.275,
+      "return_len_mm": 1.4,
+      "method": "track",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C40",
+      "pad": "C40.1",
+      "layer": "F.Cu",
+      "via_xy": [
+        132.29,
+        83.84
+      ],
+      "dist_edge_mm": 1.104,
+      "return_len_mm": 1.9725,
+      "method": "pour",
+      "pass": false,
+      "exception_reason": "Dense adjacent pads/traces on F.Cu block placing a 0.60/0.30 mm via closer without moving footprints; returns via GND pour"
+    },
+    {
+      "ref": "C41",
+      "pad": "C41.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        131.8589,
+        90.3247
+      ],
+      "dist_edge_mm": 0.7614,
+      "return_len_mm": 1.5963,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    },
+    {
+      "ref": "C42",
+      "pad": "C42.2",
+      "layer": "F.Cu",
+      "via_xy": [
+        130.98,
+        86.45
+      ],
+      "dist_edge_mm": 0.0,
+      "return_len_mm": 0.0,
+      "method": "pour",
+      "pass": true,
+      "exception_reason": null
+    }
+  ]
+}

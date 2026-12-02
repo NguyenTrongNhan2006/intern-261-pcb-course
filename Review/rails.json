@@ -1,0 +1,113 @@
+{
+  "checkpoint": "A16",
+  "note": "14 power rails restored; /PI_3V3 isolated from +3.3V; 0 tracks on In1.Cu; all In2.Cu zone outlines connected",
+  "rails": [
+    {
+      "net": "+3.3V",
+      "min_width_mm": 0.4,
+      "unconnected": 1,
+      "status": "PARTIAL_EXCEPTION",
+      "exception": "U1.11 (150.275, 90.200) F.Cu isolated by /HSE_IN & U1 pins without moving pads or touching /HSE_IN; U1.100, U1.6, U1.19, U1.21, U1.22, U1.28, U1.75, U2.6, U3.5 all connected"
+    },
+    {
+      "net": "/+5VP",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(U1-VCAP_1)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(U1-VCAP_2)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "/+5V_IN",
+      "min_width_mm": 0.5,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(D1-A)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "/PI_3V3",
+      "min_width_mm": 0.4,
+      "unconnected": 1,
+      "status": "PARTIAL_EXCEPTION",
+      "exception": "U11.18 (142.050, 81.520) B.Cu left clean ratsnest with /SPI1_MOSI kept intact per Nh\u00e2n-approved design rule; zero short to +3.3V"
+    },
+    {
+      "net": "/OLED_VCC",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "/+3V8",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "/+3V0",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(BT1-+)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(U10-5V_OUT)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "Net-(U10-T_VCC)",
+      "min_width_mm": 0.4,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    },
+    {
+      "net": "GND",
+      "min_width_mm": 0.16,
+      "unconnected": 0,
+      "status": "COMPLETE"
+    }
+  ],
+  "in2_zone_outlines": {
+    "/+5VP": {
+      "outlines": 1,
+      "hits": [
+        7
+      ]
+    },
+    "+3.3V": {
+      "outlines": 8,
+      "hits": [
+        50,
+        8,
+        2,
+        1,
+        5,
+        9,
+        1,
+        2
+      ]
+    }
+  }
+}
