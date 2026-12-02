@@ -44,7 +44,7 @@
       "min_width_mm": 0.4,
       "unconnected": 1,
       "status": "PARTIAL_EXCEPTION",
-      "exception": "U11.18 (142.050, 81.520) B.Cu left clean ratsnest with /SPI1_MOSI kept intact per Nh\u00e2n-approved design rule; zero short to +3.3V"
+      "exception": "U11.18 (142.050, 81.520) B.Cu left clean ratsnest with /SPI1_MOSI kept intact (documented exception, pending Nh\u00e2n review); zero short to +3.3V"
     },
     {
       "net": "/OLED_VCC",

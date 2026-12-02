@@ -1,0 +1,509 @@
+{
+  "checkpoint": "A17",
+  "note": "Clocks kept 100% off In2.Cu; In2.Cu conditional fallback allowed only on slow digital nets with connectivity regression check",
+  "in2_plane_cut_reverts": [
+    {
+      "net": "/CAN1_RX",
+      "reason": "In2 c\u1eaft plane",
+      "prev_u": 46,
+      "cur_u": 47,
+      "details": {
+        "/+5VP": [
+          7
+        ],
+        "+3.3V": [
+          40,
+          8,
+          2,
+          4,
+          1,
+          5,
+          9,
+          1,
+          1,
+          2,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "clock_branches": [
+    {
+      "branch": "U1.12 -> C19.1 (/HSE_IN)",
+      "net": "/HSE_IN",
+      "length_mm": 9.1446,
+      "status": "connected"
+    },
+    {
+      "branch": "C19.1 -> Y1.1 (/HSE_IN)",
+      "net": "/HSE_IN",
+      "length_mm": 2.275,
+      "status": "connected"
+    },
+    {
+      "branch": "U1.13 -> C20.1 (/HSE_OUT)",
+      "net": "/HSE_OUT",
+      "length_mm": 23.7345,
+      "status": "connected"
+    },
+    {
+      "branch": "U1.13 -> Y1.2 (/HSE_OUT)",
+      "net": "/HSE_OUT",
+      "length_mm": 21.5095,
+      "status": "connected"
+    },
+    {
+      "branch": "U11.8 -> C38.1 (/OSC1)",
+      "net": "/OSC1",
+      "length_mm": 24.1307,
+      "status": "connected"
+    },
+    {
+      "branch": "C38.1 -> Y2.1 (/OSC1)",
+      "net": "/OSC1",
+      "length_mm": 2.725,
+      "status": "connected"
+    },
+    {
+      "branch": "U11.7 -> C39.1 (/OSC2)",
+      "net": "/OSC2",
+      "length_mm": null,
+      "status": "open"
+    },
+    {
+      "branch": "C39.1 -> Y2.2 (/OSC2)",
+      "net": "/OSC2",
+      "length_mm": 2.725,
+      "status": "connected"
+    }
+  ],
+  "nets": [
+    {
+      "net": "/HSE_IN",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 4.1571,
+        "B.Cu": 12.3726,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 16.5298,
+      "via_count": 2,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/HSE_IN] on B.Cu, length 1.9598 mm",
+            "pos": {
+              "x": 146.85,
+              "y": 93.8875
+            }
+          },
+          {
+            "desc": "Track [/HSE_IN] on B.Cu, length 0.4050 mm",
+            "pos": {
+              "x": 139.12,
+              "y": 93.525
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "/HSE_OUT",
+      "status": "connected",
+      "length_mm": {
+        "F.Cu": 1.6591,
+        "B.Cu": 23.7265,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 25.3856,
+      "via_count": 1,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": []
+    },
+    {
+      "net": "/OSC1",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 0.0,
+        "B.Cu": 34.8885,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 34.8885,
+      "via_count": 0,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/OSC1] on B.Cu, length 0.4593 mm",
+            "pos": {
+              "x": 149.9866,
+              "y": 102.3514
+            }
+          },
+          {
+            "desc": "Track [/OSC1] on B.Cu, length 0.2000 mm",
+            "pos": {
+              "x": 150.8,
+              "y": 101.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "/OSC2",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 0.0,
+        "B.Cu": 11.7825,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 11.7825,
+      "via_count": 0,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/OSC2] on B.Cu, length 2.7250 mm",
+            "pos": {
+              "x": 152.775,
+              "y": 99.45
+            }
+          },
+          {
+            "desc": "Track [/OSC2] on B.Cu, length 0.3159 mm",
+            "pos": {
+              "x": 152.6718,
+              "y": 90.7989
+            }
+          }
+        ],
+        [
+          {
+            "desc": "Track [/OSC2] on B.Cu, length 2.5950 mm",
+            "pos": {
+              "x": 156.765,
+              "y": 100.785
+            }
+          },
+          {
+            "desc": "Track [/OSC2] on B.Cu, length 2.7250 mm",
+            "pos": {
+              "x": 152.775,
+              "y": 99.45
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "/BOOT0",
+      "status": "connected",
+      "length_mm": {
+        "F.Cu": 7.0479,
+        "B.Cu": 0.0,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 7.0479,
+      "via_count": 0,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": []
+    },
+    {
+      "net": "/CAN1_RX",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 6.5631,
+        "B.Cu": 0.0,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 6.5631,
+      "via_count": 2,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/CAN1_RX] on F.Cu, length 0.1663 mm",
+            "pos": {
+              "x": 152.505,
+              "y": 105.075
+            }
+          },
+          {
+            "desc": "Track [/CAN1_RX] on F.Cu, length 0.5346 mm",
+            "pos": {
+              "x": 138.722,
+              "y": 98.0846
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "/CAN1_TX",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 5.1206,
+        "B.Cu": 0.0,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 5.1206,
+      "via_count": 1,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/CAN1_TX] on F.Cu, length 0.3445 mm",
+            "pos": {
+              "x": 139.6,
+              "y": 98.3508
+            }
+          },
+          {
+            "desc": "Track [/CAN1_TX] on F.Cu, length 0.4868 mm",
+            "pos": {
+              "x": 146.3006,
+              "y": 106.0868
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "Net-(U11-TXCAN)",
+      "status": "connected",
+      "length_mm": {
+        "F.Cu": 0.9857,
+        "B.Cu": 44.8179,
+        "In2.Cu": 55.456
+      },
+      "total_length_mm": 101.2596,
+      "via_count": 6,
+      "new_signal_vias_gnd_stitch": [
+        {
+          "via_xy": [
+            147.4,
+            99.4
+          ],
+          "nearest_gnd_via_xy": [
+            145.8,
+            99.0
+          ],
+          "dist_mm": 1.6492,
+          "pass": false
+        },
+        {
+          "via_xy": [
+            133.8,
+            82.0
+          ],
+          "nearest_gnd_via_xy": [
+            134.5,
+            82.4
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            147.2,
+            114.4
+          ],
+          "nearest_gnd_via_xy": [
+            147.3,
+            115.2
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            130.8,
+            107.8
+          ],
+          "nearest_gnd_via_xy": [
+            130.7,
+            107.0
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        }
+      ],
+      "open_endpoints": []
+    },
+    {
+      "net": "/SWDIO",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 5.4161,
+        "B.Cu": 3.094,
+        "In2.Cu": 8.4792
+      },
+      "total_length_mm": 16.9893,
+      "via_count": 2,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/SWDIO] on B.Cu, length 1.5989 mm",
+            "pos": {
+              "x": 139.8444,
+              "y": 99.4517
+            }
+          },
+          {
+            "desc": "PTH pad 2 [/SWDIO] of J2",
+            "pos": {
+              "x": 163.885,
+              "y": 105.905
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "net": "/SWCLK",
+      "status": "connected",
+      "length_mm": {
+        "F.Cu": 18.2597,
+        "B.Cu": 34.224,
+        "In2.Cu": 15.1083
+      },
+      "total_length_mm": 67.5921,
+      "via_count": 6,
+      "new_signal_vias_gnd_stitch": [
+        {
+          "via_xy": [
+            143.6,
+            95.4
+          ],
+          "nearest_gnd_via_xy": [
+            144.4,
+            95.5
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            167.6,
+            108.8
+          ],
+          "nearest_gnd_via_xy": [
+            166.8,
+            108.7
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            148.0,
+            114.5
+          ],
+          "nearest_gnd_via_xy": [
+            147.3,
+            115.2
+          ],
+          "dist_mm": 0.9899,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            166.6,
+            111.2
+          ],
+          "nearest_gnd_via_xy": [
+            165.8,
+            111.3
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            146.2,
+            98.3
+          ],
+          "nearest_gnd_via_xy": [
+            145.8,
+            99.0
+          ],
+          "dist_mm": 0.8062,
+          "pass": true
+        },
+        {
+          "via_xy": [
+            143.6,
+            111.2
+          ],
+          "nearest_gnd_via_xy": [
+            144.2,
+            111.8
+          ],
+          "dist_mm": 0.8485,
+          "pass": true
+        }
+      ],
+      "open_endpoints": []
+    },
+    {
+      "net": "Net-(U10-T_JCLK{slash}T_SWCLK)",
+      "status": "connected",
+      "length_mm": {
+        "F.Cu": 12.4945,
+        "B.Cu": 7.3068,
+        "In2.Cu": 0.0
+      },
+      "total_length_mm": 19.8013,
+      "via_count": 2,
+      "new_signal_vias_gnd_stitch": [],
+      "open_endpoints": []
+    },
+    {
+      "net": "/NRST",
+      "status": "ratsnest",
+      "length_mm": {
+        "F.Cu": 26.8181,
+        "B.Cu": 30.2809,
+        "In2.Cu": 24.7095
+      },
+      "total_length_mm": 81.8085,
+      "via_count": 2,
+      "new_signal_vias_gnd_stitch": [
+        {
+          "via_xy": [
+            156.2,
+            109.0
+          ],
+          "nearest_gnd_via_xy": [
+            156.3,
+            111.2
+          ],
+          "dist_mm": 2.2023,
+          "pass": false
+        }
+      ],
+      "open_endpoints": [
+        [
+          {
+            "desc": "Track [/NRST] on B.Cu, length 0.0048 mm",
+            "pos": {
+              "x": 143.575,
+              "y": 102.9625
+            }
+          },
+          {
+            "desc": "Track [/NRST] on B.Cu, length 2.6197 mm",
+            "pos": {
+              "x": 148.58,
+              "y": 106.0859
+            }
+          }
+        ]
+      ]
+    }
+  ]
+}
