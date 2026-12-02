@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · cha `fc03c48562951b18ae4a9bb0de67e0d2bb1b2dce` (A18) · checkpoint hiện tại **A19 – kiểm tra tổng hợp, Gerber/drill và bàn giao review**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `fc03c48562951b18ae4a9bb0de67e0d2bb1b2dce`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0382c0`. Checkpoint hiện tại **A20 – U1.11**. Xác minh SHA của checkpoint bằng `git log -1 --format=%H -- Review/A20_drc_all.json`. Mở [project A20](Crystal_Review/STM32F407_A20_review.zip).
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -23,6 +23,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A20** còn /PI_3V3 U11.18 (142,050 / 81,520 mm, B.Cu) và 24 mục hở tín hiệu. Bản ở thư mục gốc của commit A19 có 39 cảnh báo và 4 sai khác parity ở Y1/Y2. Project trong ZIP A19 có thư viện ECX53 và parity 0. A20 tiếp nối ZIP.
 
 **Fact — kiểm tra lại trên PCB gốc của nhánh review ngày 30/11/2026.** KiCad 10.0.8, refill và schematic parity: 4 lỗi thermal, 107 warnings, 117 unconnected, 0 parity. RefDes từ schematic BOM và sheet JLCPCB_BOM_Full trùng đủ 113/113. Y1 và Y2 đều là crystal 8 MHz, footprint Crystal_SMD_HC49-SD. Bố trí hiện tại có cự ly tâm pad 1/2 tới oscillator tương ứng 6,82/8,17 mm cho Y1 và 11,85/13,28 mm cho Y2.
 
@@ -121,6 +123,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**Sau A20** kiểm tra neck tại toe U1.11 khi duyệt Gerber. Rà từng endpoint trong A20_drc_all.json, ưu tiên nguồn U11.18 và /OSC2. Các ngoại lệ tụ/ground stitching cùng thử nghiệm oscillator trong ghi chú A19 vẫn còn.
+
 1. Xử lý từng pad GND thiếu nan thermal theo DRC; giữ gap 0,30 và spoke 0,45 mm.
 2. Khôi phục từng rail nguồn theo danh sách pad và ratsnest, ưu tiên +3.3V, /+5VP và VCAP.
 3. Route lại chân TMP102 U3 và các đoạn sát mép đã gỡ; giữ copper–edge ≥ 0,50 mm.
@@ -130,6 +134,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**Sau A20** mở ZIP A20, đo hành lang B.Cu quanh /PI_3V3 U11.18 và /SPI1_MOSI. Chỉ chấp nhận ứng viên rộng ≥ 0,40 mm có DRC/parity sạch lỗi và kết nối hở giảm sau refill. Giữ hai miền 3V3 riêng. Các ghi chú dưới đây là lịch sử.
 
 **A5 thermal [DONE].** Bản tiếp nối A4b. Trước/sau KiCad 10.0.8 refill + DRC: 4/113/121, parity 4 → 0/113/121, parity 4. Hướng nan U1.74, U5.2, R1.2 = 45°, U2.5 = 75°. Gap 0,30 và spoke 0,45 mm của zone giữ nguyên. Tập đầy đủ project và DRC ở Review/Crystal_Review/STM32F407_A5_review.zip. Đây là bản review. Commit cha decee11.
 
@@ -224,3 +230,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
   2. `[Cần review]` `24` đầu hở tín hiệu (ratsnest sạch do hành lang dày không dời linh kiện/sửa rule): `6` net nhóm A17 (`/CAN1_RX`, `/CAN1_TX`, `/NRST` nhánh `U9.9`, `/OSC2` nhánh `U11.7↔C39.1`, `/SWDIO`, `Net-(U10-T_JCLK/T_SWCLK)`) và `18` net nhóm A18 (`/Base`, `/DC_O`, `/I2C1_SCL`×2, `/I2C1_SDA`×2, `/IAT_ADC`, `/MODE_BUTTON`, `/MOSI_O`, `/OLED_CS`, `/OLED_DC`, `/OLED_RST`, `/PI_MOSI`, `/RST_O`, `/SPI1_MOSI`, `/SPI1_SCK`, `/TEMP_ALERT`×2).
   3. `[Cần review]` `4` tụ decoupling ngoại lệ (`C5.2`, `C16.2`, `C28.2`, `C40.1`) vượt ngưỡng `edge ≤ 1,0 mm` / `return < 2,0 mm` và `3` via chuyển lớp A17 (`Net-(U11-TXCAN) (147,4;99,4)`, `/NRST (156,2;109,0)`) không đủ khe `1,0 mm` đặt via GND stitching; cùng `37` cảnh báo `track_dangling`/`via_dangling` còn lại gắn với các nhánh đang chờ hoàn thiện thủ công trên KiCad GUI.
 - **Hồ sơ bàn giao đầy đủ:** [STM32F407_A19_handover_review.zip](Crystal_Review/STM32F407_A19_handover_review.zip).
+
+**A20 [DONE] Nối U1.11 tới plane +3.3V.** KiCad CLI 10.0.8. ZIP A19 → A20, Errors / Warnings / Unconnected / Parity = 0/37/26/0 → 0/37/25/0 (default và severity-all trên A20, ERC 0/0). 21 via_dangling và 16 track_dangling. BOM lắp ráp XLSX có đủ 113 RefDes, schematic có thêm 4 mounting holes H1–H4. CSV mua lắp chọn lọc có 101 RefDes.
+- F.Cu thêm 3 đoạn nguồn 0,40 mm từ (149,317 / 90,200) qua (149,250 / 90,200), (148,950 / 90,500) tới (148,950 / 92,700). Không thêm via. Vị trí bắt đầu ở toe pad nhằm giữ clearance hai chân lân cận. Connectivity KiCad sau refill xác nhận U1.11, U1.6 và zone In2.Cu cùng miền.
+- Chỉnh bend trên 3 đoạn /HSE_IN (f1f72030, a96376bc, 8bf83d68). Đi qua (149,000 / 89,700), (148,2358 / 90,4642). U1.12, Y1.1, C19.1 vẫn thông. Không đổi footprint, schematic, BOM, rule, track CAN. In1.Cu vẫn 0 track.
+- Nội dung PCB trong ZIP này là bản review đang đi dây. Gerber, drill, render của A19 không dùng làm đầu ra sản xuất A20. Kết quả EMI và oscillator cần phép đo trên mẫu.
