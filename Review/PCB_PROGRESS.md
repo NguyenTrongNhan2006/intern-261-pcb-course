@@ -2,7 +2,7 @@
 
 ## 1. Git Anchor
 
-Nhánh **review** · gốc `85c7182` · cha `bb2f58eb2381da4c213692db1184ed207e5fd95e` (A17) · checkpoint hiện tại **A18 – khôi phục ngoại vi còn lại và kiểm toán dangling**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `bb2f58eb2381da4c213692db1184ed207e5fd95e`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
+Nhánh **review** · gốc `85c7182` · cha `fc03c48562951b18ae4a9bb0de67e0d2bb1b2dce` (A18) · checkpoint hiện tại **A19 – kiểm tra tổng hợp, Gerber/drill và bàn giao review**. SHA chính xác của bản mới nhất: [origin/review](https://github.com/NguyenTrongNhan2006/intern-261-pcb-course/commit/review), lệnh `git fetch origin review && git rev-parse FETCH_HEAD`. Commit cha: `fc03c48562951b18ae4a9bb0de67e0d2bb1b2dce`. Git tính SHA sau khi ghi nội dung; `HEAD` trong hàng hiện tại là commit chứa nhật ký này.
 
 **Vòng tiếp tục từ b48be31 · Bước 0 [DONE].** DRC đo lại 4 lỗi thermal / 107 cảnh báo / 117 hở, parity 0. BOM 113/113; CSV PCBA 101/101 sau khi tách 12 RefDes hàn tay. H1–H4 có exclude_from_bom.
 
@@ -194,4 +194,33 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
   - Nhóm A17 (`6` mục): `/CAN1_RX` (1), `/CAN1_TX` (1), `/NRST` (`U9.9`, 1), `/OSC2` (`U11.7↔C39.1`, 1), `/SWDIO` (1), `Net-(U10-T_JCLK/T_SWCLK)` (1).
   - Ngoại vi A18 (`18` mục): `/Base` (1), `/DC_O` (1), `/I2C1_SCL` (2), `/I2C1_SDA` (2), `/IAT_ADC` (1), `/MODE_BUTTON` (1), `/MOSI_O` (1), `/OLED_CS` (1), `/OLED_DC` (1), `/OLED_RST` (1), `/PI_MOSI` (1), `/RST_O` (1), `/SPI1_MOSI` (1), `/SPI1_SCK` (1), `/TEMP_ALERT` (2).
 - **Kết quả DRC/Parity KiCad 10.0.5 sau refill (cả mặc định lẫn `--severity-all`):** `0 / 68 / 40 / 0 → 0 / 37 / 26 / 0` (`0 Errors`, `37 Warnings`, `26 Unconnected`, `0 Parity`).
-- **Công việc còn dở & Exact Next Step (Nhóm 5 – A19 bàn giao cuối):** Chạy ERC (`--severity-all`), DRC mặc định và `--severity-all` có parity, đối chiếu SHA-256 schematic/rule/BOM/thư viện với `backup_A14`, xuất và kiểm tra Gerber + Excellon drill (`50 × 50 mm`, 4 lỗ góc, `copper-edge`, đầu nối/OLED/RTC/LED/logo `ML IoT`/`Nguyễn Trọng Nhân`), xuất ảnh render top/bottom + crop CAN, đóng gói `STM32F407_A19_handover_review.zip` và push lên `origin/review`.
+- **Công việc còn dở & Exact Next Step (Nhóm 5 – A19 bàn giao cuối):** Đã hoàn tất ở mốc A19 bên dưới.
+
+**A19 [DONE · PARTIAL CLOSURE — CHƯA SẴN SÀNG SẢN XUẤT] Bàn giao kiểm chứng tổng hợp, Gerber/drill và ảnh review (KiCad 10.0.5).** Bắt đầu từ bản `fc03c48` (A18 `0/37/26/0`).
+- **Tổng hợp tiến trình A14 → A19 (DRC KiCad 10.0.5 sau refill, cả mặc định lẫn `--severity-all`):**
+
+| Mốc | Commit | Errors | Warnings | Unconnected | Parity | Ghi chú |
+|---|---|---:|---:|---:|---:|---|
+| A14 (Baseline) | `7a9dffe` | 0 | 110 | 111 | 0 | Mốc gốc từ `STM32F407_A14_review.zip` (`0/110/111/0`). |
+| A15 (CAN) | `c4d9fff` | 0 | 107 | 107 | 0 | Hoàn tất `J3–R22/JP2`; 0 hở CAN; cả 4 tuyến skew `≤ 0,8982 mm`. |
+| A16 (Nguồn & GND) | `6e68535` | 0 | 76 | 54 | 0 | Đóng 12/14 rail; `31/35` tụ decoupling đạt `< 2,0 mm` & `≤ 1,0 mm`. |
+| A17 (Clock/SWD/CAN-dig) | `bb2f58e` | 0 | 68 | 40 | 0 | Đóng `/HSE_IN` (pad), `/HSE_OUT`, `/OSC1` (pad), `/BOOT0`, `/SWCLK`, `TXCAN`, nhánh chính `/NRST`; `+8` via stitching. |
+| A18 (Ngoại vi & Audit) | `fc03c48` | 0 | 37 | 26 | 0 | Đóng `/MAP_ADC`, `/C1P/C1N`, `/CS_O`, `/PI_MISO`, `/USER_BUTTON`; xóa `62` mục dangling; đóng sạch mảnh treo `/HSE_IN`, `/OSC1`. |
+| A19 (Bàn giao cuối) | Xem Git Anchor | 0 | 37 | 26 | 0 | ERC `0 Errors / 0 Warnings`; DRC mặc định & `--severity-all` khớp `0/37/26/0`; Gerber/drill & render đầy đủ. |
+
+- **Kiểm tra đối chiếu baseline (`Review/A19_parity_audit.json`):**
+  - ERC KiCad 10.0.5 (`--severity-all`): `0 Errors / 0 Warnings` (khớp `backup_A14`).
+  - SHA-256 trên `181` file phi-PCB (`.kicad_sch`, `.kicad_dru`, BOM/CSV/XLSX, thư viện riêng `*.kicad_sym`, `*.pretty/*`, `fp-lib-table`, `sym-lib-table`): `180/181` file trùng khớp 100%; duy nhất `STM32F407_DEVKIT.kicad_pro` khác 3 trường siêu dữ liệu/serialize (`net_colors`, `netclass_assignments` `{}` vs `null`, `teardrop_parameters`), toàn bộ design rules, DRC exclusions và severities giữ nguyên hoàn toàn so với `backup_A14`.
+- **Kiểm tra chế tạo Gerber & Excellon Drill (`Review/A19_fab_check.json`, `Fabrication/`):**
+  - Bbox `Edge.Cuts`: `50,05 × 50,05 mm` (lồng nét vẽ `0,05 mm` quanh board `50 × 50 mm`).
+  - `4` lỗ góc M2 (`H1–H4`, `2,20 mm`) tại `(126,1; 82,6)`, `(170,9; 82,6)`, `(126,1; 127,4)`, `(170,9; 127,4)` xác nhận khớp cả PCB lẫn `STM32F407_DEVKIT.drl` (`288` lỗ khoan tổng cộng).
+  - `0` vi phạm `copper_edge_clearance`; `In1.Cu = 0 track`; `/PI_3V3` tách biệt khỏi `+3.3V`.
+  - Xác nhận hiện diện đủ đầu nối (`J2, J3, J4, J5, JP1, JP2`), OLED (`DS1`), RTC/pin (`BT1, Y1, Y2`), `7` LED (`D1–D7`), logo `ML IoT` (`HCMUT EE MACHINE LEARNING & IOT LAB`) và chữ `Nguyễn Trọng Nhân` trên `B.Silkscreen` (đối chiếu trực quan qua `A19_render_top.png`, `A19_render_bottom.png`, `A19_CAN_zoom_F.png`, `A19_CAN_zoom_B.png`).
+- **Tách biệt xác minh KiCad vs phụ thuộc stackup/prototype:**
+  - *Đã xác minh từ KiCad:* hình học tuyến đồng, skew XY/3D bus CAN (`≤ 0,8982 mm`), connectivity tất cả rail đã nối và plane `In2.Cu`, khoảng cách đường hồi decoupling và stitching via, ERC/DRC/Parity và Gerber/Excellon drill.
+  - *Chưa thể kết luận chỉ từ KiCad (cần stackup nhà sản xuất & đo prototype thực tế):* trở kháng vi sai `120 Ω` thực tế của cặp CAN (kích thước `0,20/0,25 mm` là thông số routing tạm theo netclass), khả năng startup/drive và sai số tần số của `Y1/Y2` với tụ tải `C19/C20` & `C38/C39`, và chất lượng EMI/SI vùng chuyển lớp trên `In2.Cu`.
+- **Trạng thái sản xuất & các mục gắn nhãn `[Cần review / duyệt]`:** Bản PCB hiện tại **chưa sẵn sàng sản xuất** (còn `37 Warnings`, `26 Unconnected`, chưa chốt stackup nhà sản xuất):
+  1. `[Cần review]` `2` đầu nguồn ngoại lệ: `+3.3V U1.11` (`150,275; 90,200`) và `/PI_3V3 U11.18` (`142,050; 81,520`).
+  2. `[Cần review]` `24` đầu hở tín hiệu (ratsnest sạch do hành lang dày không dời linh kiện/sửa rule): `6` net nhóm A17 (`/CAN1_RX`, `/CAN1_TX`, `/NRST` nhánh `U9.9`, `/OSC2` nhánh `U11.7↔C39.1`, `/SWDIO`, `Net-(U10-T_JCLK/T_SWCLK)`) và `18` net nhóm A18 (`/Base`, `/DC_O`, `/I2C1_SCL`×2, `/I2C1_SDA`×2, `/IAT_ADC`, `/MODE_BUTTON`, `/MOSI_O`, `/OLED_CS`, `/OLED_DC`, `/OLED_RST`, `/PI_MOSI`, `/RST_O`, `/SPI1_MOSI`, `/SPI1_SCK`, `/TEMP_ALERT`×2).
+  3. `[Cần review]` `4` tụ decoupling ngoại lệ (`C5.2`, `C16.2`, `C28.2`, `C40.1`) vượt ngưỡng `edge ≤ 1,0 mm` / `return < 2,0 mm` và `3` via chuyển lớp A17 (`Net-(U11-TXCAN) (147,4;99,4)`, `/NRST (156,2;109,0)`) không đủ khe `1,0 mm` đặt via GND stitching; cùng `37` cảnh báo `track_dangling`/`via_dangling` còn lại gắn với các nhánh đang chờ hoàn thiện thủ công trên KiCad GUI.
+- **Hồ sơ bàn giao đầy đủ:** [STM32F407_A19_handover_review.zip](Crystal_Review/STM32F407_A19_handover_review.zip).

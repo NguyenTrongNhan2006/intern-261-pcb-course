@@ -1,0 +1,252 @@
+{
+  "board_outline_mm": {
+    "x0": 123.475,
+    "y0": 79.975,
+    "x1": 173.525,
+    "y1": 130.025,
+    "width": 50.05,
+    "height": 50.05
+  },
+  "corner_holes_pcb": [
+    {
+      "ref": "H1",
+      "x_mm": 126.1,
+      "y_mm": 82.6,
+      "drill_mm": 2.2
+    },
+    {
+      "ref": "H2",
+      "x_mm": 170.9,
+      "y_mm": 82.6,
+      "drill_mm": 2.2
+    },
+    {
+      "ref": "H3",
+      "x_mm": 126.1,
+      "y_mm": 127.4,
+      "drill_mm": 2.2
+    },
+    {
+      "ref": "H4",
+      "x_mm": 170.9,
+      "y_mm": 127.4,
+      "drill_mm": 2.2
+    }
+  ],
+  "large_holes_excellon_drl": [
+    {
+      "file": "STM32F407_DEVKIT.drl",
+      "tool": "T6",
+      "diam_mm": 2.2,
+      "x": 126.1,
+      "y": -82.6
+    },
+    {
+      "file": "STM32F407_DEVKIT.drl",
+      "tool": "T6",
+      "diam_mm": 2.2,
+      "x": 126.1,
+      "y": -127.4
+    },
+    {
+      "file": "STM32F407_DEVKIT.drl",
+      "tool": "T6",
+      "diam_mm": 2.2,
+      "x": 170.9,
+      "y": -82.6
+    },
+    {
+      "file": "STM32F407_DEVKIT.drl",
+      "tool": "T6",
+      "diam_mm": 2.2,
+      "x": 170.9,
+      "y": -127.4
+    }
+  ],
+  "total_excellon_holes": 288,
+  "copper_edge_violations": 0,
+  "connectors": [
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "JP1",
+    "JP2"
+  ],
+  "oled": [
+    "DS1"
+  ],
+  "rtc_battery_crystals": [
+    "BT1",
+    "Y1",
+    "Y2"
+  ],
+  "leds": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "silk_texts": [
+    [
+      "F.Silkscreen",
+      "PWR"
+    ],
+    [
+      "F.Silkscreen",
+      "RUN"
+    ],
+    [
+      "F.Silkscreen",
+      "RTC"
+    ],
+    [
+      "F.Silkscreen",
+      "CAN"
+    ],
+    [
+      "F.Silkscreen",
+      "LOG"
+    ],
+    [
+      "F.Silkscreen",
+      "SENS"
+    ],
+    [
+      "F.Silkscreen",
+      "DBG"
+    ],
+    [
+      "F.Silkscreen",
+      "RST"
+    ],
+    [
+      "F.Silkscreen",
+      "OLED"
+    ],
+    [
+      "F.Silkscreen",
+      "T2"
+    ],
+    [
+      "F.Silkscreen",
+      "MODE"
+    ],
+    [
+      "F.Silkscreen",
+      "USER"
+    ],
+    [
+      "F.Silkscreen",
+      "PI SPI"
+    ],
+    [
+      "F.Silkscreen",
+      "CAN BUS"
+    ],
+    [
+      "F.Silkscreen",
+      "USB 5V"
+    ],
+    [
+      "F.Silkscreen",
+      "T1"
+    ],
+    [
+      "F.Silkscreen",
+      "J5"
+    ],
+    [
+      "F.Silkscreen",
+      "U5"
+    ],
+    [
+      "F.Silkscreen",
+      "H4"
+    ],
+    [
+      "B.Silkscreen",
+      "HCMUT EE MACHINE"
+    ],
+    [
+      "B.Silkscreen",
+      "LEARNING & IOT LAB"
+    ],
+    [
+      "B.Silkscreen",
+      "BMP280"
+    ],
+    [
+      "B.Silkscreen",
+      "MCP2515"
+    ],
+    [
+      "B.Silkscreen",
+      "Nguy\u1ec5n Tr\u1ecdng Nh\u00e2n"
+    ],
+    [
+      "B.Silkscreen",
+      "CR2032"
+    ],
+    [
+      "B.Silkscreen",
+      "IAT"
+    ],
+    [
+      "B.Silkscreen",
+      "SWD"
+    ],
+    [
+      "B.Silkscreen",
+      "DS3231"
+    ],
+    [
+      "B.Silkscreen",
+      "MAP"
+    ],
+    [
+      "B.Silkscreen",
+      "R24"
+    ],
+    [
+      "B.Silkscreen",
+      "J2"
+    ],
+    [
+      "B.Silkscreen",
+      "R25"
+    ],
+    [
+      "B.Silkscreen",
+      "F1"
+    ],
+    [
+      "B.Silkscreen",
+      "R6"
+    ],
+    [
+      "F.Silkscreen",
+      "STLINK-V3MODS"
+    ]
+  ],
+  "silk_logo_candidates": {},
+  "board_silk_graphic_shapes": 976,
+  "gerber_and_drill_files": [
+    "STM32F407_DEVKIT-B_Cu.gbr",
+    "STM32F407_DEVKIT-B_Mask.gbr",
+    "STM32F407_DEVKIT-B_Paste.gbr",
+    "STM32F407_DEVKIT-B_Silkscreen.gbr",
+    "STM32F407_DEVKIT-Edge_Cuts.gbr",
+    "STM32F407_DEVKIT-F_Cu.gbr",
+    "STM32F407_DEVKIT-F_Mask.gbr",
+    "STM32F407_DEVKIT-F_Paste.gbr",
+    "STM32F407_DEVKIT-F_Silkscreen.gbr",
+    "STM32F407_DEVKIT-In1_Cu.gbr",
+    "STM32F407_DEVKIT-In2_Cu.gbr",
+    "STM32F407_DEVKIT-job.gbrjob",
+    "STM32F407_DEVKIT.drl"
+  ]
+}
