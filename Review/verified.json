@@ -1,50 +1,521 @@
 {
-  "checkpoint": "A17",
+  "checkpoint": "A18",
   "kicad_version": "10.0.5",
-  "parent_git_sha": "6e685357bbd0abac4970e93c3745cbfd98774df8",
-  "pcb_sha256": "429308c303b5ba4176739030eb960570fc5c9aaffbed612d59c84ca09320517f",
+  "parent_git_sha": "bb2f58eb2381da4c213692db1184ed207e5fd95e",
+  "pcb_sha256": "b5ed9d885d26e9bec432f46752c9598a9d9c22029f7c01f954ccc87bedccd0b2",
   "drc_default": {
     "errors": 0,
-    "warnings": 70,
-    "unconnected": 40,
+    "warnings": 37,
+    "unconnected": 26,
     "parity": 0
   },
   "in1_cu_tracks": 0,
-  "tracks_a16": 1857,
-  "vias_a16": 208,
+  "in2_zone_hits": {
+    "/+5VP": [
+      7
+    ],
+    "+3.3V": [
+      53,
+      8,
+      2,
+      1,
+      9,
+      1,
+      2
+    ]
+  },
   "tracks_a17": 2070,
   "vias_a17": 227,
+  "tracks_a18": 2153,
+  "vias_a18": 243,
+  "dangling_deleted": 62,
   "unconnected_by_net": {
     "+3.3V": 1,
-    "/CAN1_TX": 1,
-    "/CAN1_RX": 1,
-    "/I2C1_SDA": 3,
-    "/MODE_BUTTON": 2,
-    "Net-(U10-T_JCLK/T_SWCLK)": 1,
-    "/SPI1_MOSI": 1,
-    "/SPI1_SCK": 1,
-    "/NRST": 1,
-    "/HSE_IN": 1,
-    "/IAT_ADC": 1,
-    "/MAP_ADC": 1,
-    "/TEMP_ALERT": 3,
-    "/USER_BUTTON": 1,
-    "/OLED_DC": 2,
-    "/OLED_RST": 1,
-    "/OLED_CS": 2,
-    "/SWDIO": 1,
-    "/I2C1_SCL": 2,
     "/Base": 1,
-    "/C1P": 1,
-    "/C1N": 1,
-    "/CS_O": 1,
-    "/RST_O": 1,
+    "/CAN1_RX": 1,
+    "/CAN1_TX": 1,
     "/DC_O": 1,
+    "/I2C1_SCL": 2,
+    "/I2C1_SDA": 2,
+    "/IAT_ADC": 1,
+    "/MODE_BUTTON": 1,
     "/MOSI_O": 1,
+    "/NRST": 1,
+    "/OLED_CS": 1,
+    "/OLED_DC": 1,
+    "/OLED_RST": 1,
+    "/OSC2": 1,
     "/PI_3V3": 1,
     "/PI_MOSI": 1,
-    "/PI_MISO": 1,
-    "/OSC2": 2,
-    "/OSC1": 1
+    "/RST_O": 1,
+    "/SPI1_MOSI": 1,
+    "/SPI1_SCK": 1,
+    "/SWDIO": 1,
+    "/TEMP_ALERT": 2,
+    "Net-(U10-T_JCLK/T_SWCLK)": 1
+  },
+  "open_endpoints": {
+    "+3.3V": [
+      [
+        {
+          "desc": "Pad 11 [+3.3V] of U1 on F.Cu",
+          "pos": {
+            "x": 150.275,
+            "y": 90.2
+          }
+        },
+        {
+          "desc": "Pad 6 [+3.3V] of U1 on F.Cu",
+          "pos": {
+            "x": 150.275,
+            "y": 92.7
+          }
+        }
+      ]
+    ],
+    "/CAN1_TX": [
+      [
+        {
+          "desc": "Via [/CAN1_TX] on F.Cu - B.Cu",
+          "pos": {
+            "x": 139.8436,
+            "y": 98.5944
+          }
+        },
+        {
+          "desc": "Pad 1 [/CAN1_TX] of U4 on F.Cu",
+          "pos": {
+            "x": 148.695,
+            "y": 105.075
+          }
+        }
+      ]
+    ],
+    "/CAN1_RX": [
+      [
+        {
+          "desc": "Track [/CAN1_RX] on F.Cu, length 0.1663 mm",
+          "pos": {
+            "x": 152.505,
+            "y": 105.075
+          }
+        },
+        {
+          "desc": "Track [/CAN1_RX] on F.Cu, length 0.5346 mm",
+          "pos": {
+            "x": 138.722,
+            "y": 98.0846
+          }
+        }
+      ]
+    ],
+    "/I2C1_SDA": [
+      [
+        {
+          "desc": "Pad 6 [/I2C1_SDA] of U3 on B.Cu",
+          "pos": {
+            "x": 124.705,
+            "y": 112.39
+          }
+        },
+        {
+          "desc": "Track [/I2C1_SDA] on F.Cu, length 1.4375 mm",
+          "pos": {
+            "x": 128.1485,
+            "y": 111.5856
+          }
+        }
+      ],
+      [
+        {
+          "desc": "Pad 96 [/I2C1_SDA] of U1 on F.Cu",
+          "pos": {
+            "x": 146.6,
+            "y": 96.875
+          }
+        },
+        {
+          "desc": "Track [/I2C1_SDA] on In2.Cu, length 0.1679 mm",
+          "pos": {
+            "x": 129.3048,
+            "y": 93.4195
+          }
+        }
+      ]
+    ],
+    "/MODE_BUTTON": [
+      [
+        {
+          "desc": "Pad 17 [/MODE_BUTTON] of U1 on F.Cu",
+          "pos": {
+            "x": 150.275,
+            "y": 87.2
+          }
+        },
+        {
+          "desc": "PTH pad 1 [/MODE_BUTTON] of SW3",
+          "pos": {
+            "x": 164.5,
+            "y": 109.0
+          }
+        }
+      ]
+    ],
+    "Net-(U10-T_JCLK/T_SWCLK)": [
+      [
+        {
+          "desc": "Track [Net-(U10-T_JCLK/T_SWCLK)] on B.Cu, length 3.1743 mm",
+          "pos": {
+            "x": 139.3804,
+            "y": 100.449
+          }
+        },
+        {
+          "desc": "Track [Net-(U10-T_JCLK/T_SWCLK)] on F.Cu, length 0.7517 mm",
+          "pos": {
+            "x": 149.1775,
+            "y": 110.3457
+          }
+        }
+      ]
+    ],
+    "/SPI1_MOSI": [
+      [
+        {
+          "desc": "Track [/SPI1_MOSI] on B.Cu, length 1.8757 mm",
+          "pos": {
+            "x": 168.16,
+            "y": 97.985
+          }
+        },
+        {
+          "desc": "Track [/SPI1_MOSI] on B.Cu, length 1.0321 mm",
+          "pos": {
+            "x": 155.675,
+            "y": 86.5021
+          }
+        }
+      ]
+    ],
+    "/SPI1_SCK": [
+      [
+        {
+          "desc": "Track [/SPI1_SCK] on B.Cu, length 0.5905 mm",
+          "pos": {
+            "x": 154.6347,
+            "y": 86.8606
+          }
+        },
+        {
+          "desc": "Track [/SPI1_SCK] on B.Cu, length 0.0535 mm",
+          "pos": {
+            "x": 163.155,
+            "y": 100.2935
+          }
+        }
+      ]
+    ],
+    "/NRST": [
+      [
+        {
+          "desc": "Track [/NRST] on B.Cu, length 0.0048 mm",
+          "pos": {
+            "x": 143.575,
+            "y": 102.9625
+          }
+        },
+        {
+          "desc": "Track [/NRST] on In2.Cu, length 3.6770 mm",
+          "pos": {
+            "x": 152.8,
+            "y": 101.6
+          }
+        }
+      ]
+    ],
+    "/IAT_ADC": [
+      [
+        {
+          "desc": "Track [/IAT_ADC] on B.Cu, length 0.3047 mm",
+          "pos": {
+            "x": 162.6728,
+            "y": 92.3125
+          }
+        },
+        {
+          "desc": "Track [/IAT_ADC] on F.Cu, length 2.8963 mm",
+          "pos": {
+            "x": 153.5523,
+            "y": 87.9645
+          }
+        }
+      ]
+    ],
+    "/TEMP_ALERT": [
+      [
+        {
+          "desc": "Pad 3 [/TEMP_ALERT] of U3 on B.Cu",
+          "pos": {
+            "x": 125.705,
+            "y": 110.91
+          }
+        },
+        {
+          "desc": "Via [/TEMP_ALERT] on F.Cu - B.Cu",
+          "pos": {
+            "x": 125.7144,
+            "y": 119.0031
+          }
+        }
+      ],
+      [
+        {
+          "desc": "Track [/TEMP_ALERT] on In2.Cu, length 7.3377 mm",
+          "pos": {
+            "x": 150.6872,
+            "y": 96.088
+          }
+        },
+        {
+          "desc": "Pad 3 [/TEMP_ALERT] of U3 on B.Cu",
+          "pos": {
+            "x": 125.705,
+            "y": 110.91
+          }
+        }
+      ]
+    ],
+    "/OLED_DC": [
+      [
+        {
+          "desc": "Pad 1 [/OLED_DC] of R15 on B.Cu",
+          "pos": {
+            "x": 172.12,
+            "y": 94.905
+          }
+        },
+        {
+          "desc": "Track [/OLED_DC] on B.Cu, length 0.6613 mm",
+          "pos": {
+            "x": 156.975,
+            "y": 85.1762
+          }
+        }
+      ]
+    ],
+    "/OLED_RST": [
+      [
+        {
+          "desc": "Track [/OLED_RST] on B.Cu, length 2.8670 mm",
+          "pos": {
+            "x": 155.5977,
+            "y": 88.505
+          }
+        },
+        {
+          "desc": "Track [/OLED_RST] on B.Cu, length 0.0830 mm",
+          "pos": {
+            "x": 171.845,
+            "y": 88.8
+          }
+        }
+      ]
+    ],
+    "/OLED_CS": [
+      [
+        {
+          "desc": "Pad 35 [/OLED_CS] of U1 on F.Cu",
+          "pos": {
+            "x": 144.1,
+            "y": 81.525
+          }
+        },
+        {
+          "desc": "Track [/OLED_CS] on B.Cu, length 0.4650 mm",
+          "pos": {
+            "x": 156.6538,
+            "y": 84.4651
+          }
+        }
+      ]
+    ],
+    "/SWDIO": [
+      [
+        {
+          "desc": "Track [/SWDIO] on B.Cu, length 1.5989 mm",
+          "pos": {
+            "x": 139.8444,
+            "y": 99.4517
+          }
+        },
+        {
+          "desc": "PTH pad 2 [/SWDIO] of J2",
+          "pos": {
+            "x": 163.885,
+            "y": 105.905
+          }
+        }
+      ]
+    ],
+    "/I2C1_SCL": [
+      [
+        {
+          "desc": "Pad 1 [/I2C1_SCL] of U3 on B.Cu",
+          "pos": {
+            "x": 124.705,
+            "y": 110.91
+          }
+        },
+        {
+          "desc": "Track [/I2C1_SCL] on In2.Cu, length 4.8764 mm",
+          "pos": {
+            "x": 124.9315,
+            "y": 104.1937
+          }
+        }
+      ],
+      [
+        {
+          "desc": "Track [/I2C1_SCL] on In2.Cu, length 5.4533 mm",
+          "pos": {
+            "x": 128.2924,
+            "y": 100.8328
+          }
+        },
+        {
+          "desc": "Pad 95 [/I2C1_SCL] of U1 on F.Cu",
+          "pos": {
+            "x": 146.1,
+            "y": 96.875
+          }
+        }
+      ]
+    ],
+    "/Base": [
+      [
+        {
+          "desc": "Track [/Base] on B.Cu, length 0.5340 mm",
+          "pos": {
+            "x": 142.2375,
+            "y": 94.3
+          }
+        },
+        {
+          "desc": "Track [/Base] on F.Cu, length 0.1611 mm",
+          "pos": {
+            "x": 130.6461,
+            "y": 95.2389
+          }
+        }
+      ]
+    ],
+    "/RST_O": [
+      [
+        {
+          "desc": "Pad 14 [/RST_O] of U7 on B.Cu",
+          "pos": {
+            "x": 158.275,
+            "y": 91.5625
+          }
+        },
+        {
+          "desc": "Pad 14 [/RST_O] of DS1 on F.Cu",
+          "pos": {
+            "x": 160.2,
+            "y": 94.65
+          }
+        }
+      ]
+    ],
+    "/DC_O": [
+      [
+        {
+          "desc": "Track [/DC_O] on F.Cu, length 0.0863 mm",
+          "pos": {
+            "x": 160.141,
+            "y": 93.887
+          }
+        },
+        {
+          "desc": "Track [/DC_O] on B.Cu, length 0.0839 mm",
+          "pos": {
+            "x": 157.625,
+            "y": 91.5625
+          }
+        }
+      ]
+    ],
+    "/MOSI_O": [
+      [
+        {
+          "desc": "Pad 17 [/MOSI_O] of U7 on B.Cu",
+          "pos": {
+            "x": 156.325,
+            "y": 91.5625
+          }
+        },
+        {
+          "desc": "Pad 19 [/MOSI_O] of DS1 on F.Cu",
+          "pos": {
+            "x": 160.2,
+            "y": 91.15
+          }
+        }
+      ]
+    ],
+    "/PI_3V3": [
+      [
+        {
+          "desc": "Track [/PI_3V3] on B.Cu, length 0.0447 mm",
+          "pos": {
+            "x": 142.01,
+            "y": 81.5
+          }
+        },
+        {
+          "desc": "Track [/PI_3V3] on B.Cu, length 0.2546 mm",
+          "pos": {
+            "x": 137.78,
+            "y": 83.39
+          }
+        }
+      ]
+    ],
+    "/PI_MOSI": [
+      [
+        {
+          "desc": "Track [/PI_MOSI] on In2.Cu, length 1.8229 mm",
+          "pos": {
+            "x": 140.6942,
+            "y": 91.4223
+          }
+        },
+        {
+          "desc": "Via [/PI_MOSI] on F.Cu - B.Cu",
+          "pos": {
+            "x": 144.26,
+            "y": 90.5
+          }
+        }
+      ]
+    ],
+    "/OSC2": [
+      [
+        {
+          "desc": "Track [/OSC2] on B.Cu, length 0.3767 mm",
+          "pos": {
+            "x": 151.35,
+            "y": 89.14
+          }
+        },
+        {
+          "desc": "Track [/OSC2] on B.Cu, length 2.7250 mm",
+          "pos": {
+            "x": 152.775,
+            "y": 99.45
+          }
+        }
+      ]
+    ]
   }
 }

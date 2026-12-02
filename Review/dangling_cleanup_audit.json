@@ -1,0 +1,1323 @@
+{
+  "checkpoint": "A18",
+  "policy": "GND, stitching vias, and closed A16 power nets preserved; removed only KiCad DRC-flagged 0-pad 0-zone clusters/vias and free-end leaf stubs with KiCad GetUnconnectedCount <= prev verification",
+  "deleted_count": 62,
+  "items": [
+    {
+      "uuid": "2beaa3e3-393e-4b6f-919f-8dfc897b8ca2",
+      "kind": "via",
+      "net": "/HSE_IN",
+      "layer": "F.Cu-B.Cu",
+      "coords": [
+        138.8336,
+        92.2058
+      ],
+      "kicad_drc_flag": "via_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 31->30"
+    },
+    {
+      "uuid": "79443bb1-002f-4904-a3e2-eef2f12e5a6d",
+      "kind": "track",
+      "net": "/HSE_IN",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          139.12,
+          93.525
+        ],
+        [
+          138.8336,
+          93.2386
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 31->30"
+    },
+    {
+      "uuid": "863641b0-4fb6-490c-ae9e-3029c74de6fe",
+      "kind": "track",
+      "net": "/HSE_IN",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          138.8336,
+          93.2386
+        ],
+        [
+          138.8336,
+          92.2058
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 31->30"
+    },
+    {
+      "uuid": "a5bf9399-8429-4dfa-8cdc-9eb6c15725b3",
+      "kind": "track",
+      "net": "/HSE_OUT",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          155.35,
+          95.6
+        ],
+        [
+          156.47,
+          96.72
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 30->30"
+    },
+    {
+      "uuid": "9656b82c-b770-4fa1-a783-952e46492ecd",
+      "kind": "via",
+      "net": "/OLED_DC",
+      "layer": "F.Cu-B.Cu",
+      "coords": [
+        171.4424,
+        84.8168
+      ],
+      "kicad_drc_flag": "via_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 30->29"
+    },
+    {
+      "uuid": "52689281-9cbb-40e5-b65d-b317835c2234",
+      "kind": "track",
+      "net": "/OLED_DC",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          172.9165,
+          86.3052
+        ],
+        [
+          171.4424,
+          84.8168
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 30->29"
+    },
+    {
+      "uuid": "716817b0-d08f-49a6-ab9c-38b11b736186",
+      "kind": "track",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          149.6618,
+          102.6762
+        ],
+        [
+          149.6618,
+          103.8118
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 29->28"
+    },
+    {
+      "uuid": "7b19aabd-39bc-477e-8b42-84afb0a4311e",
+      "kind": "track",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          149.6618,
+          103.8118
+        ],
+        [
+          151.105,
+          105.255
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 29->28"
+    },
+    {
+      "uuid": "7f9de0f3-897f-4f93-8daa-75a1b290a7dd",
+      "kind": "track",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          149.9866,
+          102.3514
+        ],
+        [
+          149.6618,
+          102.6762
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 29->28"
+    },
+    {
+      "uuid": "8915c108-b6df-47ac-be08-51aebe8c97d0",
+      "kind": "track",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          147.45,
+          101.6
+        ],
+        [
+          149.6618,
+          103.8118
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 29->28"
+    },
+    {
+      "uuid": "a717e519-6897-4abe-a961-f5720d407588",
+      "kind": "track",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          151.105,
+          105.255
+        ],
+        [
+          151.105,
+          105.3
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 29->28"
+    },
+    {
+      "uuid": "9699ae6f-a61a-45f9-a1e5-127603ff4384",
+      "kind": "track",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          156.765,
+          100.785
+        ],
+        [
+          159.36,
+          100.785
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 28->27"
+    },
+    {
+      "uuid": "c205dce9-7fb6-4bb5-8082-b11bce4ad09c",
+      "kind": "track",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          155.95,
+          101.6
+        ],
+        [
+          156.765,
+          100.785
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 28->27"
+    },
+    {
+      "uuid": "ce1f0948-a0cd-441c-bdb4-7425564a3530",
+      "kind": "via",
+      "net": "/TEMP_ALERT",
+      "layer": "F.Cu-B.Cu",
+      "coords": [
+        128.7119,
+        91.7491
+      ],
+      "kicad_drc_flag": "via_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "37cdc031-dac0-4d97-87f8-7285f3451ef2",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.8223,
+          106.0669
+        ],
+        [
+          124.4498,
+          110.4394
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "682a4547-e18e-4a7e-8fa1-1252a16f6790",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          127.763,
+          92.9776
+        ],
+        [
+          127.763,
+          93.4622
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "6a55669a-7511-402c-802e-4c35b25a7a65",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.8223,
+          94.5215
+        ],
+        [
+          128.8223,
+          106.0669
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "8c3ec1d0-35be-4226-92aa-eb344441ca21",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.1059,
+          92.6347
+        ],
+        [
+          127.763,
+          92.9776
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "91be2ce6-5a0b-4121-afff-e0897b1a4ce6",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          124.4498,
+          110.4394
+        ],
+        [
+          124.305,
+          110.4394
+        ]
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "a5254855-07bf-4a2d-a6d7-7f5b52340791",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.7119,
+          91.7491
+        ],
+        [
+          128.7119,
+          92.0615
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "af617b69-9f79-4494-abb9-70d7e076d174",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          127.763,
+          93.4622
+        ],
+        [
+          128.8223,
+          94.5215
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "c722672d-3fd9-4e32-a0d0-3c27dbdc0079",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.7119,
+          92.0615
+        ],
+        [
+          128.1387,
+          92.6347
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "edc9ffd9-d8f0-41c8-a726-c87745e98696",
+      "kind": "track",
+      "net": "/TEMP_ALERT",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          128.1387,
+          92.6347
+        ],
+        [
+          128.1059,
+          92.6347
+        ]
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Isolated 0-pad (HitTest) 0-zone cluster",
+      "verification": "kicad_unconnected 27->26"
+    },
+    {
+      "uuid": "69d6c8a5-b7b6-47e9-9145-659f87ceed30",
+      "kind": "track_leaf",
+      "net": "/C1N",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          159.7494,
+          99.7519
+        ],
+        [
+          160.6075,
+          100.61
+        ]
+      ],
+      "free_end": [
+        159.7494,
+        99.7519
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "8c016382-4b16-4817-b1d7-a737ad1f92f5",
+      "kind": "track_leaf",
+      "net": "/C1N",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          160.6075,
+          100.61
+        ],
+        [
+          161.34,
+          100.61
+        ]
+      ],
+      "free_end": [
+        160.6075,
+        100.61
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "74b859d0-a741-40f6-9966-7c2487064f75",
+      "kind": "track_leaf",
+      "net": "/CAN1_TX",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          146.3006,
+          106.0868
+        ],
+        [
+          145.9564,
+          105.7426
+        ]
+      ],
+      "free_end": [
+        145.9564,
+        105.7426
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "75a5e64f-d452-4802-a861-c4bd1f01e148",
+      "kind": "track_leaf",
+      "net": "/CAN1_TX",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          147.6832,
+          106.0868
+        ],
+        [
+          146.3006,
+          106.0868
+        ]
+      ],
+      "free_end": [
+        146.3006,
+        106.0868
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "558a15fb-f3f8-468e-8ade-c54678887570",
+      "kind": "track_leaf",
+      "net": "/CAN1_TX",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          148.695,
+          105.075
+        ],
+        [
+          147.6832,
+          106.0868
+        ]
+      ],
+      "free_end": [
+        147.6832,
+        106.0868
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d04d2c55-e628-4d82-b3e2-c2595c7cd611",
+      "kind": "track_leaf",
+      "net": "/DC_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          158.994,
+          93.887
+        ],
+        [
+          160.141,
+          93.887
+        ]
+      ],
+      "free_end": [
+        158.994,
+        93.887
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d1bff183-d767-4641-a2fc-b44ecf1f73f5",
+      "kind": "track_leaf",
+      "net": "/HSE_IN",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          146.85,
+          95.6
+        ],
+        [
+          146.85,
+          93.8875
+        ]
+      ],
+      "free_end": [
+        146.85,
+        95.6
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "64d6cd41-9f98-4e0b-a036-42551691544e",
+      "kind": "track_leaf",
+      "net": "/HSE_IN",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          146.85,
+          93.8875
+        ],
+        [
+          148.2358,
+          92.5017
+        ]
+      ],
+      "free_end": [
+        146.85,
+        93.8875
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "24a07c6e-4a83-4695-9ddd-9bd3b7b572cd",
+      "kind": "track_leaf",
+      "net": "/I2C1_SCL",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          124.9315,
+          112.651
+        ],
+        [
+          125.3058,
+          113.0253
+        ]
+      ],
+      "free_end": [
+        125.3058,
+        113.0253
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d8c30630-ed39-4628-8681-16426404e382",
+      "kind": "track_leaf",
+      "net": "/I2C1_SCL",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          124.9315,
+          109.0701
+        ],
+        [
+          124.9315,
+          112.651
+        ]
+      ],
+      "free_end": [
+        124.9315,
+        112.651
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "474e8d43-7e4f-4630-bdbe-2278fdd96fc5",
+      "kind": "track_leaf",
+      "net": "/I2C1_SDA",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          128.1485,
+          111.5856
+        ],
+        [
+          127.6341,
+          112.1
+        ]
+      ],
+      "free_end": [
+        127.6341,
+        112.1
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "39043f37-7d86-497b-85be-b126e4d4c816",
+      "kind": "track_leaf",
+      "net": "/MODE_BUTTON",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          152.997,
+          86.872
+        ],
+        [
+          155.2248,
+          89.0998
+        ]
+      ],
+      "free_end": [
+        155.2248,
+        89.0998
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "c0c601f8-36d5-436c-98c4-89b807f3194f",
+      "kind": "track_leaf",
+      "net": "/MODE_BUTTON",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          151.7022,
+          86.872
+        ],
+        [
+          152.997,
+          86.872
+        ]
+      ],
+      "free_end": [
+        152.997,
+        86.872
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "ce42f57e-b8f7-488e-95ca-ccec9f5e8976",
+      "kind": "track_leaf",
+      "net": "/MODE_BUTTON",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          151.3742,
+          87.2
+        ],
+        [
+          151.7022,
+          86.872
+        ]
+      ],
+      "free_end": [
+        151.7022,
+        86.872
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "709034e0-2af6-463c-894a-5dfc51ada894",
+      "kind": "track_leaf",
+      "net": "/MODE_BUTTON",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          150.275,
+          87.2
+        ],
+        [
+          151.3742,
+          87.2
+        ]
+      ],
+      "free_end": [
+        151.3742,
+        87.2
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "9c1e9a28-2296-4075-a8a8-74d30992899d",
+      "kind": "track_leaf",
+      "net": "/MOSI_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          156.1819,
+          89.9846
+        ],
+        [
+          156.5714,
+          89.5951
+        ]
+      ],
+      "free_end": [
+        156.1819,
+        89.9846
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d9dc0ae6-2e6e-45c8-bc51-89aa3cf73a1b",
+      "kind": "track_leaf",
+      "net": "/MOSI_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          156.5714,
+          89.5951
+        ],
+        [
+          157.0017,
+          89.5951
+        ]
+      ],
+      "free_end": [
+        156.5714,
+        89.5951
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "7f21b366-0bd3-43d3-b7a9-1ab8d2ae7ec9",
+      "kind": "track_leaf",
+      "net": "/MOSI_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          157.0017,
+          89.5951
+        ],
+        [
+          158.5566,
+          91.15
+        ]
+      ],
+      "free_end": [
+        157.0017,
+        89.5951
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d2347633-d8c3-4ad3-8a34-52758fdb33b8",
+      "kind": "track_leaf",
+      "net": "/MOSI_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          158.5566,
+          91.15
+        ],
+        [
+          160.2,
+          91.15
+        ]
+      ],
+      "free_end": [
+        158.5566,
+        91.15
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "f65fff5a-cd5a-4a76-a945-84faa53609cb",
+      "kind": "track_leaf",
+      "net": "/NRST",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          148.58,
+          106.0859
+        ],
+        [
+          150.4324,
+          107.9383
+        ]
+      ],
+      "free_end": [
+        148.58,
+        106.0859
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "eb147847-038d-40df-812a-f659c4ae6787",
+      "kind": "track_leaf",
+      "net": "/NRST",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          150.4324,
+          107.9383
+        ],
+        [
+          156.2,
+          107.9383
+        ]
+      ],
+      "free_end": [
+        150.4324,
+        107.9383
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "3d28d98d-4d98-4a26-a4f1-e1296c473581",
+      "kind": "track_leaf",
+      "net": "/NRST",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          156.2,
+          107.9383
+        ],
+        [
+          156.2,
+          109.9
+        ]
+      ],
+      "free_end": [
+        156.2,
+        107.9383
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "703289ba-13a7-4cbb-81dd-8fde16e7f6e9",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          144.1,
+          80.7062
+        ],
+        [
+          144.1,
+          81.525
+        ]
+      ],
+      "free_end": [
+        144.1,
+        80.7062
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "fb909684-d763-4ebe-9050-ab8493880c17",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          152.7737,
+          80.585
+        ],
+        [
+          150.2462,
+          80.805
+        ]
+      ],
+      "free_end": [
+        150.2462,
+        80.805
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "4514d7dc-71d9-4d3d-9b54-8b83d834263a",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          152.815,
+          80.635
+        ],
+        [
+          152.7737,
+          80.585
+        ]
+      ],
+      "free_end": [
+        152.7737,
+        80.585
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "d775eddd-a279-401a-bb04-49e23b6bc1e8",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          153.535,
+          81.355
+        ],
+        [
+          152.815,
+          80.635
+        ]
+      ],
+      "free_end": [
+        152.815,
+        80.635
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "f6bf1fa7-7885-47f1-996d-2cfac27b6c62",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          156.439,
+          81.355
+        ],
+        [
+          153.535,
+          81.355
+        ]
+      ],
+      "free_end": [
+        153.535,
+        81.355
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "4856632b-dac9-4979-a5d5-11b1dab326c8",
+      "kind": "track_leaf",
+      "net": "/OLED_CS",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          158.647,
+          83.563
+        ],
+        [
+          156.439,
+          81.355
+        ]
+      ],
+      "free_end": [
+        156.439,
+        81.355
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "ce5ada1e-55e7-4896-89a5-eec638ea7e55",
+      "kind": "track_leaf",
+      "net": "/OLED_DC",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          172.12,
+          94.905
+        ],
+        [
+          172.9165,
+          94.0942
+        ]
+      ],
+      "free_end": [
+        172.9165,
+        94.0942
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "cd3c9cb1-3d78-4b73-8778-d7b29cc100c8",
+      "kind": "track_leaf",
+      "net": "/OSC1",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          150.4214,
+          90.41
+        ],
+        [
+          149.5888,
+          91.2426
+        ]
+      ],
+      "free_end": [
+        149.5888,
+        91.2426
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "dae47d61-ed04-43d6-a1a0-0116131cc3e0",
+      "kind": "track_leaf",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          150.3234,
+          91.0223
+        ],
+        [
+          150.0109,
+          91.3348
+        ]
+      ],
+      "free_end": [
+        150.0109,
+        91.3348
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "b785c435-5e40-47b3-8727-81f4e9ad0e92",
+      "kind": "track_leaf",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          152.4484,
+          91.0223
+        ],
+        [
+          150.3234,
+          91.0223
+        ]
+      ],
+      "free_end": [
+        150.3234,
+        91.0223
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "a6bd0ee1-7895-4815-9138-a53d04b90f5d",
+      "kind": "track_leaf",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          152.6718,
+          90.7989
+        ],
+        [
+          152.4484,
+          91.0223
+        ]
+      ],
+      "free_end": [
+        152.4484,
+        91.0223
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "f85e2559-2e5f-47d6-8a9b-d7a79cac37ef",
+      "kind": "track_leaf",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          152.6718,
+          90.0851
+        ],
+        [
+          152.6718,
+          90.7989
+        ]
+      ],
+      "free_end": [
+        152.6718,
+        90.7989
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "699506e1-fd11-4d0a-88d5-dcb51e25b1b1",
+      "kind": "track_leaf",
+      "net": "/OSC2",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          151.7267,
+          89.14
+        ],
+        [
+          152.6718,
+          90.0851
+        ]
+      ],
+      "free_end": [
+        152.6718,
+        90.0851
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "7015914f-9686-4621-9d24-53924c4fd10e",
+      "kind": "track_leaf",
+      "net": "/RST_O",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          160.2,
+          94.65
+        ],
+        [
+          158.839,
+          94.65
+        ]
+      ],
+      "free_end": [
+        158.839,
+        94.65
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "45118112-8fac-46f5-af27-77d7646fb631",
+      "kind": "track_leaf",
+      "net": "/SPI1_SCK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          161.8885,
+          101.56
+        ],
+        [
+          163.155,
+          100.2935
+        ]
+      ],
+      "free_end": [
+        161.8885,
+        101.56
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "7da72363-2b0b-46bb-873e-bee209699de6",
+      "kind": "track_leaf",
+      "net": "/TEMP_ALERT",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          124.18,
+          117.4687
+        ],
+        [
+          124.305,
+          110.4394
+        ]
+      ],
+      "free_end": [
+        124.305,
+        110.4394
+      ],
+      "kicad_drc_flag": "track_dangling",
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    },
+    {
+      "uuid": "cb754327-4b91-45fb-82d4-985d58707ecd",
+      "kind": "track_leaf",
+      "net": "/TEMP_ALERT",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          125.7144,
+          119.0031
+        ],
+        [
+          124.18,
+          117.4687
+        ]
+      ],
+      "free_end": [
+        124.18,
+        117.4687
+      ],
+      "kicad_drc_flag": null,
+      "reason": "Free-end dangling leaf segment (0 pad/via/zone at free end)",
+      "verification": "kicad_unconnected 26->26"
+    }
+  ]
+}
