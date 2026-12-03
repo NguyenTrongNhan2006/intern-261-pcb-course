@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**Mốc hiện hành A27** · nhánh `review` · gốc `85c7182` · cha `01d6aba`. [Project A27](Crystal_Review/STM32F407_A27_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A27_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
+
 **Mốc hiện hành A26** · nhánh `review` · gốc `85c7182` · cha `2833327`. [Project A26](Crystal_Review/STM32F407_A26_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A26_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **Mốc hiện hành A25** · nhánh `review` · gốc `85c7182` · cha `9158497`. [Project A25](Crystal_Review/STM32F407_A25_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A25_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -19,6 +21,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A27 [DONE]** – /PI_MOSI header Raspberry Pi. A26 0/18/23/0 → A27 0/16/22/0 (Errors/Warnings/Unconnected/Parity). DRC default và severity-all, ERC 0/0.
 
 **A26 [DONE]** – Dọn các nhánh dangling của 8 net đã nối đủ pad. A25 0/36/23/0 → A26 0/18/23/0 (Errors/Warnings/Unconnected/Parity). DRC default và severity-all, ERC 0/0.
 
@@ -48,6 +52,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A27** 13 via_dangling, 3 track_dangling, 22 mục hở. J4.3 và U11.14 đã vào cùng miền /PI_MOSI. /SPI1_MOSI của STM32 là một net riêng và còn hở.
 
 **A26** 15 via_dangling, 3 track_dangling và 23 mục hở. Các via và trace dùng làm điểm thoát trên những net hở cần xét cùng đường nối mới. So với A25 không mất cặp pad đã thông; số miền có pad bằng nhau.
 
@@ -162,6 +168,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**A27 – GUI** Rà /TEMP_ALERT giữa TMP102 và R21, chân U11.18, /OSC2 và danh sách A27_drc_all.json. Hai via U3.1/6 vẫn cần đánh giá lắp ráp.
+
 **A26 – GUI** Dùng A26_drc_all.json làm danh sách endpoint; kiểm nhánh I²C về U1, /PI_3V3, /OSC2, /PI_MOSI, OLED, SWD, CAN digital và các tín hiệu khác. Hai via tại U3 cần review lắp ráp như ở A25.
 
 **A25 – việc GUI** Kiểm via/pad U3.1 và U3.6 trên Gerber mask/drill; xác nhận xử lý via với nhà sản xuất. Rà và đi các đầu tới U1.95/SCL, U1.96/SDA cùng các mục nguồn, clock và ngoại vi còn hở trong A25_drc_all.json. Giữ 2 spoke U2.5 sau mỗi refill.
@@ -185,6 +193,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Từ ZIP A27, kiểm tra lối thoát U3.3 /TEMP_ALERT qua B.Cu và ảnh hưởng tới đường GND U2.7. Sau đó rà các đầu hở khác trong A27_drc_all.json.
 
 Soát đường ngắn /PI_MOSI và các nhánh tín hiệu có thể nối ra lớp ngoài. Trước khi giữ thay đổi phải xác nhận thêm một kết nối thực qua pad, refill và chạy DRC/parity.
 
@@ -314,3 +324,5 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 **Chi tiết lỗ khoan:** từ tâm via SCL đến biên ngoài polygon đồng U3.1 là 0,051965 mm, từ tâm via SDA đến U3.6 là 0,050000 mm. Bán kính lỗ là 0,150 mm. KiCad cấu hình tenting mặt B cho hai via; cần kiểm khẩu độ mask tại chính pad và khả năng hút thiếc trên sản phẩm.
 
 **A26 [DONE]** KiCad 10.0.8. Đã gỡ 21 đoạn track và 7 via dangling, cắt ngắn 1 track tại junction, giữ nguyên pad/via nối thật. Xem A26_cleanup.json (UUID, net, lớp, tọa độ, thao tác). Kiểm topology từng nhóm pad trước/sau, 0 trường hợp tách; 121 đối tượng CAN_H/CAN_L đối chiếu theo UUID, net, lớp, bề rộng, hai đầu trùng A25. In1.Cu 0 track. 113 RefDes BOM lắp khớp schematic, còn 4 lỗ H1–H4.
+
+**A27 [DONE]** Đi 5 đoạn B.Cu 0,157 mm từ via (140,4638 / 91,4223), vòng qua (140,4638 / 92,0300), (140,7488 / 92,3150), (143,9100 / 92,3150), (144,2600 / 91,9650) đến (144,2600 / 90,5000). Bỏ via 81fc8a6f tại điểm cuối: tất cả track tại đây trên cùng B.Cu, via được DRC báo dangling. PCB native xác nhận J4.3 ↔ U11.14, không tách cặp pad cũ; 121 đối tượng CAN_H/L khớp A26, In1.Cu 0 track. BOM lắp khớp 113 RefDes, 4 lỗ cơ khí.
