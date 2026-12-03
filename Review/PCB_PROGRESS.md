@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**Mốc hiện hành A25** · nhánh `review` · gốc `85c7182` · cha `9158497`. [Project A25](Crystal_Review/STM32F407_A25_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A25_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
+
 **A24 [BLOCKED]** · Nhánh `review`, gốc `85c7182`, cha A23 `e3681d2`. PCB bàn giao ở [ZIP A22](Crystal_Review/STM32F407_A22_review.zip), commit `ef852a9`. Xem SHA checkpoint bằng `git log -1 --format=%H -- Review/A24_trial_drc_all.json`. Các mục trước A24 bên dưới là lịch sử.
 
 **A23 [BLOCKED]** · nhánh `review` · gốc `85c7182` · PCB đã nghiệm thu A22 tại `ef852a9b095f5f35a7f8389793e036622dc99b44`. [Tải ZIP A22](Crystal_Review/STM32F407_A22_review.zip). Commit báo cáo A23 tra bằng `git log -1 --format=%H -- Review/A23_trial_drc_all.json`. Các mốc bên dưới là lịch sử.
@@ -15,6 +17,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A25 [DONE] – I²C cục bộ U3.** Board A22 → A25, DRC Errors / Warnings / Unconnected / Parity = 0/36/24/0 → 0/36/23/0. Default và severity-all cho cùng số liệu. ERC 0/0.
 
 **A24 [BLOCKED]**. Bản được chấp nhận A22: 0/36/24/0. A24 sau refill và severity-all + parity: 1/36/23/0 (Errors/Warnings/Unconnected/Parity). Dừng theo điều kiện tăng lỗi.
 
@@ -40,6 +44,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A25 [Cần review lắp ráp]** Lỗ khoan via SCL lấn vào pad U3.1 phía B.Cu khoảng 0,098 mm. Via SDA của A22 lấn vào U3.6 khoảng 0,100 mm. Kiểm quy trình via-in-pad với nhà lắp ráp hoặc thiết kế lại fan-out trước chế tạo. Hai nhánh SCL/SDA tới STM32 còn hở.
 
 **A24**. SCL và SDA đều thông trong cụm ngoại vi. Spoke phía trái U2.5 GND, B.Cu (125,025 / 109,900) mất khi refill. A24 còn 1/2 spoke. Hai chân I²C của STM32 và các endpoint có trong DRC của A22 vẫn cần đi dây.
 
@@ -150,6 +156,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**A25 – việc GUI** Kiểm via/pad U3.1 và U3.6 trên Gerber mask/drill; xác nhận xử lý via với nhà sản xuất. Rà và đi các đầu tới U1.95/SCL, U1.96/SDA cùng các mục nguồn, clock và ngoại vi còn hở trong A25_drc_all.json. Giữ 2 spoke U2.5 sau mỗi refill.
+
 **Sau A24**. Mở ZIP A22 để review. Tại U2.5, kiểm cả hai đường đồng thoát pad sau refill. Rà vị trí via gần U3.1 và khoảng hở solder mask nếu dùng vị trí đối chứng. Các việc về rail, clock và nhánh MCU ở A22 còn hiệu lực.
 
 **Sau A23** giữ A22 làm nền. Trong GUI rà đường chuyển SCL sang F.Cu và hành lang SDA tại mép trái TMP102. Kiểm tra DRC, hai spoke U2.5 và tính liên tục của SDA sau từng thay đổi. Cần Nhân duyệt trước khi thử lại.
@@ -169,6 +177,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Mở ZIP A25. Trước khi gia công, rà và chốt cách xử lý hai via sát pad U3 với nhà sản xuất. Để tiếp tục kết nối, xác định hành lang hai nhánh I²C tới U1.95/U1.96 từ A25_drc_all.json và rà /PI_3V3 U11.18 cùng /OSC2. Refill và kiểm tra parity tại mỗi checkpoint.
 
 **Mốc hiện hành A24 – chờ duyệt.** Bắt đầu từ ZIP A22. Giữ đường SDA vòng về via (128,1485 / 111,5856) như mô tả A24. Dùng chính hình học SCL của bản đối chứng tại (124,505 / 110,610), rồi refill; kiểm thermal U2.5, connectivity, clearance và lỗ via so với pad U3.1, DRC + parity. Kết quả ghép này chưa được kiểm thử.
 
@@ -289,3 +299,6 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 **A24 [BLOCKED]** KiCad 10.0.8. Chỉ thử trên bản sao. SDA F.Cu từ (124,505 / 112,190) qua (125,315 / 113,000), (126,7341 / 113,000), tới via cũ (128,1485 / 111,5856). Bỏ 2 đoạn F.Cu cũ 7946c645, b5471271 và nhánh dẫn tới via cf24ada4 gồm 3042c8b2, 45bdca22, 9faf590f. SCL từ U3.1 B.Cu qua (124,320 / 110,525) tới via 0,60/0,30 ở (124,320 / 110,360), lên F.Cu qua (124,9315 / 109,7485) tới via (124,9315 / 109,0701). Track 0,157 mm. Native connectivity: U3.1, U2.4, R2.2, U14.16 cùng miền SCL. U3.6, U2.3, R3.2, U14.15 cùng miền SDA. U2.5 chỉ còn cung 51–101° khi lấy mẫu cách mép pad 0,14 mm, mất cung 138–197° so với A22. Lỗi duy nhất starved_thermal.
 
 **Đối chứng** đã chạy lại DRC trên bản trial18 cũ (SCL nối, U3.6 SDA còn riêng), kết quả 0/37/25/0 và U2.5 giữ hai cung. Via SCL (124,505 / 110,610), B.Cu đi U3.1 → (124,505 / 110,710) → via; F.Cu đi tới (124,9315 / 110,1835) → via SCL có sẵn. Xem A24_scl_control_drc_all.json. Đây là đối chứng riêng, không phải kết quả nghiệm thu A22 hoặc A24.
+
+**A25 [DONE]** Bản sao A22, đường SDA F.Cu vòng dưới C4 qua (125,315 / 113,000), (126,7341 / 113,000), nối vào via SDA (128,1485 / 111,5856). Bỏ hai segment F.Cu và nhánh B.Cu kết thúc ở via cf24ada4 như biên bản A24; toàn bộ các pad đã thông của A22 vẫn thông trên A25. SCL từ U3.1 B.Cu qua (124,505 / 110,710) tới via (124,505 / 110,610), đi F.Cu qua (124,9315 / 110,1835) tới via cũ (124,9315 / 109,0701). Signal 0,157 mm, via 0,60/0,30 mm. KiCad xác nhận SCL nối U3.1/U2.4/R2.2/U14.16, SDA nối U3.6/U2.3/R3.2/U14.15. U1.95/96 còn chưa nối bus. Đo polygon GND cách biên U2.5 0,14 mm có 2 cung 51–101° và 140–197°. Thermal B.Cu 0,30/0,45 mm. Sau refill, không mất bất kỳ cặp pad đã thông nào, giảm một miền pad cô lập; In1.Cu 0 track. 121 đối tượng CAN kiểm tra theo UUID, net, lớp, đầu mút và bề rộng trùng A22. 20 via_dangling, 16 track_dangling. BOM lắp 113 RefDes + 4 mounting holes. Bản review, chưa phát hành Gerber để gia công.
+**Chi tiết lỗ khoan:** từ tâm via SCL đến biên ngoài polygon đồng U3.1 là 0,051965 mm, từ tâm via SDA đến U3.6 là 0,050000 mm. Bán kính lỗ là 0,150 mm. KiCad cấu hình tenting mặt B cho hai via; cần kiểm khẩu độ mask tại chính pad và khả năng hút thiếc trên sản phẩm.
