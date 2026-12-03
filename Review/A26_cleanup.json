@@ -1,0 +1,469 @@
+[
+ {
+  "uuid": "42268f81-d264-4269-9a43-4256b7d508ac",
+  "net": "+3.3V",
+  "layer": "F.Cu",
+  "start": [
+   151.1956,
+   110.3696
+  ],
+  "end": [
+   151.9934,
+   110.3696
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "989c7837-bde7-4a39-bfbf-76067cc4e474",
+  "net": "+3.3V",
+  "layer": "F.Cu",
+  "start": [
+   154.1587,
+   108.2043
+  ],
+  "end": [
+   154.1587,
+   107.79
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "9b0aff1a-f5d8-45aa-96eb-8806e4760efe",
+  "net": "+3.3V",
+  "layer": "F.Cu",
+  "start": [
+   152.205,
+   81.54
+  ],
+  "end": [
+   151.5589,
+   82.1861
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "b83b3eeb-6ee5-44c8-a1d7-1994503c0158",
+  "net": "+3.3V",
+  "layer": "F.Cu",
+  "start": [
+   160.326,
+   111.271
+  ],
+  "end": [
+   162.0,
+   112.945
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "dba18741-4ce0-422f-8aa6-43462ccc2682",
+  "net": "+3.3V",
+  "layer": "F.Cu",
+  "start": [
+   131.13,
+   91.44
+  ],
+  "end": [
+   130.1281,
+   91.44
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "23b28e90-83e6-44bd-be07-26f59412ac74",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   129.3198,
+   109.9
+  ],
+  "end": [
+   126.975,
+   109.9
+  ],
+  "type": "track",
+  "action": "trim",
+  "new_endpoint": [
+   128.375,
+   109.9
+  ]
+ },
+ {
+  "uuid": "31f80538-28e7-4764-84cb-452a9e392932",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   160.315,
+   120.1
+  ],
+  "end": [
+   161.4314,
+   121.2164
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "74a226e1-c34d-4549-91fb-9717a6728c5a",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   128.0944,
+   110.6514
+  ],
+  "end": [
+   126.975,
+   110.6514
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "90edd97d-80cc-40b7-9f4c-f3e62afabda3",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   162.4802,
+   105.692
+  ],
+  "end": [
+   162.4802,
+   105.905
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "49cdbc2a-30b4-4d65-bd7e-08e1725d8291",
+  "net": "/+5VP",
+  "layer": "B.Cu",
+  "start": [
+   162.0,
+   86.09
+  ],
+  "end": [
+   162.7252,
+   85.3648
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "488093eb-857a-4f80-8a71-13d2696a588b",
+  "net": "/LED_SENS",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   127.6867,
+   95.732
+  ],
+  "end": [
+   127.6867,
+   95.732
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "17f7b271-5f15-4643-994f-4d5fc3246727",
+  "net": "/+3V0",
+  "layer": "B.Cu",
+  "start": [
+   164.9918,
+   95.6071
+  ],
+  "end": [
+   165.6288,
+   95.6071
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "b03cdd93-d203-4bb6-b2e5-79af1731d668",
+  "net": "Net-(U10-5V_OUT)",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   145.9783,
+   110.3906
+  ],
+  "end": [
+   145.9783,
+   110.3906
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "8f059220-87c9-4363-8f8c-98f18fb9f8ff",
+  "net": "/PI_MISO",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   145.535,
+   89.33
+  ],
+  "end": [
+   145.535,
+   89.33
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "0692aa3f-98dc-421c-9965-e33466fe4ca0",
+  "net": "Net-(U11-TXCAN)",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   149.5122,
+   81.8292
+  ],
+  "end": [
+   149.5122,
+   81.8292
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "3cab1980-4dfd-4d64-a154-1fbed558ce1c",
+  "net": "Net-(U11-TXCAN)",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   147.6505,
+   90.5443
+  ],
+  "end": [
+   147.6505,
+   90.5443
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "536f0097-8244-4586-ac36-6fdaf111e9fb",
+  "net": "Net-(BT1-+)",
+  "layer": "In2.Cu",
+  "start": [
+   128.7269,
+   113.1021
+  ],
+  "end": [
+   129.6053,
+   112.2237
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "ebeda771-37b7-4690-a03c-bebc6f5da10f",
+  "net": "Net-(BT1-+)",
+  "layer": "In2.Cu",
+  "start": [
+   127.8171,
+   83.3437
+  ],
+  "end": [
+   128.2353,
+   83.7619
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "2dd6ad4c-55e2-42be-97dc-3658af28d486",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   126.975,
+   109.9
+  ],
+  "end": [
+   126.975,
+   110.6514
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "d9bbedd3-a621-4a47-98b1-38f60a81ac90",
+  "net": "+3.3V",
+  "layer": "B.Cu",
+  "start": [
+   161.345,
+   105.905
+  ],
+  "end": [
+   162.4802,
+   105.905
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "7a8a0fa1-073c-4228-aa8c-48034312fd28",
+  "net": "/PI_MISO",
+  "layer": "In2.Cu",
+  "start": [
+   145.535,
+   89.33
+  ],
+  "end": [
+   144.875,
+   88.67
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "52998d10-3e3e-4a7b-9fdb-d560dad08e85",
+  "net": "Net-(U11-TXCAN)",
+  "layer": "B.Cu",
+  "start": [
+   149.5122,
+   81.8292
+  ],
+  "end": [
+   151.0408,
+   81.8292
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "60bbbde7-3e53-4e8f-be79-5bc2d90d6255",
+  "net": "Net-(U11-TXCAN)",
+  "layer": "In2.Cu",
+  "start": [
+   147.6505,
+   99.3354
+  ],
+  "end": [
+   147.6505,
+   90.5443
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "2d69e043-aabb-424f-adcc-3a02caafaff8",
+  "net": "Net-(BT1-+)",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   128.2353,
+   83.7619
+  ],
+  "end": [
+   128.2353,
+   83.7619
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "00f546d0-211d-4f04-bca8-efdbc89b699c",
+  "net": "/PI_MISO",
+  "layer": "In2.Cu",
+  "start": [
+   144.875,
+   88.67
+  ],
+  "end": [
+   144.875,
+   86.195
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "32593a3f-155e-485f-b7bc-f0266782cb0c",
+  "net": "Net-(BT1-+)",
+  "layer": "B.Cu",
+  "start": [
+   128.2353,
+   83.7619
+  ],
+  "end": [
+   130.0169,
+   83.7619
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "322e67eb-7265-4a19-b8ff-e2b4a8fbb8f1",
+  "net": "/PI_MISO",
+  "layer": "In2.Cu",
+  "start": [
+   144.875,
+   86.195
+  ],
+  "end": [
+   144.27,
+   85.59
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "3aa47c05-04e1-44dd-865e-cdc70b2c30b3",
+  "net": "/PI_MISO",
+  "layer": "F.Cu–B.Cu",
+  "start": [
+   144.27,
+   85.59
+  ],
+  "end": [
+   144.27,
+   85.59
+  ],
+  "type": "via",
+  "action": "remove",
+  "new_endpoint": null
+ },
+ {
+  "uuid": "df3c01f5-2338-418c-b739-d0f86d985aa3",
+  "net": "/PI_MISO",
+  "layer": "B.Cu",
+  "start": [
+   144.27,
+   85.59
+  ],
+  "end": [
+   142.345,
+   85.59
+  ],
+  "type": "track",
+  "action": "remove",
+  "new_endpoint": null
+ }
+]
