@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**Mốc hiện hành A29** · nhánh `review` · gốc `85c7182` · cha `2f413e2`. [Project A29](Crystal_Review/STM32F407_A29_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A29_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
+
 **Mốc hiện hành A28** · nhánh `review` · gốc `85c7182` · cha `49cb901`. [Project A28](Crystal_Review/STM32F407_A28_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A28_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **A28 [IN_PROGRESS]** · Nhánh `review`, gốc `85c7182`, cha `d568da1`. PCB đã bàn giao là [ZIP A27](Crystal_Review/STM32F407_A27_review.zip). Checkpoint này lưu [các thay đổi A28 có thể khôi phục](A28_TEMP_ALERT_wip.json). Tra SHA checkpoint bằng `git log -1 --format=%H -- Review/A28_TEMP_ALERT_wip.json`.
@@ -25,6 +27,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A29 [DONE] – reset ST-LINK.** A28 0/15/21/0 → A29 0/15/20/0 (Errors/Warnings/Unconnected/Parity). DRC default và severity-all, ERC 0/0.
 
 **A28 [DONE] – /TEMP_ALERT và GND U2.7.** A27 0/16/22/0 → A28 0/15/21/0 (Errors/Warnings/Unconnected/Parity). KiCad 10.0.8 DRC default và severity-all khớp số liệu. ERC 0/0.
 
@@ -60,6 +64,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A29** còn 12 via dangling, 3 track dangling và 20 kết nối hở. /NRST đã nối U9.9, U1.14, C3.1, SW1.2 và J2.5, KiCad xác nhận chúng cùng miền pad.
 
 **A28** còn 12 via dangling, 3 track dangling, 21 kết nối hở. U3.3 và R21.2 đã cùng miền /TEMP_ALERT. Nhánh tới U1.18 còn hở.
 
@@ -180,6 +186,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**A29 – GUI** Rà các via treo theo từng net còn hở, ưu tiên /PI_3V3, /OSC2, /CAN1_TX, /CAN1_RX, /SWDIO và các nhánh I²C. Dùng A29_drc_all.json. Xác nhận 2 via tại U3.1 và U3.6 với bên lắp ráp.
+
 **Review GUI** Kiểm /PI_3V3 U11.18 tách nguồn chính, /OSC2, các đầu hở về MCU và OLED trong A28_drc_all.json. Hai via U3.1/6 cần xác nhận quy trình lắp ráp.
 
 **A28 khi tiếp tục review.** Kiểm tra hai đầu đoạn GND `78dc7d06` và cách U2.7 nối vào vùng đồng. Xem lối qua của /TEMP_ALERT tại U3, đường về In1.Cu của C4.2, hai thermal spoke tại U2.5. Dùng DRC trong ZIP A27 khi mở A27; kết quả 21 mục hở thuộc bản thử riêng.
@@ -209,6 +217,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Rà các điểm thoát của /CAN1_TX, /CAN1_RX, /SWDIO, MCU I²C và /PI_3V3 trên bản A29. Nếu phải dùng lại một hành lang đang có track, đánh giá cả hai net và plane trước khi thay đổi. Tránh In2 cho oscillator, giữ nguyên cặp CAN bus.
 
 Từ ZIP A28, đo đường thoát U7 và connector OLED, ưu tiên /RST_O, /DC_O, /MOSI_O. Giữ keepout Y1, kiểm tra bằng refill, DRC và parity. Sau đó rà rail U11.18 và các đầu còn lại theo DRC mới.
 
@@ -348,3 +358,5 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 **A27 [DONE]** Đi 5 đoạn B.Cu 0,157 mm từ via (140,4638 / 91,4223), vòng qua (140,4638 / 92,0300), (140,7488 / 92,3150), (143,9100 / 92,3150), (144,2600 / 91,9650) đến (144,2600 / 90,5000). Bỏ via 81fc8a6f tại điểm cuối: tất cả track tại đây trên cùng B.Cu, via được DRC báo dangling. PCB native xác nhận J4.3 ↔ U11.14, không tách cặp pad cũ; 121 đối tượng CAN_H/L khớp A26, In1.Cu 0 track. BOM lắp khớp 113 RefDes, 4 lỗ cơ khí.
 
 **A28 [DONE]** Khôi phục bản thử theo A28_TEMP_ALERT_wip.json, sau đó bỏ nhánh GND cụt phía dưới U2.7 gồm 78dc7d06, c31a34ae và 986cda62, tổng dài 0,5400 mm. Đã xác nhận U2.7, C4.2 và plane In1.Cu cùng miền GND. Đường C4.2 đến via mới dài 1,5245 mm theo tâm track F.Cu; từ mép đồng pad đến tâm via 0,899859 mm. Hai spoke U2.5 còn cả hai sau refill. Kiểm tất cả cặp pad: không mất kết nối cũ, nối thêm một miền. In1.Cu 0 track; 121 đối tượng CAN_H/L trùng A27 theo UUID, lớp, đầu mút, bề rộng. BOM lắp có đủ 113 RefDes tương ứng schematic, 4 lỗ cơ khí.
+
+**A29 [DONE]** Thay mẩu /NRST dài 0,0048 mm tại U9.9 bằng 10 đoạn B.Cu 0,157 mm tới via /NRST sẵn có (156,200 / 109,000). Lối qua C15 nằm tại X=148,670 giữa Y=105,035 và 106,330. Không thêm via, không dùng lớp nguồn. 0 cặp pad cũ mất liên kết, thêm 1 miền pad nối được. CAN_H/CAN_L giữ nguyên 121 đối tượng và In1.Cu có 0 track; BOM lắp đã đối chiếu 113 RefDes và 4 lỗ.
