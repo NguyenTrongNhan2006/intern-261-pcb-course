@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**A24 [BLOCKED]** · Nhánh `review`, gốc `85c7182`, cha A23 `e3681d2`. PCB bàn giao ở [ZIP A22](Crystal_Review/STM32F407_A22_review.zip), commit `ef852a9`. Xem SHA checkpoint bằng `git log -1 --format=%H -- Review/A24_trial_drc_all.json`. Các mục trước A24 bên dưới là lịch sử.
+
 **A23 [BLOCKED]** · nhánh `review` · gốc `85c7182` · PCB đã nghiệm thu A22 tại `ef852a9b095f5f35a7f8389793e036622dc99b44`. [Tải ZIP A22](Crystal_Review/STM32F407_A22_review.zip). Commit báo cáo A23 tra bằng `git log -1 --format=%H -- Review/A23_trial_drc_all.json`. Các mốc bên dưới là lịch sử.
 
 **Mốc hiện hành A22** · nhánh `review` · gốc `85c7182` · cha `b73a04d`. [Project A22](Crystal_Review/STM32F407_A22_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A22_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -13,6 +15,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A24 [BLOCKED]**. Bản được chấp nhận A22: 0/36/24/0. A24 sau refill và severity-all + parity: 1/36/23/0 (Errors/Warnings/Unconnected/Parity). Dừng theo điều kiện tăng lỗi.
 
 **A22 [DONE]** SDA 0/36/24/0. **A23 [BLOCKED]** SCL thử 1/36/23/0, dừng, giữ A22. Thứ tự Errors / Warnings / Unconnected / Parity.
 
@@ -36,6 +40,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A24**. SCL và SDA đều thông trong cụm ngoại vi. Spoke phía trái U2.5 GND, B.Cu (125,025 / 109,900) mất khi refill. A24 còn 1/2 spoke. Hai chân I²C của STM32 và các endpoint có trong DRC của A22 vẫn cần đi dây.
 
 **A23** SCL vẫn làm mất spoke phía trái U2.5 sau refill. KiCad DRC yêu cầu 2, thực tế 1 trên B.Cu tại (125,025 / 109,900). Nguồn U11.18, các nhánh I²C đến U1 và các endpoint trong A22_drc_all.json vẫn chờ.
 
@@ -144,6 +150,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**Sau A24**. Mở ZIP A22 để review. Tại U2.5, kiểm cả hai đường đồng thoát pad sau refill. Rà vị trí via gần U3.1 và khoảng hở solder mask nếu dùng vị trí đối chứng. Các việc về rail, clock và nhánh MCU ở A22 còn hiệu lực.
+
 **Sau A23** giữ A22 làm nền. Trong GUI rà đường chuyển SCL sang F.Cu và hành lang SDA tại mép trái TMP102. Kiểm tra DRC, hai spoke U2.5 và tính liên tục của SDA sau từng thay đổi. Cần Nhân duyệt trước khi thử lại.
 
 **A22 – review GUI** rà U3.1 SCL và hai spoke của U2.5. Sau đó xử lý nhánh tới U1.95/96, /PI_3V3 U11.18, /OSC2 và các endpoint khác trong A22_drc_all.json.
@@ -161,6 +169,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**Mốc hiện hành A24 – chờ duyệt.** Bắt đầu từ ZIP A22. Giữ đường SDA vòng về via (128,1485 / 111,5856) như mô tả A24. Dùng chính hình học SCL của bản đối chứng tại (124,505 / 110,610), rồi refill; kiểm thermal U2.5, connectivity, clearance và lỗ via so với pad U3.1, DRC + parity. Kết quả ghép này chưa được kiểm thử.
 
 **Mốc hiện hành A23 – chờ quyết định.** DRC của thử nghiệm SCL tăng 0 → 1. Đề xuất khảo sát cùng lúc 2 tuyến trong GUI từ ZIP A22: đổi SCL sang F.Cu gần U3.1, chỉnh cục bộ SDA nếu cần. Via SCL ứng viên (124,505 / 110,610) cách đường tâm SDA hiện tại x=124,3265 chỉ 0,1785 mm, yêu cầu từ tâm via tới tâm track ít nhất 0,5785 mm. Cần kiểm toàn bộ hành lang, refill + DRC/parity.
 
@@ -275,3 +285,7 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 **A22 [DONE]** U3.6 → U2.3, R3.2 và U14.15 đã cùng miền SDA. Ba đoạn 0,157 mm, via xuyên 0,60/0,30 tại (124,505 / 112,190). Giữ 2 spoke của pad B.Cu U2.5 với thermal 0,30/0,45 mm: tại vòng lấy mẫu cách biên pad 0,14 mm, polygon GND cắt hai cung góc 51–101° và 138–197° (X dương, Y dương theo tọa độ KiCad). 20 via_dangling, 16 track_dangling. Không dùng exclusion. BOM lắp 113 RefDes khớp schematic, 4 lỗ cơ khí H1–H4.
 
 **A23 [BLOCKED] – thử SCL trên bản sao A22.** Bốn đoạn 0,157 mm trên B.Cu qua (124,705 / 110,910), (124,140 / 110,345), (124,140 / 109,370), (124,4399 / 109,0701) tới via hiện có (124,9315 / 109,0701). Mép đồng so với mép trái 0,5615 mm. Sau refill, U3.1 nối U2.4, R2.2 và U14.16. So với A22, cung đồng của spoke U2.5 ở góc 138–197° biến mất khi khảo sát cách biên pad 0,14 mm; cung 51–101° còn. DRC severity-all + parity 1/36/23/0; lỗi duy nhất starved_thermal. A23 chỉ lưu báo cáo; PCB bàn giao là A22.
+
+**A24 [BLOCKED]** KiCad 10.0.8. Chỉ thử trên bản sao. SDA F.Cu từ (124,505 / 112,190) qua (125,315 / 113,000), (126,7341 / 113,000), tới via cũ (128,1485 / 111,5856). Bỏ 2 đoạn F.Cu cũ 7946c645, b5471271 và nhánh dẫn tới via cf24ada4 gồm 3042c8b2, 45bdca22, 9faf590f. SCL từ U3.1 B.Cu qua (124,320 / 110,525) tới via 0,60/0,30 ở (124,320 / 110,360), lên F.Cu qua (124,9315 / 109,7485) tới via (124,9315 / 109,0701). Track 0,157 mm. Native connectivity: U3.1, U2.4, R2.2, U14.16 cùng miền SCL. U3.6, U2.3, R3.2, U14.15 cùng miền SDA. U2.5 chỉ còn cung 51–101° khi lấy mẫu cách mép pad 0,14 mm, mất cung 138–197° so với A22. Lỗi duy nhất starved_thermal.
+
+**Đối chứng** đã chạy lại DRC trên bản trial18 cũ (SCL nối, U3.6 SDA còn riêng), kết quả 0/37/25/0 và U2.5 giữ hai cung. Via SCL (124,505 / 110,610), B.Cu đi U3.1 → (124,505 / 110,710) → via; F.Cu đi tới (124,9315 / 110,1835) → via SCL có sẵn. Xem A24_scl_control_drc_all.json. Đây là đối chứng riêng, không phải kết quả nghiệm thu A22 hoặc A24.
