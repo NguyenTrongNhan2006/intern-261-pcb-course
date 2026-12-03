@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**A28 [IN_PROGRESS]** · Nhánh `review`, gốc `85c7182`, cha `d568da1`. PCB đã bàn giao là [ZIP A27](Crystal_Review/STM32F407_A27_review.zip). Checkpoint này lưu [các thay đổi A28 có thể khôi phục](A28_TEMP_ALERT_wip.json). Tra SHA checkpoint bằng `git log -1 --format=%H -- Review/A28_TEMP_ALERT_wip.json`.
+
 **Mốc hiện hành A27** · nhánh `review` · gốc `85c7182` · cha `01d6aba`. [Project A27](Crystal_Review/STM32F407_A27_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A27_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **Mốc hiện hành A26** · nhánh `review` · gốc `85c7182` · cha `2833327`. [Project A26](Crystal_Review/STM32F407_A26_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A26_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -21,6 +23,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A28 [IN_PROGRESS] – nhánh U3.3 tới R21 của /TEMP_ALERT.** A27 đã push **0/16/22/0**. Bản thử A28 đã refill và chạy DRC severity-all + parity **0/16/21/0** trước khi mất môi trường KiCad. Thứ tự là Errors / Warnings / Unconnected / Parity. Chưa nghiệm thu hay phát hành ZIP A28.
 
 **A27 [DONE]** – /PI_MOSI header Raspberry Pi. A26 0/18/23/0 → A27 0/16/22/0 (Errors/Warnings/Unconnected/Parity). DRC default và severity-all, ERC 0/0.
 
@@ -52,6 +56,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+**A28** mất quyền truy cập môi trường chạy KiCad trước khi lưu ZIP. Cảnh báo via R21 đã hết. Xuất hiện `track_dangling` trên đoạn GND B.Cu `78dc7d06` dài 0,0048 mm, từ (126,325 / 110,4400) tới (126,325 / 110,4352), thuộc nhánh U2.7. Via GND mới cách mép đồng C4.2 0,899859 mm tính tới tâm. Phép đo này chưa xác minh toàn bộ vòng dòng hồi. Nhánh /TEMP_ALERT về U1 còn hở.
 
 **A27** 13 via_dangling, 3 track_dangling, 22 mục hở. J4.3 và U11.14 đã vào cùng miền /PI_MOSI. /SPI1_MOSI của STM32 là một net riêng và còn hở.
 
@@ -168,6 +174,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+**A28 khi tiếp tục review.** Kiểm tra hai đầu đoạn GND `78dc7d06` và cách U2.7 nối vào vùng đồng. Xem lối qua của /TEMP_ALERT tại U3, đường về In1.Cu của C4.2, hai thermal spoke tại U2.5. Dùng DRC trong ZIP A27 khi mở A27; kết quả 21 mục hở thuộc bản thử riêng.
+
 **A27 – GUI** Rà /TEMP_ALERT giữa TMP102 và R21, chân U11.18, /OSC2 và danh sách A27_drc_all.json. Hai via U3.1/6 vẫn cần đánh giá lắp ráp.
 
 **A26 – GUI** Dùng A26_drc_all.json làm danh sách endpoint; kiểm nhánh I²C về U1, /PI_3V3, /OSC2, /PI_MOSI, OLED, SWD, CAN digital và các tín hiệu khác. Hai via tại U3 cần review lắp ráp như ở A25.
@@ -193,6 +201,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**Ưu tiên A28.** Nếu `checks/a28/STM32F407_DEVKIT.kicad_pcb` còn, chạy lại `kicad-cli pcb drc --refill-zones --severity-all --schematic-parity --format json` trên bản đó. Nếu mất bản thử, giải nén ZIP A27 sang thư mục mới, kiểm SHA-256 PCB và khôi phục các thao tác trong `Review/A28_TEMP_ALERT_wip.json` bằng pcbnew. Sau refill, đối chiếu các miền pad với A27 và xử lý cảnh báo tại U2.7. Chạy DRC mặc định và severity-all, ERC, parity; đóng ZIP và push khi kết quả đã kiểm tra. Tiếp tục 21 mục hở theo report mới.
 
 Từ ZIP A27, kiểm tra lối thoát U3.3 /TEMP_ALERT qua B.Cu và ảnh hưởng tới đường GND U2.7. Sau đó rà các đầu hở khác trong A27_drc_all.json.
 

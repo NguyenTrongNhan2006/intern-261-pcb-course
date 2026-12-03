@@ -1,0 +1,158 @@
+{
+  "status": "IN_PROGRESS",
+  "base_commit": "d568da1d337e64a4412a6a355382b9995bc6eb55",
+  "base_zip": "Review/Crystal_Review/STM32F407_A27_review.zip",
+  "base_board_sha256": "7df393615efc4803eb1e9635841713553bf8c3450dfee4df13b10b689c0a055d",
+  "units": "mm",
+  "saved_layout": false,
+  "source": "Các tọa độ từ bản thử A28 trong phiên KiCad trước khi môi trường bị ngắt. Tệp này mô tả thay đổi để khôi phục; ZIP A27 là bản PCB đã push.",
+  "operations": [
+    {
+      "action": "move_via",
+      "net": "GND",
+      "uuid_prefix": "9e4a153a",
+      "from": [
+        126.406041,
+        111.166041
+      ],
+      "to": [
+        126.965,
+        111.445
+      ]
+    },
+    {
+      "action": "remove_track",
+      "layer": "B.Cu",
+      "net": "GND",
+      "uuid_prefix": "28a1db6e"
+    },
+    {
+      "action": "remove_track",
+      "layer": "F.Cu",
+      "net": "GND",
+      "uuid_prefix": "08e15c8d"
+    },
+    {
+      "action": "add_track_chain",
+      "layer": "F.Cu",
+      "net": "GND",
+      "width": 0.157,
+      "points": [
+        [
+          125.805,
+          110.565
+        ],
+        [
+          126.085,
+          110.565
+        ],
+        [
+          126.965,
+          111.445
+        ]
+      ]
+    },
+    {
+      "action": "add_track_chain",
+      "layer": "B.Cu",
+      "net": "GND",
+      "width": 0.157,
+      "points": [
+        [
+          125.705,
+          111.867
+        ],
+        [
+          126.127,
+          111.445
+        ],
+        [
+          126.965,
+          111.445
+        ]
+      ]
+    },
+    {
+      "action": "add_track_chain",
+      "layer": "B.Cu",
+      "net": "/TEMP_ALERT",
+      "width": 0.157,
+      "points": [
+        [
+          125.705,
+          110.91
+        ],
+        [
+          125.78,
+          110.835
+        ],
+        [
+          128.6,
+          110.835
+        ],
+        [
+          129.35,
+          111.585
+        ],
+        [
+          129.35,
+          117.72
+        ],
+        [
+          128.42,
+          118.65
+        ],
+        [
+          126.0675,
+          118.65
+        ],
+        [
+          125.7144,
+          119.0031
+        ]
+      ]
+    },
+    {
+      "action": "remove_via",
+      "net": "/TEMP_ALERT",
+      "uuid_prefix": "b461c32a",
+      "at": [
+        125.7144,
+        119.0031
+      ]
+    }
+  ],
+  "prior_trial_measurements": {
+    "tool": "KiCad 10.0.8",
+    "refill": true,
+    "severity_all": true,
+    "schematic_parity": true,
+    "errors": 0,
+    "warnings": 16,
+    "via_dangling": 12,
+    "track_dangling": 4,
+    "unconnected": 21,
+    "parity": 0,
+    "c4_pad_edge_to_ground_via_center": 0.899859
+  },
+  "open_warning": {
+    "rule": "track_dangling",
+    "net": "GND",
+    "layer": "B.Cu",
+    "uuid": "78dc7d06-6c51-4a01-a65e-4bac6f4fa22f",
+    "start": [
+      126.325,
+      110.44
+    ],
+    "end": [
+      126.325,
+      110.4352
+    ],
+    "length": 0.0048
+  },
+  "unverified": [
+    "Refill, DRC mặc định, severity-all, ERC và parity trên đúng bản cuối đóng gói.",
+    "Đối chiếu toàn bộ miền pad với A27, nhất là GND U2.7, C4.2, U3.4 và net /TEMP_ALERT. Kiểm tra hình học thermal của U2.5/U2.7 sau refill.",
+    "Xác minh đường hồi C4 bằng đường đồng thực, hình học cặp CAN và In1.Cu không có track."
+  ]
+}
