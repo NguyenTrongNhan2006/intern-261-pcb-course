@@ -8,11 +8,11 @@ Board thực hành dùng STM32F407VET6 để đọc áp suất và nhiệt độ
 
 | Mặt trước · OLED, nút nhấn, đầu nối | Mặt sau · RTC, pin CR2032 |
 |:---:|:---:|
-| ![Mặt trước](Review/3D_Front.png) | ![Mặt sau](Review/3D_Back.png) |
+| ![Mặt trước](docs/images/3D_Front.png) | ![Mặt sau](docs/images/3D_Back.png) |
 
 <sub>Ảnh 3D dựng từ layout R6 trước rework, dùng để minh hoạ bố cục.</sub>
 
-[Schematic A2](Review/Schematic_A2.pdf) · [BOM JLCPCB (xlsx)](STM32F407_DEVKIT_BOM.xlsx) · [BOM upload JLCPCB (csv)](STM32F407_DEVKIT.csv) · [Ghi chú review](Review/README.md)
+[Schematic A2](docs/pdf/Schematic_A2.pdf) · [BOM JLCPCB (xlsx)](bom/STM32F407_DEVKIT_BOM.xlsx) · [BOM upload JLCPCB (csv)](bom/STM32F407_DEVKIT.csv) · [Ghi chú review](docs/README.md) · [Project KiCad](hardware/STM32F407_DEVKIT.kicad_pro)
 
 ---
 
@@ -42,7 +42,7 @@ flowchart LR
 | CAN | U4 + U12 SN65HVD230, U11 MCP2515-I/SO, J3, JP1/JP2 + R4/R22 120 Ω | Node 1: bxCAN STM32. Node 2: Raspberry Pi qua MCP2515. Chọn termination bằng jumper |
 | I²C | U2 BMP280, U3 TMP102, U14 DS3231SN + BT1 CR2032 (mặt sau), R2/R3 4,7 kΩ pull-up | Áp suất, nhiệt độ, RTC |
 | SPI | U13 W25Q32JVSSIQ, DS1 ER-OLED0.96-1W qua buffer U7 SN74LVC541A (MOSI/SCK/CS/DC/RST) | Lưu log, hiển thị |
-| Giao diện | SW1–SW3 (RST/USER/MODE), D2–D7 LED 0603, RV1/RV2 3296W | Nút, chỉ thị trạng thái ([LED_status.csv](Review/LED_status.csv)), tín hiệu analog thử ADC |
+| Giao diện | SW1–SW3 (RST/USER/MODE), D2–D7 LED 0603, RV1/RV2 3296W | Nút, chỉ thị trạng thái ([LED_status.csv](docs/reports/LED_status.csv)), tín hiệu analog thử ADC |
 
 ### Kết nối Raspberry Pi qua J4
 
@@ -103,9 +103,9 @@ Diện tích fill là tổng polygon đã fill (chưa trừ lỗ bên trong), ch
 
 | Báo cáo | Áp dụng cho | Kết quả |
 |---|---|---|
-| [ERC.rpt](Review/ERC.rpt) | Schematic hiện tại (không đổi từ R6) | 0 lỗi / 0 cảnh báo, có 4 loại kiểm tra bị Ignore |
-| [Archive_R6/DRC_Parity.rpt](Review/Archive_R6/DRC_Parity.rpt) | Layout R6 gốc | 0 vi phạm, 4 unconnected |
-| [Archive_R6/DRC_v1.json](Review/Archive_R6/DRC_v1.json) | Rework v1 (`e7dd0ef`) | 29 vi phạm, 86 unconnected |
+| [ERC.rpt](docs/reports/ERC.rpt) | Schematic hiện tại (không đổi từ R6) | 0 lỗi / 0 cảnh báo, có 4 loại kiểm tra bị Ignore |
+| [archive_r6/DRC_Parity.rpt](docs/archive_r6/DRC_Parity.rpt) | Layout R6 gốc | 0 vi phạm, 4 unconnected |
+| [archive_r6/DRC_v1.json](docs/archive_r6/DRC_v1.json) | Rework v1 (`e7dd0ef`) | 29 vi phạm, 86 unconnected |
 | **Layout hiện tại** | `main` @ `34fe291` | **Chưa chạy DRC** |
 
 `.kicad_pro` đặt 5 loại DRC ở mức Ignore: `missing_courtyard`, `track_not_centered_on_via`, `footprint_filters_mismatch`, `footprint_type_mismatch`, `tuning_profile_track_geometries`. Vì vậy "0 vi phạm" không đồng nghĩa với kiểm tra đầy đủ.
@@ -114,7 +114,7 @@ Diện tích fill là tổng polygon đã fill (chưa trừ lỗ bên trong), ch
 
 ## 3. Tối ưu chi phí BOM JLCPCB
 
-File: [STM32F407_DEVKIT_BOM.xlsx](STM32F407_DEVKIT_BOM.xlsx) gồm 3 sheet (`Summary_Cost`, `JLCPCB_BOM_Full`, `Assembly_Check`), công thức động. File [STM32F407_DEVKIT.csv](STM32F407_DEVKIT.csv) là bản upload JLCPCB (4 cột `Comment, Designator, Footprint, LCSC Part #`, chỉ gồm dòng SMT).
+File: [STM32F407_DEVKIT_BOM.xlsx](bom/STM32F407_DEVKIT_BOM.xlsx) gồm 3 sheet (`Summary_Cost`, `JLCPCB_BOM_Full`, `Assembly_Check`), công thức động. File [STM32F407_DEVKIT.csv](bom/STM32F407_DEVKIT.csv) là bản upload JLCPCB (4 cột `Comment, Designator, Footprint, LCSC Part #`, chỉ gồm dòng SMT).
 
 | Nhóm | Số mã | Linh kiện/bo | Tỷ lệ mã | Chi phí lô 5 bo (ước tính) |
 |---|---:|---:|---:|---:|
@@ -143,7 +143,7 @@ File: [STM32F407_DEVKIT_BOM.xlsx](STM32F407_DEVKIT_BOM.xlsx) gồm 3 sheet (`Sum
 1. **Trước khi xuất:** nhấn `B` để refill toàn bộ zone. Chạy DRC với *Test for parity between PCB and schematic*. Cần đạt 0 error và 0 unconnected.
 2. **Gerber:** *File → Fabrication Outputs → Gerbers*. Chọn các lớp F.Cu, In1.Cu, In2.Cu, B.Cu, F/B.Paste, F/B.Silkscreen, F/B.Mask, Edge.Cuts. Bật *Use Protel filename extensions*, tắt *Subtract soldermask from silkscreen* nếu JLCPCB khuyến nghị.
 3. **Drill:** cùng hộp thoại → *Generate Drill Files*. Định dạng Excellon, đơn vị mm, *PTH and NPTH in single file* tắt (4 lỗ M2 là NPTH). Nén Gerber và drill vào một file `.zip`.
-4. **BOM:** dùng trực tiếp [STM32F407_DEVKIT.csv](STM32F407_DEVKIT.csv). Hoàn tất các mã `CHECK_LCSC` trước khi upload.
+4. **BOM:** dùng trực tiếp [STM32F407_DEVKIT.csv](bom/STM32F407_DEVKIT.csv). Hoàn tất các mã `CHECK_LCSC` trước khi upload.
 5. **CPL (Pick & Place):** *File → Fabrication Outputs → Component Placement (.pos)*. Chọn CSV, mm, *Separate files for front and back* hoặc một file, bật *Use drill/place file origin* (origin hiện ở góc trên-trái nên Y sẽ âm). Đổi header thành `Designator, Mid X, Mid Y, Layer, Rotation` như JLCPCB yêu cầu. Bỏ các dòng hàn tay.
 6. **Đặt hàng:** PCB 4 lớp, 1,6 mm, 50 × 50 mm → bật PCBA, chọn **Standard, cả hai mặt**. Upload BOM và CPL, rồi đối chiếu hướng pin 1 và cực tính trong preview theo sheet `Assembly_Check` (27 linh kiện phân cực, có toạ độ tâm và rotation).
 
@@ -151,9 +151,19 @@ File: [STM32F407_DEVKIT_BOM.xlsx](STM32F407_DEVKIT_BOM.xlsx) gồm 3 sheet (`Sum
 
 ## Cấu trúc repository
 
-| Đường dẫn | Nội dung |
-|---|---|
-| `STM32F407_DEVKIT.kicad_pro/.kicad_sch/.kicad_pcb` | Project KiCad 10.0.8 |
-| `symbols/`, `footprints/`, `models/`, `sym-lib-table`, `fp-lib-table` | Thư viện riêng của project |
-| `STM32F407_DEVKIT_BOM.xlsx`, `STM32F407_DEVKIT.csv` | BOM tối ưu JLCPCB |
-| `Review/` | Schematic PDF, ERC, LED map, ảnh 3D/assembly R6, `Archive_R6/` (DRC cũ) |
+```
+├── README.md          Báo cáo kỹ thuật (file này)
+├── CLAUDE.md          Quy tắc cho trợ lý AI khi review repo — tạm giữ, xoá khi không cần
+├── hardware/          Project KiCad 10: .kicad_pro / .kicad_sch / .kicad_pcb,
+│                      fp-lib-table, sym-lib-table, symbols/, footprints/, models/
+├── bom/               STM32F407_DEVKIT_BOM.xlsx (3 sheet) · STM32F407_DEVKIT.csv (upload JLCPCB)
+└── docs/
+    ├── README.md      Ghi chú review, trạng thái từng tài liệu
+    ├── images/        Ảnh 3D mặt trước/sau, silkscreen mặt sau
+    ├── pdf/           Schematic A2, bản vẽ lắp ráp R6
+    ├── reports/       ERC (.rpt/.json), bảng LED_status.csv
+    ├── gerber_silk/   Gerber mask/silk/edge đối chiếu (layout R6)
+    └── archive_r6/    Báo cáo DRC cũ, không còn khớp layout hiện tại
+```
+
+Mở thiết kế: giữ nguyên toàn bộ thư mục `hardware/` rồi mở `hardware/STM32F407_DEVKIT.kicad_pro` bằng KiCad 10.0.8. Thư viện và mô hình 3D dùng đường dẫn `${KIPRJMOD}` nên vẫn hoạt động sau khi dời thư mục.
