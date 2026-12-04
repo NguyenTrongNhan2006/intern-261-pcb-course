@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**A32 [IN_PROGRESS]** Nhánh `review`, gốc `85c7182`, cha `e9e2452`. PCB đã phát hành là ZIP A31. Tra SHA checkpoint bằng `git log -1 --format=%H -- Review/A32_U11_trial.md`.
+
 **Mốc hiện hành A31** · nhánh `review` · gốc `85c7182` · cha `62ae18c`. [Project A31](Crystal_Review/STM32F407_A31_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A31_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **Mốc hiện hành A30** · nhánh `review` · gốc `85c7182` · cha `213fa1e`. [Project A30](Crystal_Review/STM32F407_A30_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A30_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -31,6 +33,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A32 [IN_PROGRESS]** L2 cấp nguồn /PI_3V3 U11.18. Đo lại A31 bằng DRC severity-all + parity: 0/12/20/0. Các bước thử A32 mới sàng lọc hình học.
 
 **A31 [DONE]** Dọn via SCL. KiCad 10.0.8 DRC default và severity-all 0/12/20/0 (Errors/Warnings/Unconnected/Parity), A30 0/13/20/0. ERC 0/0.
 
@@ -72,6 +76,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+A32: via (144.190,83.900) hiện đủ khoảng cách đồng trong phép sàng lọc. Đi lại RXCAN để vượt đường nguồn mới và kiểm tra native DRC cả cụm.
 
 Còn 11 via_dangling và một track_dangling (/TEMP_ALERT). U1.95/96 còn hở. Tại U11.18 đang chờ quyết định về việc đi lại /OLED_RST và Net-(U11-RXCAN) cục bộ trên bản sao.
 
@@ -198,6 +204,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+A32: danh sách của A31 còn hiệu lực cho đến khi có DRC trên ứng viên hoàn chỉnh.
+
 Đối chiếu 20 mục hở trong A31_drc_all.json. U11.18 cần nguồn Pi riêng. Bản A31 còn hai via sát pad U3.1/6 cần review DFM.
 
 Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad. Bản review còn 20 nối hở.
@@ -233,6 +241,8 @@ Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Khôi phục các điểm trong Review/A32_U11_trial.md trên bản sao A31, đo đường chuyển lớp F.Cu của RXCAN ở phía tây U11.18, rồi refill và chạy DRC default/all + parity.
 
 Mở A31, nạp báo cáo DRC và cross-probe U11.18. Nếu duyệt thay đổi các track đã nối, thử fanout /PI_3V3 trên bản sao và chạy lại DRC. Nếu không, giữ đầu hở này cho GUI. Đối chiếu tiếp /TEMP_ALERT và các via còn hở theo net.
 
