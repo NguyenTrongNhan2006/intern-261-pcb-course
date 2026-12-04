@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**Mốc hiện hành A31** · nhánh `review` · gốc `85c7182` · cha `62ae18c`. [Project A31](Crystal_Review/STM32F407_A31_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A31_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
+
 **Mốc hiện hành A30** · nhánh `review` · gốc `85c7182` · cha `213fa1e`. [Project A30](Crystal_Review/STM32F407_A30_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A30_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **Mốc hiện hành A29** · nhánh `review` · gốc `85c7182` · cha `2f413e2`. [Project A29](Crystal_Review/STM32F407_A29_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A29_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -29,6 +31,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A31 [DONE]** Dọn via SCL. KiCad 10.0.8 DRC default và severity-all 0/12/20/0 (Errors/Warnings/Unconnected/Parity), A30 0/13/20/0. ERC 0/0.
 
 **A30 [DONE]** Dọn hai nhánh cụt /PI_3V3. DRC default và severity-all từ 0/15/20/0 xuống 0/13/20/0 (Errors/Warnings/Unconnected/Parity), ERC 0/0. U11.18 vẫn cần nối.
 
@@ -68,6 +72,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+Còn 11 via_dangling và một track_dangling (/TEMP_ALERT). U1.95/96 còn hở. Tại U11.18 đang chờ quyết định về việc đi lại /OLED_RST và Net-(U11-RXCAN) cục bộ trên bản sao.
 
 Còn 12 via_dangling và một track_dangling trên /TEMP_ALERT. Ghép từng net theo endpoints thật rồi kiểm tra lại các cảnh báo này. In1.Cu 0 track. Cặp CAN_H/L giữ nguyên 121 đối tượng.
 
@@ -192,6 +198,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+Đối chiếu 20 mục hở trong A31_drc_all.json. U11.18 cần nguồn Pi riêng. Bản A31 còn hai via sát pad U3.1/6 cần review DFM.
+
 Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad. Bản review còn 20 nối hở.
 
 **A29 – GUI** Rà các via treo theo từng net còn hở, ưu tiên /PI_3V3, /OSC2, /CAN1_TX, /CAN1_RX, /SWDIO và các nhánh I²C. Dùng A29_drc_all.json. Xác nhận 2 via tại U3.1 và U3.6 với bên lắp ráp.
@@ -225,6 +233,8 @@ Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Mở A31, nạp báo cáo DRC và cross-probe U11.18. Nếu duyệt thay đổi các track đã nối, thử fanout /PI_3V3 trên bản sao và chạy lại DRC. Nếu không, giữ đầu hở này cho GUI. Đối chiếu tiếp /TEMP_ALERT và các via còn hở theo net.
 
 Đối chiếu topology /TEMP_ALERT còn hở, đo hành lang từ U1.18 đến cụm hai cảm biến. Nếu vướng, chỉ thử đoạn fanout được kiểm tra clearance trên bản sao.
 
@@ -373,3 +383,7 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 
 ### A30 · Dọn đồng thừa /PI_3V3
 Đã xóa một segment F.Cu (143.5231,100.3669)–(144.065,99.825) mm và hai segment B.Cu từ (132.5,127.65) qua (133.6352,127.65) đến (133.6352,127.4371) mm. So toàn bộ nhóm pad dẫn thông bằng pcbnew trước/sau thấy 0 nhóm bị tách hoặc nhập. B.Cu U2.5 còn hai spoke. Schematic, rules và BOM theo bản cha.
+
+### A31 · Bỏ via SCL thừa trên đoạn liên tục của In2.Cu
+Via 66698ac6 ở (128.2370,100.8882) mm chỉ tiếp xúc track In2.Cu. Hai track chung endpoint tại tâm via, không có pad chạm via. Xóa via, giữ nguyên track. So sánh nhóm pad trước/sau cho kết quả 0 nhóm tách hoặc nhập. CAN_H/L giữ nguyên 121 đối tượng. In1.Cu có 0 track và U2.5 còn 2 spoke.
+Đã sàng lọc /TEMP_ALERT từ U1.18 tới U3.3/R21.2. Đường chéo In2.Cu từ (150.6872,96.0880) tới (129.3500,117.4252) xung đột nhiều net, trong đó có via /CAN_H và /PI_3V3. Chưa xác nhận hành lang khác phù hợp. Ở nguồn U11.18, via dự kiến (144.20,83.45) vướng hai đoạn /OLED_RST trên F.Cu. Đường In2.Cu hướng thẳng về via (137.7458,83.4582) vướng via +3.3V và Net-(U11-RXCAN). Chưa sửa các net này.
