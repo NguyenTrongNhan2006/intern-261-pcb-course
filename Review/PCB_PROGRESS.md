@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**A33 · diagnostic /OSC2**. Nhánh `review`, gốc `85c7182`, PCB A32 `fdf503f` ([ZIP](Crystal_Review/STM32F407_A32_review.zip)). SHA của nhật ký này: `git log -1 --format=%H -- Review/A33_Y2_sites.json`.
+
 **Mốc hiện hành A32** · nhánh `review` · gốc `85c7182` · cha `36bb00a`. [Project A32](Crystal_Review/STM32F407_A32_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A32_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
 
 **A32 [IN_PROGRESS]** Nhánh `review`, gốc `85c7182`, cha `e9e2452`. PCB đã phát hành là ZIP A31. Tra SHA checkpoint bằng `git log -1 --format=%H -- Review/A32_U11_trial.md`.
@@ -35,6 +37,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**L4/A33 [BLOCKED]**. Chỉ sàng lọc vị trí, 0 footprint/track thay đổi. Refill và DRC severity-all + parity trên A32: trước/sau **0/12/19/0**, ERC 0/0.
 
 **A32 [DONE]** U11.18 đã thông đủ 7 pad /PI_3V3. A31 0/12/20/0 → A32 0/12/19/0 (Errors/Warnings/Unconnected/Parity), KiCad 10.0.8 default và severity-all. ERC 0/0.
 
@@ -80,6 +84,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+Đường thẳng U11.7 → C39.1 cắt keepout Y1 từ (151.815,92.505) đến (152.505,97.495). Đã thử hình học 5.972 tư thế Y2 với bước 0,50 mm và 4 góc vuông, trong cửa sổ và giới hạn ghi ở A33_Y2_sites.json. Phép sàng lọc chỉ chọn tư thế có khoảng cách chân–chân dài nhất ngắn hơn hiện tại 13,304 mm. Tại (155.50,100.00), góc giữ nguyên, hai khoảng cách là 9,965/12,122 mm. Keepout cắt hai track /HSE_OUT và chồng vùng Y1 theo trục Y 1,090 mm. Tại (146.00,90.50), hai khoảng cách là 5,368/5,674 mm, có 9 via và 38 track net khác. Không có tư thế nào qua sàng lọc. Các số khoảng cách là đường thẳng, chưa route. Sàng lọc bỏ qua track/via GND, đồng của OSC1/2 và footprint Y2/C38/C39, chưa đánh giá placement tụ tải. Kết quả chỉ là cận dưới của xung đột trên lưới đã thử.
 
 A32 còn 11 via_dangling và 1 track_dangling; 19 kết nối hở. U14.2 đã thông với đủ 55 pad nguồn chính. Số vùng đồng riêng của zone +3.3V sau refill tăng 7 → 9. Kiểm tra continuity trên PCB xác nhận đường cấp điện, chưa đo trở kháng nguồn trên prototype.
 
@@ -210,6 +216,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+A33: cross-probe U11.7 và C39.1 rồi highlight /OSC1, /OSC2, /HSE_IN, /HSE_OUT. Ưu tiên thử hành lang B.Cu ở vị trí crystal hiện tại bằng interactive router hoặc duyệt bố trí lại đồng thời hai cụm clock nếu cần. Giữ hai keepout và so sánh trước/sau phạm vi track lân cận. Các việc còn lại trong mục A32 vẫn áp dụng.
+
 Trong GUI: dùng ZIP A32 và báo cáo cùng phiên bản. Rà /OSC2 U11.7–C39.1/Y2.2, hai chân I²C U1.95/96, giao tiếp SWD, SPI/OLED và CAN digital. Rà fanout I²C khi đặt via gần cầu +3.3V tại (147.46,95.24). Kiểm tra DFM hai via sát U3.1/6 với bên lắp ráp.
 
 A32: danh sách của A31 còn hiệu lực cho đến khi có DRC trên ứng viên hoàn chỉnh.
@@ -249,6 +257,8 @@ Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Giữ board A32. Dừng thay đổi vị trí crystal vì hai ứng viên không đạt. Để xử lý /OSC2 ở GUI, thử đường B.Cu đi vòng vùng Y1 kể trên và giữ lối thoát /OSC1. Nếu cần đụng các track đang nối của khối clock khác, trình bày net, vị trí và khoảng cách của phương án mới trước khi sửa.
 
 Mở ZIP A32. Cross-probe /OSC2 ở U11.7 và C39.1/Y2.2; rà hành lang B.Cu quanh courtyard Y1 và các fanout HSE hiện hữu trước khi đổi bất kỳ track cản nào. Xem các endpoint còn lại trong A32_drc_all.json.
 
