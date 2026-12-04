@@ -2,6 +2,8 @@
 
 ## 1. Git Anchor
 
+**Mốc hiện hành A32** · nhánh `review` · gốc `85c7182` · cha `36bb00a`. [Project A32](Crystal_Review/STM32F407_A32_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A32_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
+
 **A32 [IN_PROGRESS]** Nhánh `review`, gốc `85c7182`, cha `e9e2452`. PCB đã phát hành là ZIP A31. Tra SHA checkpoint bằng `git log -1 --format=%H -- Review/A32_U11_trial.md`.
 
 **Mốc hiện hành A31** · nhánh `review` · gốc `85c7182` · cha `62ae18c`. [Project A31](Crystal_Review/STM32F407_A31_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A31_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -33,6 +35,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+**A32 [DONE]** U11.18 đã thông đủ 7 pad /PI_3V3. A31 0/12/20/0 → A32 0/12/19/0 (Errors/Warnings/Unconnected/Parity), KiCad 10.0.8 default và severity-all. ERC 0/0.
 
 **A32 [IN_PROGRESS]** L2 cấp nguồn /PI_3V3 U11.18. Đo lại A31 bằng DRC severity-all + parity: 0/12/20/0. Các bước thử A32 mới sàng lọc hình học.
 
@@ -76,6 +80,8 @@ Errors / Warnings tính trong Violations; Unconnected nằm ở cột riêng. DO
 | L7 | [DONE] | b48be31 | 4 / 107 / 117 → 4 / 107 / 117 | Đo VCAP, decoupling, stitching, stackup và chạy DRC/parity cuối. |
 
 ## 3. Công việc đang làm dở / Blockers
+
+A32 còn 11 via_dangling và 1 track_dangling; 19 kết nối hở. U14.2 đã thông với đủ 55 pad nguồn chính. Số vùng đồng riêng của zone +3.3V sau refill tăng 7 → 9. Kiểm tra continuity trên PCB xác nhận đường cấp điện, chưa đo trở kháng nguồn trên prototype.
 
 A32: via (144.190,83.900) hiện đủ khoảng cách đồng trong phép sàng lọc. Đi lại RXCAN để vượt đường nguồn mới và kiểm tra native DRC cả cụm.
 
@@ -204,6 +210,8 @@ Nguồn: [ECX-53, bảng mã hàng](https://ecsxtal.com/products/crystals/surfac
 
 ## 4. Danh sách việc người dùng phải làm tay trong KiCad GUI
 
+Trong GUI: dùng ZIP A32 và báo cáo cùng phiên bản. Rà /OSC2 U11.7–C39.1/Y2.2, hai chân I²C U1.95/96, giao tiếp SWD, SPI/OLED và CAN digital. Rà fanout I²C khi đặt via gần cầu +3.3V tại (147.46,95.24). Kiểm tra DFM hai via sát U3.1/6 với bên lắp ráp.
+
 A32: danh sách của A31 còn hiệu lực cho đến khi có DRC trên ứng viên hoàn chỉnh.
 
 Đối chiếu 20 mục hở trong A31_drc_all.json. U11.18 cần nguồn Pi riêng. Bản A31 còn hai via sát pad U3.1/6 cần review DFM.
@@ -241,6 +249,8 @@ Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+Mở ZIP A32. Cross-probe /OSC2 ở U11.7 và C39.1/Y2.2; rà hành lang B.Cu quanh courtyard Y1 và các fanout HSE hiện hữu trước khi đổi bất kỳ track cản nào. Xem các endpoint còn lại trong A32_drc_all.json.
 
 Khôi phục các điểm trong Review/A32_U11_trial.md trên bản sao A31, đo đường chuyển lớp F.Cu của RXCAN ở phía tây U11.18, rồi refill và chạy DRC default/all + parity.
 
@@ -397,3 +407,7 @@ Từ ZIP A22, đi riêng SCL của U3.1, giữ cả hai spoke U2.5; refill và c
 ### A31 · Bỏ via SCL thừa trên đoạn liên tục của In2.Cu
 Via 66698ac6 ở (128.2370,100.8882) mm chỉ tiếp xúc track In2.Cu. Hai track chung endpoint tại tâm via, không có pad chạm via. Xóa via, giữ nguyên track. So sánh nhóm pad trước/sau cho kết quả 0 nhóm tách hoặc nhập. CAN_H/L giữ nguyên 121 đối tượng. In1.Cu có 0 track và U2.5 còn 2 spoke.
 Đã sàng lọc /TEMP_ALERT từ U1.18 tới U3.3/R21.2. Đường chéo In2.Cu từ (150.6872,96.0880) tới (129.3500,117.4252) xung đột nhiều net, trong đó có via /CAN_H và /PI_3V3. Chưa xác nhận hành lang khác phù hợp. Ở nguồn U11.18, via dự kiến (144.20,83.45) vướng hai đoạn /OLED_RST trên F.Cu. Đường In2.Cu hướng thẳng về via (137.7458,83.4582) vướng via +3.3V và Net-(U11-RXCAN). Chưa sửa các net này.
+
+### A32 · Cấp nguồn riêng Raspberry Pi tới MCP2515
+/PI_3V3: thêm ba đoạn 0.40 mm trên B.Cu và ba đoạn 0.40 mm trên In2.Cu, qua via (144.190,83.900) 0.60/0.30 mm tới via nguồn có sẵn (137.7458,83.4582). Nhánh In2 cuối qua (142.44,82.15) và (139.054,82.15). Đã thay stub cũ trong U11.18. OLED_RST được dời hai đoạn trên F.Cu; nhánh OLED_RST tại đầu màn hình vẫn có tên trong danh sách hở. RXCAN logic U12.4↔U11.2 chạy qua hai via (135.3065,82.5323) và (137.37,84.72).
+Sau refill lần đầu, U14.2 bị cô lập trên +3.3V. Đã nối lại các vùng đồng bằng đoạn F.Cu 0.40 mm dài 2.08 mm giữa hai via 0.60/0.30 tại (145.38,95.24) và (147.46,95.24). Đã xác nhận 55/55 pad +3.3V cùng miền, 7/7 pad Pi thuộc miền riêng; /+5VP đủ 9/9 pad. Tổng cộng thêm 5 via. So sánh các nhóm pad A31→A32: không mất nhóm cũ, thêm đúng 1 kết nối. In1.Cu một vùng GND, 0 track; /+5VP một vùng; CAN_H/L giữ nguyên 121 đối tượng; U2.5 còn hai spoke. BOM 113 RefDes lắp và 4 lỗ khớp.
