@@ -1,18 +1,12 @@
 # STM32F407 DevKit · intern-261-pcb-course
 
-**Nguyễn Trọng Nhân** · Thiết kế PCB bằng KiCad 10 · **50 × 50 mm, 4 lớp** · Bản review, layout đang rework
+**Nguyễn Trọng Nhân** · Thiết kế PCB bằng KiCad 10 · **50 × 50 mm, 4 lớp**
 
-Board thực hành dùng STM32F407VET6 để đọc áp suất và nhiệt độ, hiển thị trên OLED, ghi log có gắn thời gian RTC vào SPI Flash và trao đổi frame CAN giữa hai node: bxCAN của STM32 và MCP2515 do Raspberry Pi điều khiển qua SPI. Repository chứa thiết kế phần cứng, BOM tối ưu cho JLCPCB PCBA và tài liệu review. Phần đọc cảm biến, hiển thị và ghi log cần firmware.
+Board thực hành dùng STM32F407VET6 để đọc áp suất và nhiệt độ, hiển thị trên OLED, ghi log có gắn thời gian RTC vào SPI Flash và trao đổi frame CAN giữa hai node: bxCAN của STM32 và MCP2515 do Raspberry Pi điều khiển qua SPI. Repository chứa project KiCad, BOM và tài liệu bàn giao. Phần đọc cảm biến, hiển thị và ghi log cần firmware.
 
 > **Trạng thái:** schematic R6 đã qua ERC (0 lỗi / 0 cảnh báo). Layout 4 lớp trên `main` là bản rework **chưa có báo cáo DRC mới** và **chưa đủ điều kiện đặt PCB** (xem [mục 2.5](#25-kiểm-tra-drc)).
 
-| Mặt trước · OLED, nút nhấn, đầu nối | Mặt sau · RTC, pin CR2032 |
-|:---:|:---:|
-| ![Mặt trước](docs/images/3D_Front.png) | ![Mặt sau](docs/images/3D_Back.png) |
-
-<sub>Ảnh 3D dựng từ layout R6 trước rework, dùng để minh hoạ bố cục.</sub>
-
-[Schematic A2](docs/pdf/Schematic_A2.pdf) · [BOM JLCPCB (xlsx)](bom/STM32F407_DEVKIT_BOM.xlsx) · [BOM upload JLCPCB (csv)](bom/STM32F407_DEVKIT.csv) · [Ghi chú review](docs/README.md) · [Project KiCad](hardware/STM32F407_DEVKIT.kicad_pro)
+[Schematic A2](docs/pdf/Schematic_A2.pdf) · [BOM JLCPCB (xlsx)](bom/STM32F407_DEVKIT_BOM.xlsx) · [BOM upload JLCPCB (csv)](bom/STM32F407_DEVKIT.csv) · [Tài liệu bàn giao](docs/README.md) · [Project KiCad](hardware/STM32F407_DEVKIT.kicad_pro)
 
 ---
 
@@ -104,8 +98,6 @@ Diện tích fill là tổng polygon đã fill (chưa trừ lỗ bên trong), ch
 | Báo cáo | Áp dụng cho | Kết quả |
 |---|---|---|
 | [ERC.rpt](docs/reports/ERC.rpt) | Schematic hiện tại (không đổi từ R6) | 0 lỗi / 0 cảnh báo, có 4 loại kiểm tra bị Ignore |
-| [archive_r6/DRC_Parity.rpt](docs/archive_r6/DRC_Parity.rpt) | Layout R6 gốc | 0 vi phạm, 4 unconnected |
-| [archive_r6/DRC_v1.json](docs/archive_r6/DRC_v1.json) | Rework v1 (`e7dd0ef`) | 29 vi phạm, 86 unconnected |
 | **Layout hiện tại** | `main` @ `34fe291` | **Chưa chạy DRC** |
 
 `.kicad_pro` đặt 5 loại DRC ở mức Ignore: `missing_courtyard`, `track_not_centered_on_via`, `footprint_filters_mismatch`, `footprint_type_mismatch`, `tuning_profile_track_geometries`. Vì vậy "0 vi phạm" không đồng nghĩa với kiểm tra đầy đủ.
@@ -151,19 +143,10 @@ File: [STM32F407_DEVKIT_BOM.xlsx](bom/STM32F407_DEVKIT_BOM.xlsx) gồm 3 sheet (
 
 ## Cấu trúc repository
 
-```
-├── README.md          Báo cáo kỹ thuật (file này)
-├── CLAUDE.md          Quy tắc cho trợ lý AI khi review repo — tạm giữ, xoá khi không cần
-├── hardware/          Project KiCad 10: .kicad_pro / .kicad_sch / .kicad_pcb,
-│                      fp-lib-table, sym-lib-table, symbols/, footprints/, models/
-├── bom/               STM32F407_DEVKIT_BOM.xlsx (3 sheet) · STM32F407_DEVKIT.csv (upload JLCPCB)
-└── docs/
-    ├── README.md      Ghi chú review, trạng thái từng tài liệu
-    ├── images/        Ảnh 3D mặt trước/sau, silkscreen mặt sau
-    ├── pdf/           Schematic A2, bản vẽ lắp ráp R6
-    ├── reports/       ERC (.rpt/.json), bảng LED_status.csv
-    ├── gerber_silk/   Gerber mask/silk/edge đối chiếu (layout R6)
-    └── archive_r6/    Báo cáo DRC cũ, không còn khớp layout hiện tại
-```
+| Thư mục | Nội dung |
+|---|---|
+| [hardware/](hardware/) | Project KiCad, schematic, PCB, thư viện và model 3D |
+| [bom/](bom/) | BOM Excel và CSV |
+| [docs/](docs/) | Schematic A2, báo cáo ERC và bảng tín hiệu LED |
 
-Mở thiết kế: giữ nguyên toàn bộ thư mục `hardware/` rồi mở `hardware/STM32F407_DEVKIT.kicad_pro` bằng KiCad 10.0.8. Thư viện và mô hình 3D dùng đường dẫn `${KIPRJMOD}` nên vẫn hoạt động sau khi dời thư mục.
+Mở [STM32F407_DEVKIT.kicad_pro](hardware/STM32F407_DEVKIT.kicad_pro) bằng KiCad 10.0.8. Giữ các thư viện và model đi kèm trong thư mục `hardware/` để giữ đường dẫn tương đối.
