@@ -19,6 +19,7 @@ Cặp vi sai `CAN_H` và `CAN_L` đã route trên hai lớp ngoài và đều th
 - [DRC A43](reports/DRC_A43.json) · [ERC JSON](reports/ERC.json) · [ERC dạng text](reports/ERC.rpt)
 - [Schematic A2](pdf/Schematic_A2.pdf) · [Bảng LED](reports/LED_status.csv) · [BOM Excel](../bom/STM32F407_DEVKIT_BOM.xlsx)
 - [Mặt trước](images/A43_Front.webp) · [Mặt sau](images/A43_Back.webp) · [Chi tiết CAN](images/A43_CAN.png)
+- [Mặt trước có chú thích](images/A43_Front_annotated.png) · [Mặt sau có chú thích](images/A43_Back_annotated.png) · [Tổng quan, sơ đồ khối và tiến độ](../README.md)
 
 ## Các kết nối hở
 
