@@ -2,6 +2,40 @@
 
 ## 1. Git Anchor
 
+**Bàn giao A41** · [Chỉ dẫn cho Carbon High](A41_CARBON_HANDOFF.md) · [ZIP project đang dùng](Crystal_Review/STM32F407_A41_review.zip) · còn 12 kết nối hở.
+
+**A41** · nhánh local review-a34 · base 85c7182 · cha 05181e3. [Project A41](Crystal_Review/STM32F407_A41_review.zip).
+
+Nối U1.35 vào /OLED_CS của U7 và R10, chỉnh fanout /PI_3V3, /PI_CE0, /OLED_RST và /FLASH_CS. Sau refill: 0 lỗi hình học, 0 cảnh báo, 12 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A40** · nhánh local review-a34 · base 85c7182 · cha a785d80. [Project A40](Crystal_Review/STM32F407_A40_review.zip).
+
+Nối /SPI1_SCK tới R13.1, chỉnh /USER_BUTTON, /OLED_DC và biên zone để duy trì đường cấp /+5VP. Sau refill: 0 lỗi hình học, 0 cảnh báo, 13 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A39** · nhánh local review-a34 · base 85c7182 · cha 3c55008. [Project A39](Crystal_Review/STM32F407_A39_review.zip).
+
+Nối /OLED_DC tới R15.1, chỉnh hai via /OLED_CS và /+3V0 ở cạnh trên. Sau refill: 0 lỗi hình học, 0 cảnh báo, 14 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A38** · nhánh local review-a34 · base 85c7182 · cha a305045. [Project A38](Crystal_Review/STM32F407_A38_review.zip).
+
+Nối /DC_O từ U7.15 đến DS1.15, xoay R12 và dịch 0,12 mm để đi dây. Sau refill: 0 lỗi hình học, 0 cảnh báo, 15 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A37** · nhánh local review-a34 · base 85c7182 · cha 8ab6f49. [Project A37](Crystal_Review/STM32F407_A37_review.zip).
+
+Nối /RST_O U7.14 tới DS1.14 bằng một via. Dời một đoạn RV1-W, giữ các via GND của tụ và kiểm lại connectivity. Sau refill: 0 lỗi hình học, 0 cảnh báo, 16 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A36** · nhánh local review-a34 · base 85c7182 · cha 045ff68. [Project A36](Crystal_Review/STM32F407_A36_review.zip).
+
+Nối /MOSI_O giữa U7.17 và DS1.19. Đi lại fanout /SCK_O, /CS_O, GND và /+3V0 ở U7. Sau refill: 0 lỗi hình học, 0 cảnh báo, 17 hở, parity 0, ERC 0. Không mất nhóm pad; In1.Cu 0 track.
+
+**A35** · review · base 85c7182 · cha 3ce168b. [Project A35](Crystal_Review/STM32F407_A35_review.zip). Dùng ZIP khi mở KiCad.
+
+A35 · /MODE_BUTTON nối U1.17 tới SW3.1 và R9.2. A34 → A35: 0/0/19/0 → 0/0/18/0. ERC 0/0. Đã chỉnh một đoạn /NRST trên In2.Cu, nối hai vùng +3.3V bằng track F.Cu 0,40 mm và mở rộng cục bộ biên zone /+5VP. Refill xác nhận GND 131/131 pad, +3.3V 55/55, /+5VP 9/9, /PI_3V3 7/7. Zone +3.3V từ 9 thành 10 vùng đồng, các pad vẫn thông. Hai via tín hiệu mới 0,60/0,30 mm. In1.Cu một vùng GND, 0 track. Cặp CAN_H/L giữ nguyên 121 đối tượng. Keepout và placement giữ nguyên.
+
+**A34** · review · base 85c7182 · cha 2f70b77. [Project A34](Crystal_Review/STM32F407_A34_review.zip). Dùng ZIP khi mở KiCad.
+
+A34 · Dọn 34 đoạn track và 12 via trên các nhánh cụt. Sau từng lượt refill, các nhóm pad vẫn giữ nguyên. A33 → A34: 0/12/19/0 → 0/0/19/0 (lỗi hình học / cảnh báo / kết nối hở / parity). ERC 0/0. Tiếp tục nối /MODE_BUTTON tại U1.17 và SW3.1.
+
 **A33 · diagnostic /OSC2**. Nhánh `review`, gốc `85c7182`, PCB A32 `fdf503f` ([ZIP](Crystal_Review/STM32F407_A32_review.zip)). SHA của nhật ký này: `git log -1 --format=%H -- Review/A33_Y2_sites.json`.
 
 **Mốc hiện hành A32** · nhánh `review` · gốc `85c7182` · cha `36bb00a`. [Project A32](Crystal_Review/STM32F407_A32_review.zip). Xác minh SHA bằng `git log -1 --format=%H -- Review/A32_drc_all.json`. Các mục bên dưới có ghi checkpoint cũ là lịch sử.
@@ -37,6 +71,8 @@ Nhánh **review**, gốc `85c7182`, cha A19 `238634753e9001325f9ff0ed81340c019e0
 **Vòng tiếp tục · Bước 1 [BLOCKED] trên PCB chính · 4d5d846.** Nhân đã duyệt thử tiếp sau C1. Đã khảo sát C2/C3 trên bản sao, chi tiết tại mục 3. Bước 2–7 vòng mới [PENDING]. DRC mới và danh sách UUID từng đối tượng ở [C2_C3_checks.zip](Crystal_Review/C2_C3_checks.zip).
 
 ## 2. Trạng thái L1..L7
+
+A35 cập nhật routing. Còn 18 kết nối. Các nhóm L1..L7 khác theo A33.
 
 **L4/A33 [BLOCKED]**. Chỉ sàng lọc vị trí, 0 footprint/track thay đổi. Refill và DRC severity-all + parity trên A32: trước/sau **0/12/19/0**, ERC 0/0.
 
@@ -257,6 +293,9 @@ Review đường cấp nguồn cho U11.18 và hai via TMP102 U3.1/U3.6 sát pad.
 7. Đưa tụ VCAP và decoupling gần chân IC, bổ sung via GND tại tụ và điểm đổi lớp; xác nhận stackup nhà sản xuất rồi refill, chạy DRC và parity lần cuối.
 
 ## 5. Exact Next Step
+
+**Sau A35**. Cross-probe /OSC2 giữa U11.7 và C39.1/Y2.2 trong PCB Editor. Hành lang B.Cu phía tây Y1 gặp /OSC1, /HSE_IN, /HSE_OUT và C14.1. F.Cu phía tây hẹp giữa U1 và rule area. Giữ oscillator trên lớp ngoài. Tiếp theo là U1.95/96 I²C, SWD và CAN digital. Mỗi lần mở fanout, refill và kiểm lại cả hai rail. DRC JSON liệt kê từng đầu hở.
+
 
 Giữ board A32. Dừng thay đổi vị trí crystal vì hai ứng viên không đạt. Để xử lý /OSC2 ở GUI, thử đường B.Cu đi vòng vùng Y1 kể trên và giữ lối thoát /OSC1. Nếu cần đụng các track đang nối của khối clock khác, trình bày net, vị trí và khoảng cách của phương án mới trước khi sửa.
 
