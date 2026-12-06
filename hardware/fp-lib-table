@@ -19,4 +19,5 @@
 (lib (name "Potentiometer_THT") (type "KiCad") (uri "${KIPRJMOD}/footprints/Potentiometer_THT.pretty") (options "") (descr "Project footprint snapshot"))
 (lib (name "Resistor_SMD") (type "KiCad") (uri "${KIPRJMOD}/footprints/Resistor_SMD.pretty") (options "") (descr "Project footprint snapshot"))
 (lib (name "STLINK_Onboard") (type "KiCad") (uri "${KIPRJMOD}/footprints/STLINK_Onboard.pretty") (options "") (descr "Project footprint snapshot"))
+(lib (name "ECX53") (type "KiCad") (uri "${KIPRJMOD}/ECX53.pretty") (options "") (descr "ECX-53 placement trial"))
 )

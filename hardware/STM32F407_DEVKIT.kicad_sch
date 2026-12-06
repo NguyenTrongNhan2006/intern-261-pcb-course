@@ -15975,7 +15975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_HC49-SD"
+		(property "Footprint" "ECX53:ECX53_2Pin"
 			(at 370.84 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -15985,7 +15985,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://abracon.com/Resonators/abls.pdf"
+		(property "Datasheet" "https://ecsxtal.com/products/crystals/surface-mount-crystals/ecx-53/"
 			(at 370.84 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -16004,7 +16004,7 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "ABLS-8.000MHZ-B4-T"
+		(property "MPN" "ECS-80-12-30-JGN-TR"
 			(at 306.07 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16014,7 +16014,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer" "Abracon"
+		(property "Manufacturer" "ECS"
 			(at 306.07 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -25052,7 +25052,7 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_HC49-SD"
+		(property "Footprint" "ECX53:ECX53_2Pin"
 			(at 372.11 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -25061,7 +25061,7 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Datasheet" "https://abracon.com/Resonators/abls.pdf"
+		(property "Datasheet" "https://ecsxtal.com/products/crystals/surface-mount-crystals/ecx-53/"
 			(at 372.11 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -25089,7 +25089,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Abracon"
+		(property "Manufacturer" "ECS"
 			(at 372.11 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -25098,7 +25098,7 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "ABLS-8.000MHZ-B4-T"
+		(property "MPN" "ECS-80-12-30-JGN-TR"
 			(at 372.11 92.71 0)
 			(hide yes)
 			(show_name no)
