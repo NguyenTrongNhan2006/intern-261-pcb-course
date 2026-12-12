@@ -1,50 +1,58 @@
-# Báo cáo bàn giao PCB STM32F407 DEVKIT A43
+# Báo cáo thiết kế PCB STM32F407 DEVKIT
 
-**Nguyễn Trọng Nhân** · KiCad 10.0.8
+**Nguyễn Trọng Nhân** · A56 · 12/12/2026 · KiCad 10.0.8
 
-Cặp vi sai `CAN_H` và `CAN_L` đã route trên hai lớp ngoài và đều thông mạch giữa U4, U12 và J3. A43 đã nối thêm `/SPI1_MOSI` và `/OLED_RST` so với A41. Layout còn **10 kết nối hở**.
+[Tổng quan](../README.md) · [Sơ đồ khối A4](pdf/Block_Diagram_A56.pdf) · [Schematic A2](pdf/Schematic_A2.pdf) · [PCB](../hardware/STM32F407_DEVKIT.kicad_pcb) · [BOM](../bom/STM32F407_DEVKIT_BOM.xlsx)
 
-## Kết quả kiểm tra
+## Kết quả
 
-| Mục | Kết quả |
-|---|---:|
-| Vi phạm DRC | 0 |
-| Cảnh báo DRC | 0 |
-| Kết nối hở | **10** |
-| Sai khác schematic–PCB | 0 |
-| Vi phạm ERC | 0 |
+**A56 đã hoàn thành routing.** Cả 10 net từng bị tách thành hai nhóm pad ở A43 nay chỉ còn một nhóm trên mỗi net. Đối chiếu 512 pad theo UUID xác nhận mọi kết nối có sẵn được giữ nguyên.
 
-Đã refill zone và chạy DRC parity trên PCB trong `hardware/`. `In1.Cu` có một vùng GND và 0 track. PCB có outline 50 × 50 mm và bốn lỗ bắt vít. DRC và ERC dùng cấu hình của project. Danh sách phép kiểm tra ở mức Ignore có trong trường `ignored_checks` của mỗi JSON.
+| Phiên bản | Lỗi DRC | Cảnh báo | Kết nối hở | Sai khác schematic–PCB | Vi phạm ERC |
+|---|---:|---:|---:|---:|---:|
+| A43 | 0 | 0 | 10 | 0 | 0 |
+| A55 | 0 | 1 | 0 | 0 | 0 |
+| **A56** | **0** | **0** | **0** | **0** | **0** |
 
-- [DRC A43](reports/DRC_A43.json) · [ERC JSON](reports/ERC.json) · [ERC dạng text](reports/ERC.rpt)
-- [Schematic A2](pdf/Schematic_A2.pdf) · [Bảng LED](reports/LED_status.csv) · [BOM Excel](../bom/STM32F407_DEVKIT_BOM.xlsx)
-- [Mặt trước](images/A43_Front.webp) · [Mặt sau](images/A43_Back.webp) · [Chi tiết CAN](images/A43_CAN.png)
-- [Mặt trước có chú thích](images/A43_Front_annotated.png) · [Mặt sau có chú thích](images/A43_Back_annotated.png) · [Tổng quan, sơ đồ khối và tiến độ](../README.md)
-
-## Các kết nối hở
-
-| Khối | Net | Đầu nối cần hoàn thiện |
+| Nhóm | Net đã nối | Điểm kiểm tra |
 |---|---|---|
-| Analog | `/IAT_ADC` | U1.15 tới nhánh R7.2/C22.1 |
-| Clock MCP2515 | `/OSC2` | U11.7 tới C39.1/Y2.2 |
-| CAN logic | `/CAN1_TX` | U1.82 tới U4.1 |
-| CAN logic | `/CAN1_RX` | U1.81 tới U4.4 |
-| Điều khiển transistor | `/Base` | Q1.2 tới nhánh R17.1/R18.1 |
-| I²C | `/I2C1_SCL` | U1.95 tới nhánh SCL đã route |
-| I²C | `/I2C1_SDA` | U1.96 tới nhánh SDA đã route |
-| Cảnh báo nhiệt độ | `/TEMP_ALERT` | U1.18 tới nhánh TMP102 đã route |
-| SWD | `/SWDIO` | Nhánh U1/U9 tới J2.2 |
-| SWD | `Net-(U10-T_JCLK/T_SWCLK)` | U9.5 tới U10.13 |
+| CAN1 | `CAN1_TX`, `CAN1_RX` | U1.82 ↔ U4.1 và U1.81 ↔ U4.4 |
+| Cảm biến và RTC | `I2C1_SCL`, `I2C1_SDA`, `TEMP_ALERT` | U1 ↔ U2, U3, U14 trên I²C1. U3.3 nối U1.18 |
+| Analog và clock | `IAT_ADC`, `OSC2` | U1.15 nối R7/C22. U11.7 nối Y2/C39 |
+| Debug | `SWDIO`, `T_JCLK/T_SWCLK`, `Base` | U1.72, U9.4 và J2.2 cùng net. U10.13 nối U9.5. Q1.2 nối R17/R18 |
 
-Tên net, tọa độ và UUID từng mục có trong `unconnected_items` của báo cáo DRC.
+A56 gỡ đoạn `SWDIO` thừa dài 0,1816 mm trên `In2.Cu` gây cảnh báo ở A55. Không thay đổi schematic, vị trí 117 footprint, vùng cấm quanh Y1/Y2 hay quy tắc DRC.
+
+[Đối chiếu pad theo net](reports/Connectivity_A56.csv) · [DRC A56](reports/DRC_A56.json) · [ERC JSON](reports/ERC.json) · [ERC dạng text](reports/ERC.rpt)
+
+## PCB và nguồn
+
+Bo 50 × 50 mm có bốn lỗ Ø2,2 mm ở bốn góc. [Hình bố trí hai mặt](images/A56_Layout.png) cho thấy vị trí đầu nối, giao diện người dùng và các khối chức năng.
+
+| Lớp | Chức năng |
+|---|---|
+| F.Cu | Linh kiện mặt trước, tín hiệu và vùng GND |
+| In1.Cu | Mặt phẳng GND tham chiếu, một vùng đồng liên tục và 0 track |
+| In2.Cu | Phân phối nguồn và một phần đường tín hiệu |
+| B.Cu | Linh kiện mặt sau, tín hiệu và vùng GND |
+
+USB-C J5 cấp 5 V qua F1 và D1 tới `+5VP`. U5 tạo 3,3 V cho STM32 và ngoại vi. U6 và U8 cấp 3,0 V và 3,8 V cho khối OLED. J4 cấp `PI_3V3` riêng cho U11 và U12, dùng chung GND với STM32. Sau khi refill, 131 pad GND cùng một nhóm. Mỗi rail nguồn còn lại cũng có một nhóm pad liên thông.
+
+## Hai node trên cùng bus CAN
+
+U4 chuyển tín hiệu logic CAN1 của STM32 sang bus vi sai. Ở node Raspberry Pi, MCP2515 (U11) điều khiển U12. Hai transceiver cùng nối đến J3 qua `CAN_H` (chân 1) và `CAN_L` (chân 2). Chân 3 là GND. JP1 và JP2 cho phép đóng từng điện trở kết thúc 120 Ω tương ứng với R4 và R22.
+
+![Đường đồng CAN_H và CAN_L trên F.Cu và B.Cu, cùng hướng nhìn](images/A56_CAN.png)
+
+Đối chiếu với A43 xác nhận cả 121 track và via của cặp CAN giữ nguyên UUID, lớp và hình học. Hai net đã nối thêm ở khối CAN nằm giữa MCU và U4.
 
 ## Tái lập kiểm tra
 
-Chạy các lệnh sau từ thư mục `hardware/` của repository.
+Chạy trong thư mục `hardware/` với KiCad 10.0.8.
 
-~~~sh
+```sh
 kicad-cli pcb drc --refill-zones --all-track-errors --severity-all --schematic-parity --format json -o drc.json STM32F407_DEVKIT.kicad_pcb
 kicad-cli sch erc --severity-all --format json -o erc.json STM32F407_DEVKIT.kicad_sch
-~~~
+```
 
-Bản bàn giao này phục vụ nộp và tiếp tục thiết kế. Hoàn tất 10 kết nối hở rồi chạy lại kiểm tra trước khi xuất bộ file chế tạo.
+Các báo cáo liệt kê phép kiểm tra ở mức Ignore trong `ignored_checks`. Project không có DRC/ERC exclusion. Trước khi đặt linh kiện, cần đối chiếu 14 dòng `CHECK_LCSC` trong [BOM CSV](../bom/STM32F407_DEVKIT.csv). Hoạt động của nguồn, cảm biến, SWD và bus CAN cần được xác nhận trên bo thực tế.
